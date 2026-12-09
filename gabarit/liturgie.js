@@ -313,7 +313,7 @@
   }
   function titreAvecLien(h){
     var L=h.k.lien, t=esc(h.t);
-    if(!L) return t;
+    if(!L||L[1]===location.pathname) return t;
     if(L[2]==="don") return '<a href="'+esc(L[1])+'" target="_blank" rel="noopener">'+t+' ›</a>';
     if(L[2]==="page") return '<a href="'+esc(L[1])+'">'+t+' ›</a>';
     return t+' <a class="ev-groupe" href="'+esc(L[1])+'" target="_blank" rel="noopener">'+ICO_GROUPE+' Groupe WhatsApp</a>';
