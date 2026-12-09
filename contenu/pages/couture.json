@@ -5,10 +5,19 @@
  "blocs": [
   {
    "type": "texte",
-   "html": "<h3>La paroisse propose un atelier de couture liturgique pour la restauration et la création d'ornements.</h3><h3><br></h3><h3>Tous les mardis de 14h à 16h, sauf pendant les vacances scolaires</h3><h3><br></h3><h3>Le mercredi à 20h : 12 novembre 2025, 10 décembre, 14 janvier 2026, 4 février, 11 mars, 8 avril, 13 mai, 10 juin, 1er juillet.</h3>"
+   "html": "<h3>La paroisse propose un atelier de couture liturgique pour la restauration et la création d'ornements.</h3><p>Tous les mardis de 14h à 16h, sauf pendant les vacances scolaires</p><p></p>"
+  },
+  {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "Ouvroir"
+   ],
+   "recherche": "O"
   }
  ],
  "ancien": [
   "/couture---ouvroir-liturgique"
- ]
+ ],
+ "descriptionAuto": "La paroisse propose un atelier de couture liturgique pour la restauration et la création d'ornements. Tous les mardis de 14h à 16h, sauf pendant les…"
 }

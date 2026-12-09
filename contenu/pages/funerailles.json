@@ -6,18 +6,10 @@
   {
    "type": "texte",
    "html": "<p><strong>«Je suis la Résurrection et la Vie. Celui qui croit en moi, même s’il meurt, vivra» Jn 11, 25.</strong></p><p>L'Eglise est présente pour vous accompagner à toutes les étapes de la vie, même les plus délicates comme le passage dans la vie éternelle.</p><p>Il est possible de célébrer à la paroisse personnelle La Croix glorieuse un enterrement soit avec la messe de Requiem dans la forme extraordinaire, soit avec une simple absoute (bénédiction) avec chant grégorien.</p><p><strong>Pour cela, demandez au service de pompes funèbres par lequel vous passez de contacter la paroisse afin d’organiser la cérémonie.</strong></p>"
-  },
-  {
-   "type": "boutons",
-   "boutons": [
-    {
-     "texte": "Contact pour les funérailles",
-     "lien": "tel:06 98 74 02 46"
-    }
-   ]
   }
  ],
  "ancien": [
   "/funérailles"
- ]
+ ],
+ "descriptionAuto": "«Je suis la Résurrection et la Vie. Celui qui croit en moi, même s’il meurt, vivra» Jn 11, 25. L'Eglise est présente pour vous accompagner à toutes les…"
 }
