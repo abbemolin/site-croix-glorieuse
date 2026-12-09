@@ -4,6 +4,10 @@
  "description": "",
  "blocs": [
   {
+   "type": "texte",
+   "html": "<p>«Dieu lui-même nous a rendus fermes, et vous aussi, pour le service du Christ, quand nous avons reçu l'onction, quand il nous a marqués de son sceau et a déposé en nos cœurs les premiers dons de l'Esprit». 2 Co 1,21-22</p><p>La confirmation, troisième sacrement de l’initiation chrétienne, permet le passage dans la vie du chrétien adulte. Par la confirmation, le chrétien devient un membre actif de l’Eglise. C'est pourquoi il faut être confirmé pour toute mission dans l'Eglise (pour se marier, pour être prêtre, pour être parrain ou marraine...)</p><p><strong>La confirmation implante en nous les 7 dons du Saint-Esprit, qui nous permettent d'accueillir les inspirations de Dieu :</strong></p><p>1. La force, qui permet de persévérer dans la difficulté</p><p>2. La conseil, qui permet de discerner ce qu'il faut faire dans une situation concrète</p><p>3. La piété, qui nous fait rendre au prochain et à Dieu ce qui lui est dû</p><p>4. La crainte de Dieu, qui nous fait nous éloigner de la tentation de peur d'offenser Dieu</p><p>5. La science, qui nous permet de mettre les réalités du monde en perspective avec la vie éternelle</p><p>6. L'intelligence, qui nous permet de mieux comprendre ce que Dieu nous révèle</p><p>7. La sagesse, qui nous fait expérimenter l'amour de Dieu</p><p>Il est donné habituellement à la fin de la 6e ou de la 5e, après une année de préparation au catéchisme.</p><p>Tout adulte qui n’est pas confirmé peut et est appelé à recevoir également ce sacrement.</p><p>Une préparation de six mois est proposée avec un prêtre. La cérémonie est la même que pour les plus jeunes.</p>"
+  },
+  {
    "type": "prochaines",
    "titre": "Prochaines dates",
    "motifs": [
@@ -12,31 +16,19 @@
    "recherche": "confirmation"
   },
   {
-   "type": "texte",
-   "html": "<p>«Dieu lui-même nous a rendus fermes, et vous aussi, pour le service du Christ, quand nous avons reçu l'onction, quand il nous a marqués de son sceau et a déposé en nos cœurs les premiers dons de l'Esprit». 2 Co 1,21-22</p><p>La confirmation, troisième sacrement de l’initiation chrétienne, permet le passage dans la vie du chrétien adulte. Par la confirmation, le chrétien devient un membre actif de l’Eglise. C'est pourquoi il faut être confirmé pour toute mission dans l'Eglise (pour se marier, pour être prêtre, pour être parrain ou marraine...)</p><p><strong>La confirmation implante en nous les 7 dons du Saint-Esprit, qui nous permettent d'accueillir les inspirations de Dieu : </strong></p><p>1. La force, qui permet de persévérer dans la difficulté</p><p>2. La conseil, qui permet de discerner ce qu'il faut faire dans une situation concrète</p><p>3. La piété, qui nous fait rendre au prochain et à Dieu ce qui lui est dû</p><p>4. La crainte de Dieu, qui nous fait nous éloigner de la tentation de peur d'offenser Dieu</p><p>5. La science, qui nous permet de mettre les réalités du monde en perspective avec la vie éternelle</p><p>6. L'intelligence, qui nous permet de mieux comprendre ce que Dieu nous révèle</p><p>7. La sagesse, qui nous fait expérimenter l'amour de Dieu</p><p>Il est donné habituellement à la fin de la 6e ou de la 5e, après une année de préparation au catéchisme.</p><p><a href=\"/\"><strong>Tout adulte qui n’est pas confirmé peut et est appelé à recevoir également ce sacrement.</strong></a></p><p>Une préparation de six mois est proposée avec un prêtre. La cérémonie est la même que pour les plus jeunes.</p>"
-  },
-  {
    "type": "intertitre",
    "texte": "Inscriptions"
-  },
-  {
-   "type": "formulaire",
-   "formulaire": "confirmation_jeune",
-   "replie": true,
-   "ancre": "confirmation-jeunes",
-   "titre_replie": "Confirmation des jeunes",
-   "texte_replie": "Inscription de votre enfant à la préparation."
   },
   {
    "type": "formulaire",
    "formulaire": "confirmand",
    "replie": true,
    "ancre": "confirmation-adulte",
-   "titre_replie": "Confirmation d'un adulte",
-   "texte_replie": "Vous êtes adulte et souhaitez recevoir la confirmation."
+   "texte_replie": "Inscription pour la préparation en 2027"
   }
  ],
  "ancien": [
   "/confirmation"
- ]
+ ],
+ "descriptionAuto": "«Dieu lui-même nous a rendus fermes, et vous aussi, pour le service du Christ, quand nous avons reçu l'onction, quand il nous a marqués de son sceau et a…"
 }

@@ -1,27 +1,21 @@
 {
- "titre": "Baptême d'un enfant",
+ "titre": "Baptême",
  "rubrique": "sacrements",
  "description": "",
  "blocs": [
   {
    "type": "texte",
-   "html": "<p><em>«Par le baptême, [...] nous pouvons vivre une vie nouvelle, non plus à la merci du mal, du péché et de la mort, mais dans la communion avec Dieu et avec nos frères» Pape François</em></p><p>Le baptême permet à tout être humain de devenir enfant de Dieu. Il efface la faute originelle et fait entrer dans l’Église.</p><h2>Baptême d'un enfant</h2><p><em>Trois temps sont nécessaires :</em></p><h3>L’inscription</h3><p>Quand vous avez choisi une date de baptême, il faut s’inscrire au moins deux mois avant la cérémonie en contactant la paroisse.</p><p>Il faut avoir déjà réfléchi au choix du parrain et de la marraine qui doivent être baptisés, confirmés et avoir plus de 16 ans (au moins l'un des deux).</p><h3>La préparation</h3><p>Elle consiste en plusieurs rendez-vous (au moins deux) avec un prêtre de la paroisse, pour comprendre ce qu’est le baptême et ce à quoi s’engagent les parents. C’est aussi le moment où l’on prépare la cérémonie.</p><h3>La célébration</h3><p>Elle a lieu en général le samedi en fin de matinée ou le dimanche après la messe. Elle dure environ trois quarts d'heure.</p><p>L’enfant devra revêtir au cours de la célébration un vêtement blanc.</p><p>Il est d'usage de faire une offrande d'un montant libre.</p><h2>Baptême d'un adulte</h2><h2><br></h2><p>La préparation au baptême adulte dure entre un et deux ans. La préparation est plus longue que pour un baptême d’enfant car l’adulte doit au préalable approfondir la foi de l’Eglise et commencer à vivre selon ce que demande l’Evangile.</p><p>Le désir de baptême peut naître à l’âge adulte. Afin de connaître le don que l’on veut recevoir et préparer son cœur à l’accueillir, une préparation avec un prêtre et d’autres adultes accompagnateurs est mise en place en lien avec le service du catéchuménat du diocèse de Strasbourg.</p><p><a href=\"/bapteme-adulte/\">Prenez contact avec la paroisse</a></p><h2>Baptême d'un enfant en âge de scolarité</h2><h2><br></h2><p>Pour un enfant qui a plus de 7 ans qui souhaite lui-même être baptisé, une préparation adaptée doit être suivie. L'enfant doit en effet savoir lui-même ce qu'il va recevoir et ce à quoi il s'engage. Cette préparation dure généralement une année scolaire.</p><p>Pour plus de renseignements, n'hésitez pas à <a href=\"/bapteme/#Formulaireenfant\">contacter la paroisse</a>.</p>"
+   "html": "<p><em>«Par le baptême, [...] nous pouvons vivre une vie nouvelle, non plus à la merci du mal, du péché et de la mort, mais dans la communion avec Dieu et avec nos frères» Pape François</em></p><p>Le baptême permet à tout être humain de devenir enfant de Dieu. Il efface la faute originelle et fait entrer dans l’Église.</p><h2>Baptême d'un enfant</h2><p><em>Trois temps sont nécessaires :</em></p><h3>L’inscription</h3><p>Quand vous avez choisi une date de baptême, il faut s’inscrire au moins deux mois avant la cérémonie en contactant la paroisse.</p><p>Il faut avoir déjà réfléchi au choix du parrain et de la marraine qui doivent être baptisés, confirmés et avoir plus de 16 ans (au moins l'un des deux).</p><h3>La préparation</h3><p>Elle consiste en plusieurs rendez-vous (au moins deux) avec un prêtre de la paroisse, pour comprendre ce qu’est le baptême et ce à quoi s’engagent les parents. C’est aussi le moment où l’on prépare la cérémonie.</p><h3>La célébration</h3><p>Elle a lieu en général le samedi en fin de matinée ou le dimanche après la messe. Elle dure environ trois quarts d'heure.</p><p>L’enfant devra revêtir au cours de la célébration un vêtement blanc.</p><p>Il est d'usage de faire une offrande d'un montant libre.</p><h2></h2><p></p>"
   },
   {
    "type": "formulaire",
    "formulaire": "bapteme",
    "ancre": "demande"
-  },
-  {
-   "type": "formulaire",
-   "formulaire": "parrainage",
-   "replie": true,
-   "ancre": "certificat-parrain",
-   "titre_replie": "Parrain ou marraine : demander un certificat",
-   "texte_replie": "Le certificat que demande la paroisse du baptême ou de la confirmation."
   }
  ],
  "ancien": [
   "/baptême"
- ]
+ ],
+ "descriptionAuto": "«Par le baptême, [...] nous pouvons vivre une vie nouvelle, non plus à la merci du mal, du péché et de la mort, mais dans la communion avec Dieu et avec…",
+ "chapeau": ""
 }
