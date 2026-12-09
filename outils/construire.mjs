@@ -67,7 +67,7 @@ for (const [slug, p] of Object.entries(SIMPLES)) {
 }
 
 // ---------- rubriques ----------
-for (const r of site.menu) rendre(r.lien, () => R.pageRubrique(r, ctx));
+for (const r of site.menu) if (!pages[r.lien.replace(/\//g, '')]) rendre(r.lien, () => R.pageRubrique(r, ctx));
 
 // ---------- articles ----------
 rendre('/actualites/', () => R.pageActualites(articles, ctx));

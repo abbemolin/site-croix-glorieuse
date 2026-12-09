@@ -351,6 +351,7 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 .ev-liste li{display:grid;grid-template-columns:4.6em 1fr auto;gap:4px 12px;align-items:start;padding:.55em 0;border-bottom:1px solid var(--ligne)}
 .ev-liste li:last-child{border-bottom:0}
 .ev-liste time{font-weight:800;color:var(--bordeaux);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev-liste time small{display:block;font-weight:600;font-size:.8em;color:var(--gris)}
 .ev-liste li.passe{opacity:.5}
 .ev-liste li.spe .ev-t{font-weight:700}
 .ev-liste li.annule .ev-t,.ev-liste li.alerte .ev-t{color:#9a2a1a}

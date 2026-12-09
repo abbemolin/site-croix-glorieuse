@@ -315,7 +315,7 @@
   function ligne(h,j,avecLieu){
     var now=new Date(), encours=!h.journee&&h.d<=now&&now<h.f, passe=!h.journee&&h.f<=now, q=quoiTextes(h);
     var cl=(h.k.spe?"spe ":"")+(h.k.annule?"annule ":"")+(h.k.alerte?"alerte ":"")+(encours?"encours ":"")+(passe?"passe":"");
-    return '<li class="'+cl+'"><time>'+(h.journee?"Journée":heure(h.d)+(h.k.plage?' – '+heure(h.f):''))+'</time><span class="ev">'+
+    return '<li class="'+cl+'"><time>'+(h.journee?"Journée":heure(h.d)+(h.k.plage?'<small>– '+heure(h.f)+'</small>':''))+'</time><span class="ev">'+
       (h.k.alerte?'<span class="ev-alerte" aria-label="Changement">⚠</span> ':'')+'<span class="ev-t">'+titreAvecLien(h)+'</span>'+
       (h.k.mention?' <em class="ev-missel">'+(h.k.mention==="Paul VI"?"Missel de Paul VI":h.k.mention==="anticipée"?"Missel de Paul VI":"Missel traditionnel")+'</em>':'')+
       (encours?' <em class="ev-encours">en cours</em>':'')+
