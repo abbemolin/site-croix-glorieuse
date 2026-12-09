@@ -24,6 +24,10 @@ const ICONES = {
   lieu: '<path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/>',
   horloge: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
   tel: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  gens: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5"/>',
+  priere: '<path d="M12 3v4M10 5h4M8 21l1-8 3-3 3 3 1 8M9 13h6"/>',
+  main: '<path d="M7 11V6a1.5 1.5 0 0 1 3 0v4M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V11M16 11V8a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-2-4a1.5 1.5 0 0 1 2.5-1.5L7 13"/>',
+  etoile: '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L3.4 9.3l6-.7z"/>',
   courrier: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
   paiement: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/>',
   formulaire: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM8.5 12h7M8.5 16h5"/>',
@@ -87,7 +91,7 @@ export function bloc(b, ctx) {
       return `<aside class="b-encadre prose${b.couleur && b.couleur !== 'doux' ? ' e-' + attr(b.couleur) : ''}">${ancrer(typo(b.html))}</aside>`;
     case 'colonnes': {
       const cols = (b.colonnes || []).filter(Boolean);
-      return `<div class="b-colonnes c${cols.length}">${cols.map((c) => `<div class="col">${blocs(c.blocs, ctx)}</div>`).join('')}</div>`;
+      return `<div class="b-colonnes c${cols.length}${b.proportions && cols.length === 2 ? ' p-' + attr(b.proportions) : ''}">${cols.map((c) => `<div class="col">${blocs(c.blocs, ctx)}</div>`).join('')}</div>`;
     }
     case 'cartes':
       return `<div class="b-tuiles">${(b.cartes || []).map((i) => {
@@ -121,7 +125,22 @@ export function bloc(b, ctx) {
       return r ? blocs(r.blocs, ctx) : '';
     }
     case 'intertitre':
+      if (b.surtitre) return `<div class="b-section" id="${attr(b.ancre || ancre(b.texte))}"><span class="surtitre-s">${inl(b.surtitre)}</span><h2 class="b-intertitre">${inl(b.texte)}</h2></div>`;
       return `<h2 class="b-intertitre" id="${ancre(b.texte)}">${inl(b.texte)}</h2>`;
+    case 'entete':
+      return `<header class="b-entete"><div class="be-int"><div class="be-texte">${b.surtitre ? `<span class="surtitre-s">${inl(b.surtitre)}</span>` : ''}<h1>${inl(b.titre || ctx.titrePage || '')}</h1>${b.citation ? `<p class="be-citation">« ${inl(b.citation.replace(/^[«"\s]+|[»"\s]+$/g, ''))} »</p>${b.reference ? `<span class="be-ref">${inl(b.reference)}</span>` : ''}` : ''}${b.texte ? `<p class="be-chapeau">${inl(b.texte)}</p>` : ''}${(b.boutons || []).length ? `<p class="be-boutons">${b.boutons.map((x, n) => lien(x.lien, inl(x.texte), n === 0 ? 'btn btn-plein' : 'btn')).join('')}</p>` : ''}</div>${b.image ? `<div class="be-image">${image(b.image, b.alt || '', { lazy: false })}</div>` : ''}</div></header>`;
+    case 'chiffre':
+      return `<div class="b-chiffre"><b>${inl(b.valeur)}</b>${b.texte ? `<p>${inl(b.texte)}</p>` : ''}</div>`;
+    case 'chiffres':
+      return `<div class="b-chiffres n${Math.min((b.items || []).length, 4)}">${(b.items || []).map((x) => `<div><b>${inl(x.valeur)}</b><span>${inl(x.texte)}</span></div>`).join('')}</div>`;
+    case 'etapes':
+      return `<div class="b-etapes"><ol class="n${Math.min((b.items || []).length, 6)}">${(b.items || []).map((x, n) => `<li><span class="et-n">${inl((b.prefixe || 'Étape') + ' ' + (n + 1))}</span><strong>${inl(x.titre)}</strong>${x.texte ? `<span class="et-t">${inl(x.texte)}</span>` : ''}</li>`).join('')}</ol>${b.note ? `<p class="et-note">${inl(b.note)}</p>` : ''}</div>`;
+    case 'pictos':
+      return `<div class="b-pictos n${Math.min((b.items || []).length, 4)}">${(b.items || []).map((x) => `<div class="pc"><span class="pc-ic">${icone(x.icone || 'croix', 22)}</span>${x.titre ? `<h3>${inl(x.titre)}</h3>` : ''}${x.texte ? `<p>${inl(x.texte)}</p>` : ''}</div>`).join('')}</div>`;
+    case 'citation':
+      return `<figure class="b-citation"><blockquote>${inl(b.texte)}</blockquote>${b.auteur ? `<figcaption>${inl(b.auteur)}</figcaption>` : ''}</figure>`;
+    case 'bandeau':
+      return `<section class="b-bandeau"${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><div class="bb-int">${b.surtitre ? `<span class="surtitre-s">${inl(b.surtitre)}</span>` : ''}${b.titre ? `<h2>${inl(b.titre)}</h2>` : ''}${b.texte ? `<p class="bb-texte">${inl(b.texte)}</p>` : ''}${(b.choix || []).length ? `<div class="bb-choix n${Math.min(b.choix.length, 3)}">${b.choix.map((x) => `<div class="bb-c">${x.titre ? `<h3>${inl(x.titre)}</h3>` : ''}${x.texte ? `<p>${inl(x.texte)}</p>` : ''}${x.bouton ? lien(x.lien || '#', inl(x.bouton), 'btn btn-or') : ''}</div>`).join('')}</div>` : ''}</div></section>`;
     case 'html':
       return `<div class="b-html">${b.html}</div>`;
     case 'formulaire':
@@ -210,9 +229,12 @@ export const FORMULAIRES = {
     titre: 'Inscrire votre enfant à la profession de foi', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   confirmation_jeune: { nom: 'Confirmation (jeunes)', genre: 'demande', icone: 'croix', concerne: 'Prénom du jeune',
     titre: 'Inscrire un jeune à la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
+  cor_unum: { nom: 'Cor Unum', genre: 'demande', icone: 'coeur', cor: true,
+    titre: 'S\'inscrire à Cor Unum', intro: 'Laissez-nous vos coordonnées : nous vous proposerons une fraternité.' },
   confirmand: { nom: 'Confirmation (adultes)', genre: 'demande', icone: 'croix',
     titre: 'Demander la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
 };
+const PROFILS_COR = ['Catéchumène', 'Confirmand', 'Néophyte', 'Nouveau à la paroisse', 'Recommençant', 'Paroissien'];
 export const OBJETS_CONTACT = ['Faire célébrer une messe', 'Baptême, mariage, sacrements', 'Catéchisme', 'Rendez-vous avec un prêtre', 'Musique sacrée', 'Autre'];
 const PIEGE = (nom) => `<div class="fs-piege" aria-hidden="true"><label>Ne pas remplir<input name="${nom}" tabindex="-1" autocomplete="off"></label></div>`;
 let nFs = 0;
@@ -256,15 +278,21 @@ function formulaireDemande(f, b, site) {
   return `<form class="fs fs-demande" data-fs="demande" data-formulaire="${attr(b.formulaire)}" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
 <div class="fs-tete">${icone(f.icone || 'formulaire', 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
 <div class="fs-champs"><div class="fs-grille">
-${f.concerne ? `<div class="fs-large"><label for="${id}c">${inl(f.concerne)} <span class="fs-req">*</span></label><input id="${id}c" name="concerne" required></div>` : ''}
+${f.cor ? `<fieldset class="fs-large fs-choix"><legend>Je souhaite <span class="fs-req">*</span></legend><label><input type="radio" name="role" value="membre" checked> <span><strong>Rejoindre une fraternité</strong>comme membre</span></label><label><input type="radio" name="role" value="chef"> <span><strong>Être chef de fraternité</strong>accueillir et accompagner une fraternité</span></label></fieldset>
+<div><label for="${id}p">Prénom <span class="fs-req">*</span></label><input id="${id}p" name="prenoms" autocomplete="given-name" required></div>
+<div><label for="${id}n">Nom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="family-name" required></div>
+<div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
+<div><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
+<div><label for="${id}r">Je suis <span class="fs-opt">(facultatif)</span></label><select id="${id}r" name="profil"><option value="">Choisir…</option>${PROFILS_COR.map((x) => `<option>${esc(x)}</option>`).join('')}</select></div>
+<div><label for="${id}s">Situation <span class="fs-opt">(facultatif)</span></label><select id="${id}s" name="situation"><option value="">Choisir…</option><option>Seul(e)</option><option>En couple</option><option>En famille</option></select></div>` : `${f.concerne ? `<div class="fs-large"><label for="${id}c">${inl(f.concerne)} <span class="fs-req">*</span></label><input id="${id}c" name="concerne" required></div>` : ''}
 <div><label for="${id}n">Votre nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>
 <div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
 <div${f.date ? '' : ' class="fs-large"'}><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
-${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même approximative)</span></label><input id="${id}d" name="date_souhaitee" placeholder="Ex. : printemps 2027"></div>` : ''}
+${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même approximative)</span></label><input id="${id}d" name="date_souhaitee" placeholder="Ex. : printemps 2027"></div>` : ''}`}
 <div class="fs-large"><label for="${id}m">Message <span class="fs-opt">(facultatif)</span></label><textarea id="${id}m" name="message" rows="3"></textarea></div>
 </div>
 <label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse La Croix glorieuse utilise ces informations uniquement pour traiter ma demande. <span class="fs-req">*</span></span></label>
-${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer ma demande</button></div>
+${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">${f.cor ? 'Envoyer mon inscription' : 'Envoyer ma demande'}</button></div>
 <p class="fs-msg" role="status" hidden></p></form>`;
 }
 function formulaire(b, ctx) {
@@ -351,7 +379,13 @@ const filAriane = (site, rub, titre) => {
 // ---------- page standard ----------
 export function pageStandard(p, ctx) {
   const large = (p.blocs || []).some((b) => b.type === 'agenda');
-  const corps = `<div class="conteneur${large ? '' : ' etroit'}">
+  const avecEntete = (p.blocs || [])[0] && p.blocs[0].type === 'entete';
+  ctx.titrePage = p.titre;
+  const corps = avecEntete ? `<div class="conteneur">${filAriane(ctx.site, p.rubrique, p.titre)}</div>
+${bloc(p.blocs[0], ctx)}
+<div class="conteneur page-pres">
+${blocs(p.blocs.slice(1), ctx)}
+</div>` : `<div class="conteneur${large ? '' : ' etroit'}">
 ${filAriane(ctx.site, p.rubrique, p.titre)}
 <h1>${inl(p.titre)}</h1>
 ${p.chapeau ? `<p class="chapeau">${inl(p.chapeau)}</p>` : ''}

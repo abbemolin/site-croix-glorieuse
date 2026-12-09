@@ -155,10 +155,10 @@
         } else if (f.dataset.fs === 'demande') {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
           const j = await r.json();
           if (!j.ok) throw new Error(j.message || '');
-          f.classList.add('fs-fini'); dire('Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
+          f.classList.add('fs-fini'); dire(f.dataset.formulaire === 'cor_unum' ? 'Merci ! Votre inscription a bien été transmise. Nous vous recontacterons pour vous proposer une fraternité.' : 'Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
         } else {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
@@ -174,6 +174,14 @@
       }
     });
   });
+  // Lien « #inscription-chef » / « #inscription-membre » : choisit le rôle dans le formulaire Cor Unum
+  const choisirRole = () => {
+    const m = location.hash.match(/^#inscription-(membre|chef)$/);
+    if (!m) return;
+    const r = document.querySelector(`[data-formulaire="cor_unum"] [name=role][value=${m[1]}]`);
+    if (r) { r.checked = true; r.closest('form').scrollIntoView({ behavior: 'smooth' }); }
+  };
+  addEventListener('hashchange', choisirRole); choisirRole();
   // Formulaire replié : s'ouvre aussi quand on arrive par son ancre
   const cible = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (cible && cible.tagName === 'DETAILS') cible.open = true;

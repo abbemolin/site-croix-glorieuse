@@ -1,65 +1,193 @@
 {
  "titre": "Cor Unum",
  "rubrique": "engager",
- "description": "",
+ "description": "Des fraternités de 8 à 10 fidèles qui se retrouvent une fois par mois pour prier, se former et servir ensemble.",
  "blocs": [
   {
-   "type": "image",
-   "src": "/images/cor-unum-1.webp",
-   "alt": ""
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "S'engager · Vivre en fraternité",
+   "titre": "Cor Unum",
+   "citation": "La multitude de ceux qui étaient devenus croyants avait un seul cœur et une seule âme.",
+   "reference": "Actes des Apôtres 4, 32",
+   "texte": "Des fraternités de 8 à 10 fidèles qui se retrouvent une fois par mois pour prier, se former et servir ensemble.",
    "boutons": [
     {
-     "texte": "Je m'inscris !",
-     "lien": "https://forms.gle/kdqy7CFnGBRV3AKw6"
+     "texte": "Rejoindre une fraternité",
+     "lien": "#inscription"
+    },
+    {
+     "texte": "Comment ça marche ?",
+     "lien": "#pratique"
+    }
+   ],
+   "image": "/images/cor-unum-1.webp",
+   "alt": "Cor Unum, la fraternité de la paroisse La Croix glorieuse"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un constat",
+   "texte": "Accueillir ceux qui arrivent dans la foi",
+   "ancre": "constat"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Tous les baptisés ou futurs baptisés sont des disciples de Jésus.</strong> Nous sommes tous appelés à vivre selon le modèle de la première communauté chrétienne décrite par les Actes des Apôtres.</p><p>Depuis quelque temps, de nombreux adultes viennent à la paroisse La Croix glorieuse pour demander le baptême ; d'autres, baptisés enfants, n'ont jamais eu de catéchisme et reprennent une formation pour recevoir la confirmation et l'eucharistie.</p><p>Devant ce phénomène qui prend de l'ampleur se pose la question d'intégrer ces personnes dans la communauté paroissiale.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "chiffre",
+       "valeur": "50 %",
+       "texte": "des nouveaux baptisés ou recommençants abandonnent toute pratique dans les deux années qui suivent leur baptême ou leur confirmation, sans une communauté vivante et accueillante."
+      }
+     ]
     }
    ]
   },
   {
-   "type": "image",
-   "src": "/images/cor-unum-2.webp",
-   "alt": ""
+   "type": "intertitre",
+   "surtitre": "2 · Trois principes",
+   "texte": "Être disciple de Jésus, ensemble",
+   "ancre": "principes"
   },
   {
-   "type": "texte",
-   "html": "<p><strong>Tous les baptisés ou futurs baptisés sont des disciples de Jésus.</strong> Nous sommes tous appelés à vivre selon le modèle de la première communauté chrétienne décrite par les Actes des Apôtres : <em>la multitude de ceux qui étaient devenus croyants avait un seul cœur et une seule âme</em>.</p><p>Depuis quelques temps, de nombreux adultes viennent à la Paroisse personnelle La Croix glorieuse pour demander le baptême ; d’autres, baptisés alors qu’ils étaient enfants, n’ont jamais eu de catéchisme et reprennent une formation pour recevoir la confirmation et l’eucharistie.</p><p><strong>Devant ce phénomène qui prend de l’ampleur se pose la question d’intégrer ces personnes dans la communauté paroissiale</strong> car sans une communauté vivante et accueillante, les statistiques montrent que 50% des nouveaux baptisés ou recommençants abandonnent toute pratique dans les deux années qui suivent leur baptême ou leur confirmation.</p>"
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Suivre le Christ",
+     "texte": "Une intimité avec Jésus (vie de prière), une connaissance de la foi, une conversion des mentalités et des mœurs, et la joie de partager ce trésor autour de soi."
+    },
+    {
+     "icone": "livre",
+     "titre": "Être disciple",
+     "texte": "On n'a jamais fini d'être initié à la foi. Chaque baptisé, quelle que soit sa fonction dans l'Église, est un sujet actif de l'évangélisation."
+    },
+    {
+     "icone": "gens",
+     "titre": "Vivre en communauté",
+     "texte": "Par le baptême, le fidèle est incorporé à l'Église ; il est élevé à la communion avec le Christ-Tête et avec les autres membres de son Corps mystique."
+    }
+   ]
   },
   {
-   "type": "image",
-   "src": "/images/cor-unum-3.webp",
-   "alt": ""
+   "type": "citation",
+   "texte": "Un catholique seul est un catholique en danger."
   },
   {
-   "type": "texte",
-   "html": "<p><strong>1/ La vie chrétienne pourrait se résumer en une phrase : « suivre le Christ »</strong></p><p><em>Suivre le Christ</em> implique une intimité avec Jésus (vie de prière) ; une connaissance de la foi (découverte ou approfondissement du contenu de la foi) ; une conversion des mentalités et des mœurs (rejeter le péché et faire le bien) et la joie de partager ce trésor autour de soi (partage fraternel, évangélisation).</p><p>Cette définition de la vie chrétienne est aussi vraie pour un baptisé de la première heure que pour un catéchumène qui découvre la foi.</p><p><strong>2/ Être disciple de Jésus</strong></p><p>Les deux dimensions « Suivre le Christ » et « Evangéliser » sont étroitement liées. On n’a jamais fini d’être initié à la foi, d’être disciple de Jésus et chaque baptisé, en vertu même de son baptême, quelle que soit sa fonction dans l’Eglise et le niveau d’instruction de sa foi, est un sujet actif de l’évangélisation.</p><p><strong>3/ La vie communautaire</strong></p><p>C’est une des composantes essentielles de la vie chrétienne. Par le baptême, le fidèle est incorporé à l’Eglise ; il est élevé à la communion avec le Christ-Tête et avec les autres fidèles, membres de son Corps mystique. Un catholique seul est un catholique en danger.</p>"
+   "type": "intertitre",
+   "surtitre": "3 · Une proposition",
+   "texte": "Les fraternités Cor Unum",
+   "ancre": "proposition"
   },
   {
-   "type": "image",
-   "src": "/images/cor-unum-4.webp",
-   "alt": ""
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Objectifs</strong></p><ul><li>Intégrer dans la communauté toute personne qui veut se mettre ou demeurer à la suite du Christ (catéchumènes, néophytes, recommençants, pratiquants réguliers…).</li><li>Favoriser chez chacun une rencontre avec le Christ ; prier les uns pour les autres ; s'entraider fraternellement à vivre chrétiennement.</li><li>Devenir de véritables disciples de Jésus.</li></ul><p><strong>Pour qui ?</strong> Pour tous ceux qui veulent suivre le Christ : pratiquants réguliers qui accueillent les nouveaux tout en continuant à se former, et tout nouvel arrivant dans la foi ou dans la communauté paroissiale.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "encadre",
+       "couleur": "blanc",
+       "html": "<h3>Une fraternité, c'est…</h3><ul><li><strong>un chef de fraternité</strong>, en lien avec les abbés (réunions régulières, formation, échanges) ;</li><li><strong>8 à 10 fidèles</strong> : catéchumènes, néophytes, recommençants, pratiquants réguliers ;</li><li>tous les états de vie et tous les âges, ou un regroupement par âge ou par quartier : l'organisation reste souple.</li></ul>"
+      }
+     ]
+    }
+   ]
   },
   {
-   "type": "texte",
-   "html": "<p><strong>La création des fraternités Cor Unum</strong></p><p><strong>OBJECTIFS</strong></p><p>1/ Intégrer dans la communauté toute personne qui veut se mettre ou demeurer à la suite du Christ (catéchumènes, néophytes, recommençants, pratiquants réguliers...)</p><p>2/ Favoriser chez chacun une rencontre avec le Christ ; prier les uns pour les autres ; s’entraider fraternellement à vivre chrétiennement.</p><p>3/ Devenir de véritables disciples de Jésus.</p><p><strong>POUR QUI ?</strong></p><p>Pour tous ceux qui veulent suivre le Christ : pratiquants réguliers qui accueillent les nouveaux tout en continuant à se former, et tout nouvel arrivant dans la foi ou dans la communauté paroissiale.</p><p><strong><strong>COMPOSITION D'UNE FRATERNITÉ</strong> </strong></p><p>– Un « Chef de Fraternité » (CF), en lien avec les abbés (réunions régulières de tous les CF avec les abbés. Temps de formation, directives, échanges).</p><p>– 8 à 10 fidèles (catéchumènes, néophytes, recommençants, pratiquants réguliers) par Fraternité.</p><p>– Les Fraternités peuvent mélanger tous les états de vie (marié, célibataire, consacré) et tous les âges. Elles peuvent aussi s’organiser par âge, implantation géographique ou autres critères. L’objectif est de rester souple sur l’organisation.</p>"
+   "type": "intertitre",
+   "surtitre": "4 · En pratique",
+   "texte": "Un rendez-vous par mois",
+   "ancre": "pratique"
   },
   {
-   "type": "image",
-   "src": "/images/cor-unum-5.webp",
-   "alt": ""
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "1",
+     "texte": "rendez-vous par mois"
+    },
+    {
+     "valeur": "8 à 10",
+     "texte": "fidèles par fraternité"
+    },
+    {
+     "valeur": "4 + 6",
+     "texte": "fois à la maison · à la paroisse"
+    },
+    {
+     "valeur": "3",
+     "texte": "temps : prière, activité du mois, apéritif"
+    }
+   ]
   },
   {
-   "type": "texte",
-   "html": "<p>Fréquence : <strong>un rendez-vous par mois</strong></p><p>Où : à la maison (4x par an) et à la paroisse (6x par an)</p><p>A chaque réunion : Un temps de prière en commun, l’<strong>activité du mois</strong> et un apéritif.</p><p>Mois 1 – <strong>Formation catéchétique</strong> (préparée par les abbés) en Fraternité</p><p>Mois 2 – <strong>Messe en semaine</strong> en Fraternité</p><p>Mois 3 – <strong>Etude de la Bible</strong> (préparée par les abbés) en Fraternité</p><p>Mois 4 – <strong>Temps de service</strong> (maraude, visite des malades, équipe d’accueil à l’entrée de l’église le dimanche, évangélisation, etc.) en Fraternité</p><p>Mois 5 – <strong>Adoration du Saint Sacrement</strong> en semaine en Fraternité</p><p>Mois 6, 7, 8, 9, 10 – On recommence le cycle.</p>"
+   "type": "etapes",
+   "prefixe": "Mois",
+   "items": [
+    {
+     "titre": "Formation",
+     "texte": "catéchétique, préparée par les abbés"
+    },
+    {
+     "titre": "Messe",
+     "texte": "en semaine, en fraternité"
+    },
+    {
+     "titre": "Bible",
+     "texte": "étude préparée par les abbés"
+    },
+    {
+     "titre": "Service",
+     "texte": "maraude, visite des malades, accueil le dimanche, évangélisation…"
+    },
+    {
+     "titre": "Adoration",
+     "texte": "du Saint-Sacrement, en semaine"
+    }
+   ],
+   "note": "Mois 6 à 10 : on recommence le cycle."
   },
   {
-   "type": "appel",
-   "icone": "coeur",
+   "type": "bandeau",
+   "surtitre": "Rejoindre Cor Unum",
    "titre": "Vous êtes prêts à vous engager ?",
-   "texte": "Inscrivez-vous comme chef de fraternité ou comme membre de Cor Unum.",
-   "bouton": "Je m'inscris",
-   "lien": "https://forms.gle/kdqy7CFnGBRV3AKw6"
+   "choix": [
+    {
+     "titre": "Devenir membre",
+     "texte": "Rejoignez une fraternité, quel que soit votre chemin dans la foi.",
+     "bouton": "Je m'inscris",
+     "lien": "#inscription-membre"
+    },
+    {
+     "titre": "Devenir chef de fraternité",
+     "texte": "Accueillez et accompagnez une fraternité, en lien avec les abbés.",
+     "bouton": "Je me propose",
+     "lien": "#inscription-chef"
+    }
+   ]
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "cor_unum",
+   "ancre": "inscription"
   }
  ],
  "ancien": [
