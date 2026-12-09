@@ -1,0 +1,35 @@
+{
+ "titre": "Laudes et Vêpres",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "^laudes",
+    "^vepres",
+    "office des tenebres"
+   ],
+   "recherche": "vêpres"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Laudes le matin, Vêpres le soir : la prière de l'Église.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Textes du jour : Laudes et Vêpres",
+     "lien": "/textes/"
+    },
+    {
+     "texte": "Tous les horaires",
+     "lien": "/horaires/"
+    }
+   ]
+  }
+ ],
+ "ancien": []
+}

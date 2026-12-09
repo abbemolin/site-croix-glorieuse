@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines maraudes",
+   "motifs": [
+    "^maraude"
+   ],
+   "recherche": "maraude",
+   "note": "Rendez-vous à 19h30 au presbytère, 2 quai Charles Frey."
+  },
+  {
    "type": "boutons",
    "boutons": [
     {
@@ -11,14 +20,6 @@
      "lien": "https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw"
     }
    ]
-  },
-  {
-   "type": "texte",
-   "html": "<h3><strong>Date des maraudes (rdv à 19h30 au presbytère / 2 quai Charles Frey)</strong></h3>"
-  },
-  {
-   "type": "html",
-   "html": "<iframe frameborder=\"0\" height=\"600\" scrolling=\"no\" src=\"https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;ctz=Europe%2FParis&amp;showPrint=0&amp;mode=AGENDA&amp;showTitle=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0&amp;src=ZmQ2ZjljNWM2YTMzZmVjYWUzYjAzM2EwYWZlMzdkOTIxNTk5ZjNmMTA2YWVkYjUxNTQ2YTVmZWVhYTkyNzhjZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;color=%237cb342\" style=\"border-width:0\" title=\"Embedded content\" width=\"800\"></iframe>"
   },
   {
    "type": "texte",

@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "rosaire",
+    "chapelet"
+   ],
+   "recherche": "chapelet"
+  },
+  {
    "type": "video",
    "src": ""
   },

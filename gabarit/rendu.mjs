@@ -76,8 +76,10 @@ export function bloc(b, ctx) {
       return `<div class="b-html">${b.html}</div>`;
     case 'formulaire':
       return `<div class="b-encadre prose"><p>Pour nous écrire : ${lien('mailto:' + ctx.site.secretariat.email, esc(ctx.site.secretariat.email))}</p></div>`;
-    case 'prochaines':
-      return `<section class="b-prochaines" data-prochaines="${attr(b.filtre || '')}" aria-label="Prochaines dates"><h2>Prochaines dates</h2><ul class="pd-liste"><li class="pd-attente">Chargement de l'agenda…</li></ul>${lien('/horaires/', 'Voir dans l\'agenda →', 'pd-lien')}</section>`;
+    case 'prochaines': {
+      const q = b.recherche || (b.motifs || [])[0] || '';
+      return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}"><h2>${inl(b.titre || 'Prochaines dates')}</h2>${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
+    }
     case 'agenda':
       return '<div class="b-agenda" data-agenda><p class="ev-info">Chargement de l\'agenda…</p></div><noscript><p>L\'agenda a besoin de JavaScript.</p></noscript>';
     case 'articles':

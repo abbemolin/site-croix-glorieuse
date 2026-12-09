@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "college",
+    "collegiens"
+   ],
+   "recherche": "collège"
+  },
+  {
    "type": "texte",
    "html": "<p>Pour les collégiens en 4e et 3e, tous les samedis de 9h30 à 10h30 avec les abbés.</p><p>Le groupe Bx Charles de Foucauld prépare les jeunes pendant 2 années à la profession de foi qui est vécue à la fin de la 3e.</p><p>La cérémonie des professions de foi a lieu le dimanche 25 mai 2025 à 10h30 (récollection la veille à Ebersmunster)</p><p>Chaque année a un thème de formation :</p><p>Année A : Approfondissement du \"Je crois en Dieu\" à partir de questions actuelles (\"Si Dieu est tout puissant, pourquoi le mal ?\" ou \"Est-ce que Jésus a vraiment dit qu'il était Dieu ?\"...)</p><p>Année B : Vive la morale ! Il s'agit de mieux comprendre les exigences du Christ dans l'Evangile et de l'Eglise à sa suite (\"Faut-il vraiment aller à la messe chaque dimanche ?\" ou \"La position de l'Eglise sur la sexualité est-elle ringarde ?\"...)</p><p>Année C : Mieux défendre les bases de sa foi. Il s'agit de donner des éléments de réponse aux objections posées à l'Eglise depuis 2000 ans (\"Toutes les religions ne se valent-elles pas finalement ?\" ou \"Que penser des croisades, de l'inquisition\"...)</p>"
   }

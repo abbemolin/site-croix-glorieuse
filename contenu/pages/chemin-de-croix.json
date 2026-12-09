@@ -4,6 +4,14 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "chemin de croix"
+   ],
+   "recherche": "chemin de croix"
+  },
+  {
    "type": "texte",
    "html": "<h3>Le chemin de Croix est médité tous les vendredis de Carême à 17h45.</h3>"
   },

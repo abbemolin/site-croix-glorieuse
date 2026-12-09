@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "^confessions?$",
+    "^catechisme - confessions"
+   ],
+   "recherche": "confession"
+  },
+  {
    "type": "boutons",
    "boutons": [
     {

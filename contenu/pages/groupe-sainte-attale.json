@@ -4,6 +4,14 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "sainte attale"
+   ],
+   "recherche": "sainte Attale"
+  },
+  {
    "type": "boutons",
    "boutons": [
     {

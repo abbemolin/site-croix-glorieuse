@@ -16,6 +16,8 @@
       [/^maraude/, "/maraudes/", "page"],
       [/^quete chauffage/, "https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/10", "don"]
     ],
+    // Autres agendas lus en plus de celui de la paroisse ; leurs titres sont retirés de l'agenda de la paroisse (pas de doublon)
+    autres : [ { id:"fd6f9c5c6a33fecae3b033a0afe37d921599f3f106aedb51546a5feeaa9278cf@group.calendar.google.com", remplace:/^maraude/ } ],
     changements : [ /^pas de / ],
     reguliers : [
       /^laudes$/, /^vepres/, /^adoration$/, /^confessions?$/, /^pas de messe/,
@@ -279,16 +281,20 @@
     if(!manque.length) return Promise.resolve();
     debut=manque[0]; fin=ajout(manque[manque.length-1],1);
     var cle=debut+fin; if(enVol[cle]) return enVol[cle];
-    var items=[];
-    function page(jeton){
-      var url="https://www.googleapis.com/calendar/v3/calendars/"+encodeURIComponent(CONFIG.calendarId)+"/events?key="+CONFIG.apiKey+
+    function lire(id,jeton,acc){
+      var url="https://www.googleapis.com/calendar/v3/calendars/"+encodeURIComponent(id)+"/events?key="+CONFIG.apiKey+
         "&singleEvents=true&orderBy=startTime&maxResults=2500&timeZone="+TZ+
         "&timeMin="+encodeURIComponent(debut+"T00:00:00+01:00")+"&timeMax="+encodeURIComponent(fin+"T00:00:00+01:00")+
         "&fields="+encodeURIComponent("nextPageToken,items(summary,location,description,start,end,status)")+(jeton?"&pageToken="+jeton:"");
       return fetch(url).then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-        .then(function(d){ items=items.concat(d.items||[]); return d.nextPageToken?page(d.nextPageToken):null; });
+        .then(function(d){ acc=acc.concat(d.items||[]); return d.nextPageToken?lire(id,d.nextPageToken,acc):acc; });
     }
-    enVol[cle]=page().then(function(){ ranger(items,debut,fin); delete enVol[cle]; }, function(e){ delete enVol[cle]; throw e; });
+    var autres=CONFIG.autres.map(function(a){ return lire(a.id,null,[]).catch(function(){ return null; }); });
+    enVol[cle]=Promise.all([lire(CONFIG.calendarId,null,[])].concat(autres)).then(function(t){
+      var items=t[0];
+      CONFIG.autres.forEach(function(a,i){ if(t[i+1]) items=items.filter(function(ev){ return !a.remplace.test(norm(ev.summary)); }).concat(t[i+1]); });
+      ranger(items,debut,fin); delete enVol[cle];
+    }, function(e){ delete enVol[cle]; throw e; });
     return enVol[cle];
   }
   var pretCal=null;
@@ -575,16 +581,39 @@
     montrer();
   }
 
-  /* =================== Prochaines dates (pages thématiques) =================== */
+  /* =================== Prochaines dates (pages thématiques), au style de Horaires =================== */
   var pds=document.querySelectorAll("[data-prochaines]");
   if(pds.length){
-    var a1=cleJour(new Date());
-    charger(a1,ajout(a1,90)).then(function(){
+    var a1=cleJour(new Date()), horizon=120;
+    var correspond=function(motifs,h){
+      var t=norm(h.t); if(h.k.alerte) t=t.replace(/^pas d(e |')/,"");
+      return motifs.some(function(m){ return m.test(t); });
+    };
+    var trouver=function(motifs,jours){
+      var r=[]; joursEntre(a1,ajout(a1,jours)).forEach(function(j){ (cache[j]||{heures:[]}).heures.forEach(function(h){ if(correspond(motifs,h)) r.push([j,h]); }); }); return r;
+    };
+    var montrerPD=function(z,motifs,n){
+      var r=trouver(motifs,horizon); if(!r.length){ z.hidden=true; return; }
+      var vus=r.slice(0,n), parJour={}, ordre=[];
+      vus.forEach(function(x){ if(!parJour[x[0]]){ parJour[x[0]]=[]; ordre.push(x[0]); } parJour[x[0]].push(x[1]); });
+      z.querySelector(".pd-jours").innerHTML=ordre.map(function(j){
+        return '<section class="ag-jour'+(j===a1?' auj':'')+'"><h3>'+maj(dateLongue(j,j.slice(0,4)!==a1.slice(0,4)))+'<span class="ag-fete">'+enteteFetes(j)+'</span></h3><ul class="ev-liste">'+parJour[j].map(function(h){return ligne(h,j,true);}).join("")+'</ul></section>';
+      }).join("");
+      var plus=z.querySelector(".pd-plus"); plus.hidden=r.length<=n&&horizon>=366; z.hidden=false;
+      plus.onclick=function(){
+        var suite=function(){ montrerPD(z,motifs,n+5); };
+        if(r.length<=n+5&&horizon<366){ plus.disabled=true; charger(a1,ajout(a1,366)).then(function(){ horizon=366; plus.disabled=false; suite(); }); } else suite();
+      };
+    };
+    var faire=function(){
       pds.forEach(function(z){
-        var mots=norm(z.dataset.prochaines).split(",").map(function(m){return m.trim();}).filter(Boolean), r=[];
-        joursEntre(a1,ajout(a1,90)).forEach(function(j){ cache[j].heures.forEach(function(h){ if(!mots.length||mots.some(function(m){return norm(h.t+" "+h.desc).indexOf(m)>=0;})) r.push([j,h]); }); });
-        z.querySelector(".pd-liste").innerHTML=r.length?r.slice(0,3).map(function(x){return '<li class="'+(x[1].k.alerte?'alerte':'')+'"><time>'+maj(dateLongue(x[0]))+' · '+heure(x[1].d)+'</time><span>'+(x[1].k.alerte?'⚠ ':'')+esc(x[1].t)+'</span></li>';}).join(""):'<li class="pd-attente">Pas de date prévue pour le moment.</li>';
+        var motifs=[]; try{ motifs=JSON.parse(z.dataset.prochaines).map(function(m){ return new RegExp(m); }); }catch(e){}
+        if(!motifs.length) return;
+        if(trouver(motifs,horizon).length<5&&horizon<366){ charger(a1,ajout(a1,366)).then(function(){ horizon=366; montrerPD(z,motifs,5); }); }
+        montrerPD(z,motifs,5);
       });
-    },function(){ pds.forEach(function(z){ z.querySelector(".pd-liste").innerHTML='<li class="pd-attente">Consultez l\'agenda de la paroisse.</li>'; }); });
+    };
+    charger(a1,ajout(a1,horizon)).then(faire,function(){});
+    fetes().then(function(){ if(couvert[a1]) faire(); });
   }
 })();

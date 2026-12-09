@@ -4,6 +4,14 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "misericordia\\b"
+   ],
+   "recherche": "Misericordiae"
+  },
+  {
    "type": "image",
    "src": "/images/misericordiae-1.webp",
    "alt": ""

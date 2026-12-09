@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "^adoration",
+    "salut du saint sacrement"
+   ],
+   "recherche": "adoration"
+  },
+  {
    "type": "texte",
    "html": "<h2>Adorer l’Eucharistie</h2>"
   },

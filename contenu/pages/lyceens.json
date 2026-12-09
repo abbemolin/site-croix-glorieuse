@@ -4,6 +4,15 @@
  "description": "",
  "blocs": [
   {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "aumonerie lyceens",
+    "lycee"
+   ],
+   "recherche": "aumônerie"
+  },
+  {
    "type": "texte",
    "html": "<p>Tous les vendredis de 19h30 à 21h30 (Messe à 18h30), pour les lycéens avec l'abbé Molin et quelques étudiants.</p>"
   },
