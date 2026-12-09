@@ -1,0 +1,44 @@
+{
+ "titre": "Les anges",
+ "rubrique": null,
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p>Les Anges</p>"
+  },
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/chapelets-3.webp",
+     "alt": "",
+     "lien": "/452-les-anges-gardiens",
+     "titre": "Rosaire La Reine des Anges"
+    },
+    {
+     "src": "/images/chapelets-5.webp",
+     "alt": "",
+     "lien": "/96-chapelet-de-saint-michel",
+     "titre": "Chapelet et litanies de Saint Michel"
+    },
+    {
+     "src": "/images/les-anges-1.webp",
+     "alt": "",
+     "lien": "/saint-michel",
+     "titre": "Un mois avec saint Michel"
+    },
+    {
+     "src": "/images/les-anges-2.webp",
+     "alt": "",
+     "lien": "/287-conjuration-des-saints-anges",
+     "titre": "Conjuration des Saints Anges"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/les-anges"
+ ],
+ "hors_menu": true
+}

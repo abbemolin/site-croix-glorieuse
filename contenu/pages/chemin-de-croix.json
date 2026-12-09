@@ -1,0 +1,118 @@
+{
+ "titre": "Chemin de Croix",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Le chemin de Croix est médité tous les vendredis de Carême à 17h45.</h3>"
+  },
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/chemin-de-croix-1.webp",
+     "alt": "",
+     "lien": "/481-cdc-marie-coredemptrice-mediatrice-et-avocate",
+     "titre": "Chemin de Croix avec Marie Corédemptrice, Médiatrice et Avocate"
+    },
+    {
+     "src": "/images/chemin-de-croix-2.webp",
+     "alt": "",
+     "lien": "/419-cdc-herrade-de-landsberg",
+     "titre": "Chemin de Croix avec les enfants de l'école Herrade de Landsberg"
+    },
+    {
+     "src": "/images/chemin-de-croix-3.webp",
+     "alt": "",
+     "lien": "/107-cdc-avec-ste-mm",
+     "titre": "Chemin de Croix avec Sainte Marie Madeleine médité par l'abbé Nicolas Tousch"
+    },
+    {
+     "src": "/images/chemin-de-croix-4.webp",
+     "alt": "",
+     "lien": "https://cdn.website-editor.net/s/3339e75fd3364ae2b2270b0884efa142/files/uploaded/CHEMIN%2520DE%2520CROIX%25201%2520A.pdf?Expires=1799258103&Signature=sjvCB8SpquwdWJFXfo5guQlHyF8AsQNnaVWRGfByZJhye1ctr2hvOJznIhxsa0SIykvTcqtpR3FZWTk7TnUKnfumJQU4l8eVD3-xQhRD1hN3MImRxlMCSTihyg1nuItAnuK4Z4W6aazbIMnvuGNQXdxSXusmETCLTk6fJO3VAoeizJIuSKxtRxNsyveE83kFeDVSO3IqBeLV44ZxrgkpuD7GIdBOZ6KrZGD4fx7ConFCOos55C~zLIQVxino999Iry~kfzJ-U5MJpXLRQrlCgANHwdii-itPP43RZcrwxbi~j6d0vhEeGBxFA4UgnrkmmZkWVNKCvHOaHvXVji5MKw__&Key-Pair-Id=K2NXBXLF010TJW",
+     "titre": "Chemin de Croix médité",
+     "texte": "« Ma vie nul ne la prend, mais c’est moi qui la donne ! »"
+    },
+    {
+     "src": "/images/chemin-de-croix-5.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-des-malades",
+     "titre": "Chemin de Croix des malades",
+     "texte": "Jésus s'adrese aux malades dans un coeur à coeur"
+    },
+    {
+     "src": "/images/chemin-de-croix-6.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-avec-marie",
+     "titre": "« Marie retenait tous ces événements, les méditant dans son cœur »",
+     "texte": "Colloque intérieur de Marie"
+    },
+    {
+     "src": "/images/chemin-de-croix-7.webp",
+     "alt": "",
+     "lien": "/93-cdc-nd-des-douleurs",
+     "titre": "Chemin de Croix avec Notre Dame des douleurs"
+    },
+    {
+     "src": "/images/chemin-de-croix-8.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-des-pensées-de-jésus",
+     "titre": "Les pensées du Coeur de Jésus",
+     "texte": "Colloque intérieur de Jésus"
+    },
+    {
+     "src": "/images/chemin-de-croix-9.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-avec-saint-joseph",
+     "titre": "Chemin de Croix avec Saint Joseph",
+     "texte": "\"Il n’a pas versé son sang pour le nom du Christ, mais c’est son amour pour Jésus qui a fait de sa vie un long martyre\""
+    },
+    {
+     "src": "/images/chemin-de-croix-10.webp",
+     "alt": "",
+     "lien": "https://cdn.website-editor.net/s/3339e75fd3364ae2b2270b0884efa142/files/uploaded/06%2520CHEMIN%2520DE%2520LUMIERE%2520B.pdf?Expires=1799258103&Signature=EoonQwJswRHEk-hpOXF85aOrtyU7DAsCyX60523jALxT~3gQTwPFA03~OBJh2snCyo2NQj0YCywLyB5IKbmnBM4X18Urjs8qmXKodDAinGBt367rpx6auGzngjqVBlTlGH1CIMg2MQ4l~sjD1ED~VcEyYfxFcXoWBX8prbXytioqagUHBAwwdUJZNuxbRb9ErdttX~aUVZtrey1LcUDWv6g1LlztjHtqy~2todGrmJnFHicXF-nP0Ddkk0JBXwOrEjSDxv7NN2CLhHVklhCF3amG~reh1NMVfWU~vdwv08aUF0Rnzku8kL7w7jOcWEQfmHHBBQdAHeTc8mzB7Pxlqw__&Key-Pair-Id=K2NXBXLF010TJW",
+     "titre": "Chemin de lumière",
+     "texte": "Après Pâques, méditer la Réssurection du Christ"
+    },
+    {
+     "src": "/images/chemin-de-croix-11.webp",
+     "alt": "",
+     "lien": "/il-sest-livré",
+     "titre": "Il s'est livré",
+     "texte": "Unissons-nous à Marie et suivons Jésus sur son chemin de croix. Avec elle, méditons les paroles de saint Paul « Il m’a aimé et Il s’est livré pour moi » (Galates 2, 20) ..."
+    },
+    {
+     "src": "/images/chemin-de-croix-12.webp",
+     "alt": "",
+     "lien": "/cdc-kuder",
+     "titre": "Chemin de Croix méditatif des stations de René Kuder",
+     "texte": "en l'église Sainte Madeleine de Strasbourg"
+    },
+    {
+     "src": "/images/chemin-de-croix-13.webp",
+     "alt": "",
+     "lien": "/135-cdc-dollmann",
+     "titre": "Chemin de Croix avec Monseigneur Vincent Dollmann"
+    },
+    {
+     "src": "/images/chemin-de-croix-14.webp",
+     "alt": "",
+     "lien": "/72-cdc-gouyaud",
+     "titre": "Chemin de croix médité par le chanoine Christian Gouyaud"
+    },
+    {
+     "src": "/images/chemin-de-croix-15.webp",
+     "alt": "",
+     "lien": "/73-cdc-chretiens-persecutes",
+     "titre": "Chemin de Croix pour les chréiens persécutés",
+     "texte": "médité par le Chanoine Christian Gouyaud"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/chemin-de-croix"
+ ]
+}

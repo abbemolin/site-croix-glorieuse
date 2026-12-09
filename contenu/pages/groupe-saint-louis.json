@@ -1,0 +1,23 @@
+{
+ "titre": "Groupe saint Louis",
+ "rubrique": "former",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p><strong><strong>Les étudiants et jeunes professionnels de la paroisse se retrouvent 2 fois par mois le mardi de 19h30 à 21h30 pour une soirée de formation et une soirée d'adoration et de confession.</strong> </strong></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Pour rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/EOZiGW5lynS5l0lIIPQ9gK"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/etudiants-et-jeunes-professionels"
+ ]
+}

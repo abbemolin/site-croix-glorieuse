@@ -1,0 +1,31 @@
+{
+ "titre": "Maraudes",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Rejoindre la maraude",
+     "lien": "https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h3><strong>Date des maraudes (rdv à 19h30 au presbytère / 2 quai Charles Frey)</strong></h3>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe frameborder=\"0\" height=\"600\" scrolling=\"no\" src=\"https://calendar.google.com/calendar/embed?height=600&amp;wkst=2&amp;ctz=Europe%2FParis&amp;showPrint=0&amp;mode=AGENDA&amp;showTitle=0&amp;showTabs=0&amp;showCalendars=0&amp;showTz=0&amp;src=ZmQ2ZjljNWM2YTMzZmVjYWUzYjAzM2EwYWZlMzdkOTIxNTk5ZjNmMTA2YWVkYjUxNTQ2YTVmZWVhYTkyNzhjZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&amp;color=%237cb342\" style=\"border-width:0\" title=\"Embedded content\" width=\"800\"></iframe>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Etre au service du Christ</h3><h3><br></h3><p><em>Alors le Roi dira à ceux qui seront à sa droite : “Venez, les bénis de mon Père, recevez en héritage le Royaume préparé pour vous depuis la fondation du monde. Car j’avais faim, et vous m’avez donné à manger ; j’avais soif, et vous m’avez donné à boire ; j’étais un étranger, et vous m’avez accueilli ; j’étais nu, et vous m’avez habillé ; j’étais malade, et vous m’avez visité ; j’étais en prison, et vous êtes venus jusqu’à moi !”</em></p><p>Mt 25, 34-36</p><h3>Comment participer aux maraudes ?</h3><h3><br></h3><p>- en <a href=\"https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw\">rejoignant le groupe</a> pour avoir toutes les informations pratiques;</p><p>- en déposant à l'église vos dons :</p><p><strong>1. Intendance</strong></p><p>- boites de conserve sans nécessité de réchauffer (thon, sardines, maïs, sucré comme des salades de fruits)</p><p>- plats individuels déjà prêts</p><p>- barres céréales</p><p>- gâteaux salés et sucrés</p><p><strong>2. Vêtements</strong></p><p>- couvertures</p><p>- gros pulls</p><p>- bonnets</p><p>- gants</p><p><strong>3. Produits de première nécessité</strong></p><p>- brosse à dent</p><p>- dentifrice</p><p>- savon</p><h3><br></h3>"
+  }
+ ],
+ "ancien": [
+  "/maraudes"
+ ]
+}

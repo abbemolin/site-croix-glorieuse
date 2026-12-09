@@ -1,0 +1,23 @@
+{
+ "titre": "Nettoyage de l'église",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p>Notre église est belle grâce à des petites mains au grand cœur ! C’est aussi un bien commun, c’est-à-dire un bien pour tous et par tous !</p><p><strong>Toutes les bonnes volontés sont bienvenues tous les premiers samedis du mois</strong> (de 9h30 à 11h environ).</p><p>Comme il est bon d’être entre 8 et 10 personnes, merci de vous inscrire :</p>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom :",
+    "Email:",
+    "Téléphone:"
+   ],
+   "a_revoir": true
+  }
+ ],
+ "ancien": [
+  "/nettoyage-de-léglise"
+ ]
+}

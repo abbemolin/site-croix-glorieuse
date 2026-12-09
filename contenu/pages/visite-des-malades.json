@@ -1,0 +1,24 @@
+{
+ "titre": "Visite des malades",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h2>Vous voulez visiter des malades ou des personnes âgées ?</h2><h2>Vous connaissez des personnes qui voudraient être visitées ?</h2><h2>Vous souhaitez recevoir une visite ?</h2><h3>Rejoignez l'équipe des visiteurs de la paroisse !</h3>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom :",
+    "Email:",
+    "Téléphone:",
+    "Message:"
+   ],
+   "a_revoir": true
+  }
+ ],
+ "ancien": [
+  "/visite-des-malades"
+ ]
+}

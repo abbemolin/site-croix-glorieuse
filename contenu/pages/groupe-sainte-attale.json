@@ -1,0 +1,40 @@
+{
+ "titre": "Groupe sainte Attale",
+ "rubrique": "former",
+ "description": "",
+ "blocs": [
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/Kji9DwYN5Ve56wTLMkSibs"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Le groupe sainte Attale réunit une fois par mois le vendredi de 9h à 10h les femmes de la paroisse pour une formation catéchétique basée sur l'écriture sainte et la spiritualité.</strong></p><br><p><strong>Chapelet à l'église Saint Louis à 8h40</strong></p><p><strong>Formation au presbytère de 9h à 10h</strong></p>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Dates des rencontres 2026-2027 :</p><p>25 septembre</p><p>16 octobre</p><p>20 novembre</p><p>11 décembre</p><p>8 janvier</p><p>12 février</p><p>12 mars</p><p>9 avril</p><p>21 mai</p><p>18 juin</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/Kji9DwYN5Ve56wTLMkSibs"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<ul><li><p>Sainte Attale</p><p>Abbesse (★ v. 690 † v. 741).</p><br><p>Fille d’Adalbert, duc d’Alsace, et de Gerlinde. Elle prit le voile à l’abbaye de Hohenbourg, dirigée par sa tante sainte Odile ©, et, vers 718, devint la première abbesse du couvent que son père venait de fonder sur le site de Saint-Étienne à Strasbourg. Après sa mort, de nombreux miracles la firent classer au rang des saints. Ces détails fournis par la Vita, rédigée par Conrad Mendevin (1270-80), se trouvent confirmés par des témoignages du culte, attestés dès le Xe s. dans le diocèse de Strasbourg, où il est resté confiné (fête 5.12). L’église Saint-Étienne conserve comme relique sa main, sertie dans un reliquaire précieux (XIIe et XVe s.), ainsi qu’une tenture du XVe s., qui relate la donation de l’abbaye et la recherche des reliques.</p><p>Louis Schlaefli (1982)</p><br><p>Sources :</p><p>Sitzmann, Dictionnaire de biographie des hommes célèbres de l’Alsace, I, p. 62 ; M. Barth, « Die Legende u. Verehrung der hl. Attala, der ersten Aebtissin von St. Stephan in Strassburg », Archiv für elsässische Kirchengeschichte, II, 1927, p. 89-206 ; X. Ohresser, Sainte Attale, Strasbourg, 1955, - Iconographie : ibid.</p></li></ul>"
+  }
+ ],
+ "ancien": [
+  "/groupe-sainte-attale"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "titre": "Musique sacrée",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Contactez le chef de choeur",
+     "lien": "tel:06 08 64 80 86"
+    }
+   ]
+  },
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/musique-sacree-1.webp",
+     "alt": "",
+     "lien": "/musique-sacree/",
+     "titre": "Présentation"
+    },
+    {
+     "src": "/images/musique-sacree-2.webp",
+     "alt": "",
+     "lien": "/musique-sacree/",
+     "titre": "Extraits musicaux"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Présentation</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3><em>La paroisse La Croix Glorieuse a inscrit dans ses objectifs principaux la beauté de la Liturgie ainsi que la sauvegarde et la transmission du patrimoine musical suscité par l’Eglise depuis plus d’un millénaire, allant du chant grégorien aux grandes œuvres polyphoniques. Le répertoire de la musique sacrée n’a pas été composé pour le concert, mais bel et bien pour la Liturgie.</em></h3><h3><em><br></em></h3><h3><em>La paroisse La Croix Glorieuse souhaite ainsi replacer véritablement ces œuvres autant que possible dans le contexte original de leur création, à savoir la liturgie. Pour ce faire, elle s'appuie sur le chœur Laudem gloriae et ses organistes.</em><br></h3>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Contactez le chef de choeur",
+     "lien": "tel:06 08 64 80 86"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Le chœur « Laudem gloriae »</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Le chœur <em>Laudem gloriae</em> est la chorale de la paroisse La Croix Glorieuse de Strasbourg, qui est sise à l'église St Louis (centre ville).</p><p>Créé en 1994 et dirigé par Etienne STOFFEL, c'est une chorale mixte actuellement composée d'une quinzaine de choristes. Il assure la partie musicale des célébrations selon la forme extraordinaire du rite romain.</p><p>Son répertoire se compose de parties distinctes et complémentaires :</p><ul><li>le chant grégorien des dimanches et fêtes, qui est partie intégrante des célébrations dans la forme extraordinaire tout au long de l'année liturgique ;</li><li>de diverses formes de musique sacrée polyphonique : messes et motets de toutes époques depuis la fin du Moyen-Age et la Renaissance jusqu'au XXème siècle, en passant par l'époque baroque, Bach, Mozart, Haydn, Liszt, Franck, Duruflé, etc...</li></ul><p>Les répétitions sont hebdomadaires sauf en périodes de vacances. Elles ont lieu généralement le jeudi à 19h30 ou 20h30 selon les cas et durent en moyenne 1h45. La chorale répète dans une salle du presbytère paroissial, et si nécessaire à l'église St Louis.</p><p>A l'occasion de grandes fêtes et de circonstances exceptionnelles, le chœur peut être complété par des solistes pour l’interprétation d'œuvres pour solistes, chœur et instruments.</p>"
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Nos musiciens</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>MAÎTRE DE CHAPELLE : ETIENNE STOFFEL</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Violoncelliste et chef de chœur, <em>Chevalier de l’Ordre des Arts et des Lettres</em>, titulaire de 1ers prix du Conservatoire National Supérieur de Musique de Paris, Etienne Stoffel a enseigné le violoncelle, la musique de chambre et le chant grégorien aux Conservatoires de Metz et de Colmar entre 1972 et 1985, puis au Conservatoire de Strasbourg et la Haute Ecole des Arts du Rhin jusqu’en 2014.</p><p>En 1975, il a fondé le <em>Centre d’Etudes Grégoriennes de Metz</em>, puis en 1996 l'<em>Ensemble Trecanum</em>, groupe vocal de musique sacrée médiévale qui est invité à chanter dans toute l’Europe, et dont il est le directeur artistique.</p><p>Maître de Chapelle à la Paroisse La Croix Glorieuse de Strasbourg, Etienne Stoffel y dirige le Chœur <em>Laudem Gloriae</em>, fondé en 1994 dans le cadre de la Communauté traditionnelle St Arbogast, avant de devenir la chorale paroissiale de La Croix Glorieuse à Strasbourg.</p>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom :",
+    "Email:",
+    "Téléphone:"
+   ],
+   "a_revoir": true
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Extraits musicaux</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>motet <strong>Laetatus sum, Bernard LIENHARDT</strong></h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Enregistrement du motet lors du concert du 8 mai 2014</strong>, offert pour le 25e anniversaire de la paroisse</p>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe frameborder=\"0\" height=\"102px\" scrolling=\"no\" src=\"https://anchor.fm/florent-molin/embed/episodes/Laetatus-sum---Bernard-Lienhardt-e1ta85v\" title=\"Embedded content\" width=\"400px\"></iframe>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Ténèbres du vendredi Saint</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Enregistrement 2022</strong></p>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe frameborder=\"0\" height=\"102px\" scrolling=\"no\" src=\"https://anchor.fm/florent-molin/embed/episodes/Tnbres-du-Vendredi-Saint-e1ta8d3\" title=\"Embedded content\" width=\"400px\"></iframe>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom :",
+    "Email:",
+    "Téléphone:"
+   ],
+   "a_revoir": true
+  }
+ ],
+ "ancien": [
+  "/musiquesacree",
+  "/présentation",
+  "/extraits-musicaux"
+ ]
+}

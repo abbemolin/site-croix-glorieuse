@@ -1,0 +1,49 @@
+{
+ "titre": "Toutes nos propositions de services",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Vous souhaitez rendre service de façon ponctuelle ou plus régulière sur l’année ?</h3><p>Merci pour votre aide !</p>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom et Prénom",
+    "Email:",
+    "Téléphone:",
+    "Services à l'église",
+    "Accueil et convivialité à l'église le dimanche",
+    "Veille Orante pendant la semaine",
+    "Entretien des linges liturgiques",
+    "Accompagnement des enfants de choeur",
+    "Rejoindre la chorale",
+    "Service des fleurs",
+    "Aide à la formation",
+    "Catéchisme et aide aux jeunes enfants",
+    "Accompagnement du groupe des jeunes",
+    "Charité et mission",
+    "Evangélisation",
+    "Visite des malades",
+    "Maraudes",
+    "Pour les manuels",
+    "Ménage de l'église",
+    "Petits travaux",
+    "Couture",
+    "Communication",
+    "Graphisme et mise en page des supports de communication",
+    "Reportage photo et vidéo",
+    "Animation des réseaux sociaux",
+    "Autres propositions",
+    "Participer",
+    "En cochant cette case, j'accepte de partager mes réponses au formulaire à la paroisse La Croix glorieuse. Ces informations sont confidentielles et ne seront en aucun cas partagées à un tiers."
+   ],
+   "a_revoir": true
+  }
+ ],
+ "ancien": [
+  "/proposer-vos-services",
+  "/proposer-un-service"
+ ]
+}

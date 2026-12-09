@@ -1,0 +1,369 @@
+{
+ "nom": "La Croix glorieuse",
+ "sousTitre": "Paroisse personnelle · Strasbourg",
+ "url": "https://nouveau.croix-glorieuse.org",
+ "phrase": "Messe selon le missel traditionnel en union avec le Pape et l'Archevêque de Strasbourg",
+ "eglise": {
+  "nom": "Église Saint-Louis-en-ville",
+  "adresse": "11 rue Saint-Louis, 67000 Strasbourg"
+ },
+ "secretariat": {
+  "adresse": "2 quai Charles Frey, Strasbourg",
+  "telephone": "03 88 36 08 42",
+  "email": "secretariat@croix-glorieuse.org"
+ },
+ "boutons": [
+  {
+   "titre": "Faire célébrer une messe",
+   "lien": "/faire-celebrer-une-messe/"
+  },
+  {
+   "titre": "Faire un don",
+   "lien": "/nous-aider/"
+  }
+ ],
+ "reseaux": [
+  {
+   "titre": "Instagram",
+   "lien": "https://www.instagram.com/paroissesaintlouis"
+  },
+  {
+   "titre": "WhatsApp",
+   "lien": "https://chat.whatsapp.com/BWfpf5rkl5WJX1rIuRb1kq"
+  }
+ ],
+ "menu": [
+  {
+   "id": "horaires",
+   "titre": "Horaires et agenda",
+   "lien": "/horaires/",
+   "description": "Messes, confessions, adoration et activités, jour par jour.",
+   "groupes": [
+    {
+     "titre": "Venir à la messe",
+     "liens": [
+      {
+       "titre": "Horaires et agenda",
+       "lien": "/horaires/"
+      },
+      {
+       "titre": "Textes de la messe du jour",
+       "lien": "/textes/"
+      },
+      {
+       "titre": "Faire célébrer une messe",
+       "lien": "/faire-celebrer-une-messe/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prier",
+   "titre": "Prier",
+   "lien": "/prier/",
+   "description": "La messe, l'adoration, les offices et les dévotions.",
+   "groupes": [
+    {
+     "titre": "La messe et les offices",
+     "liens": [
+      {
+       "titre": "Suivre la messe",
+       "lien": "/suivre-la-messe/"
+      },
+      {
+       "titre": "Adoration",
+       "lien": "/adoration/"
+      },
+      {
+       "titre": "Laudes et Vêpres",
+       "lien": "/laudes-et-vepres/"
+      }
+     ]
+    },
+    {
+     "titre": "Dévotions",
+     "liens": [
+      {
+       "titre": "Chapelets",
+       "lien": "/chapelets/"
+      },
+      {
+       "titre": "Chemin de Croix",
+       "lien": "/chemin-de-croix/"
+      },
+      {
+       "titre": "Neuvaines",
+       "lien": "/neuvaines/"
+      }
+     ]
+    },
+    {
+     "titre": "Avec les saints",
+     "liens": [
+      {
+       "titre": "Lettres à Marie",
+       "lien": "/lettres-a-marie/"
+      },
+      {
+       "titre": "Miséricorde divine",
+       "lien": "/misericorde-divine/"
+      },
+      {
+       "titre": "Un mois avec…",
+       "lien": "/un-mois-avec/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sacrements",
+   "titre": "Sacrements",
+   "lien": "/sacrements/",
+   "description": "Demander un sacrement et s'y préparer.",
+   "groupes": [
+    {
+     "titre": "Entrer dans la vie chrétienne",
+     "liens": [
+      {
+       "titre": "Baptême d'un enfant",
+       "lien": "/bapteme/"
+      },
+      {
+       "titre": "Baptême d'un adulte",
+       "lien": "/bapteme-adulte/"
+      },
+      {
+       "titre": "Confirmation",
+       "lien": "/confirmation/"
+      }
+     ]
+    },
+    {
+     "titre": "Se réconcilier",
+     "liens": [
+      {
+       "titre": "Confession",
+       "lien": "/confession/"
+      }
+     ]
+    },
+    {
+     "titre": "Les étapes de la vie",
+     "liens": [
+      {
+       "titre": "Mariage",
+       "lien": "/mariage/"
+      },
+      {
+       "titre": "Onction des malades",
+       "lien": "/onction-des-malades/"
+      },
+      {
+       "titre": "Funérailles",
+       "lien": "/funerailles/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "former",
+   "titre": "Se former",
+   "lien": "/se-former/",
+   "description": "Catéchisme, aumôneries, groupes d'étudiants et d'adultes.",
+   "groupes": [
+    {
+     "titre": "Enfants et adolescents",
+     "liens": [
+      {
+       "titre": "Inscriptions 2026-2027",
+       "lien": "/inscriptions/"
+      },
+      {
+       "titre": "Catéchisme",
+       "lien": "/catechisme/"
+      },
+      {
+       "titre": "Patronage Saint Louis",
+       "lien": "/patronage/"
+      },
+      {
+       "titre": "Scoutisme",
+       "lien": "/scoutisme/"
+      },
+      {
+       "titre": "Collégiens",
+       "lien": "/collegiens/"
+      },
+      {
+       "titre": "Lycéens",
+       "lien": "/lyceens/"
+      },
+      {
+       "titre": "Écoles",
+       "lien": "/ecoles/"
+      }
+     ]
+    },
+    {
+     "titre": "Étudiants et jeunes pros",
+     "liens": [
+      {
+       "titre": "Groupe saint Louis",
+       "lien": "/groupe-saint-louis/"
+      },
+      {
+       "titre": "Misericordiae",
+       "lien": "/misericordiae/"
+      }
+     ]
+    },
+    {
+     "titre": "Adultes",
+     "liens": [
+      {
+       "titre": "Catéchisme élémentaire pour les adultes",
+       "lien": "/catechisme-adultes/"
+      },
+      {
+       "titre": "Groupe sainte Attale",
+       "lien": "/groupe-sainte-attale/"
+      },
+      {
+       "titre": "Cana",
+       "lien": "/cana/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engager",
+   "titre": "S'engager",
+   "lien": "/s-engager/",
+   "description": "Fraternités, services et activités de la paroisse.",
+   "groupes": [
+    {
+     "titre": "Vivre en fraternité",
+     "liens": [
+      {
+       "titre": "Cor Unum",
+       "lien": "/cor-unum/"
+      }
+     ]
+    },
+    {
+     "titre": "Servir la liturgie",
+     "liens": [
+      {
+       "titre": "Service de messe",
+       "lien": "/service-de-messe/"
+      },
+      {
+       "titre": "Musique sacrée",
+       "lien": "/musique-sacree/"
+      },
+      {
+       "titre": "Fleurs",
+       "lien": "/fleurs/"
+      },
+      {
+       "titre": "Couture — ouvroir liturgique",
+       "lien": "/couture/"
+      },
+      {
+       "titre": "Nettoyage de l'église",
+       "lien": "/nettoyage/"
+      }
+     ]
+    },
+    {
+     "titre": "Servir les autres",
+     "liens": [
+      {
+       "titre": "Maraudes",
+       "lien": "/maraudes/"
+      },
+      {
+       "titre": "Visite des malades",
+       "lien": "/visite-des-malades/"
+      },
+      {
+       "titre": "Évangélisation",
+       "lien": "/evangelisation/"
+      },
+      {
+       "titre": "Veille orante",
+       "lien": "/veille-orante/"
+      },
+      {
+       "titre": "Toutes nos propositions de services",
+       "lien": "/services/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paroisse",
+   "titre": "La paroisse",
+   "lien": "/la-paroisse/",
+   "description": "Qui nous sommes, les nouvelles, nous contacter.",
+   "groupes": [
+    {
+     "titre": "Nous connaître",
+     "liens": [
+      {
+       "titre": "Notre histoire",
+       "lien": "/notre-histoire/"
+      },
+      {
+       "titre": "Première visite ?",
+       "lien": "/premiere-visite/"
+      },
+      {
+       "titre": "Des questions ?",
+       "lien": "/des-questions/"
+      }
+     ]
+    },
+    {
+     "titre": "Nouvelles",
+     "liens": [
+      {
+       "titre": "Actualités",
+       "lien": "/actualites/"
+      },
+      {
+       "titre": "La lettre du dimanche",
+       "lien": "/lettre/"
+      },
+      {
+       "titre": "Blog de L.D",
+       "lien": "http://blog.croix-glorieuse.org"
+      }
+     ]
+    },
+    {
+     "titre": "Pratique",
+     "liens": [
+      {
+       "titre": "Contact",
+       "lien": "/contact/"
+      },
+      {
+       "titre": "Librairie paroissiale",
+       "lien": "/librairie/"
+      },
+      {
+       "titre": "Nous aider",
+       "lien": "/nous-aider/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

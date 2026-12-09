@@ -1,0 +1,23 @@
+{
+ "titre": "Veille orante",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p>Nous sommes quelques uns à assurer une « veille orante » à l’église<strong> <strong>afin que celle-ci reste ouverte pendant de larges plages horaires pour accueillir les personnes</strong></strong> en quête de silence et de sens ou simplement les visiteurs. N’est-ce pas le premier service que nous puissions rendre à ce monde déchristianisé ? Et quel honneur et quelle grâce de garder Celui qui nous garde !</p><p>N’hésitez pas à vous porter volontaire pour assurer ce service !</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "S'inscrire à la veille orante",
+     "lien": "https://docs.google.com/spreadsheets/d/13eVrgQqrbN79kqpmlxf79nkO1EXYZDDv/edit?usp=sharing&ouid=105710996509159137326&rtpof=true&sd=true"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/veille-orante"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "titre": "Cana",
+ "rubrique": "former",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p><strong>Les 4 équipes Cana de la paroisse se réunissent tous les mois avec un abbé pour approfondir un thème en lien avec la spiritualité conjugale et familiale.</strong></p><br><p>Le thème de chaque réunion est préparé en couple par des travaux dirigés (préparés par les chanoines de l'abbaye de Lagrasse), dont la synthèse et l’approfondissement est fait au cours de la soirée pendant un bon repas !</p><br><p>Chaque équipe est composée de 3 ou 4 couples, il est possible de constituer une nouvelle équipe en contactant la paroisse.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Contact",
+     "lien": "mailto:secretariat@croix-glorieuse.org"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/cana"
+ ]
+}

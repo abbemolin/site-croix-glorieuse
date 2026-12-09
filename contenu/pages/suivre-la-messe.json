@@ -1,0 +1,430 @@
+{
+ "titre": "Suivre la messe",
+ "rubrique": "prier",
+ "modele": "suivre-la-messe",
+ "description": "Première fois à la messe selon le missel traditionnel ? Le missel, le déroulement, les gestes et les réponses en latin.",
+ "textes": {
+  "titre": "Suivre la Messe selon le missel traditionnel",
+  "intro": "Vous venez pour la première fois à Saint-Louis ? Soyez les bienvenus. Cette page vous donne l'essentiel pour suivre la messe : le missel, le déroulement, les gestes et les réponses en latin. Inutile de tout retenir d'un coup : le plus important est de prier avec l'Église.",
+  "frise_titre": "La messe en 2 minutes",
+  "frise_intro": "Faites défiler les grandes étapes. Touchez-en une pour en savoir plus.",
+  "missel_intro": "Le missel contient toutes les prières de la messe, en latin, avec la traduction française en regard. Il se compose de deux parties qui se complètent :\n- **L'ordinaire**, au milieu du livre : les prières qui reviennent à chaque messe.\n- **Le propre** : les textes qui changent chaque jour (introït, collecte, épître, évangile…), classés selon le temps liturgique et les fêtes des saints.\n\nLes premières fois, suivez simplement l'ordinaire ; au fil des dimanches, vous passerez sans peine de l'un à l'autre grâce aux signets.",
+  "missel_barroux": "Pour vous procurer un missel, nous vous conseillons le **Missel du Barroux** : un missel quotidien complet, latin-français, clair et solide, qui vous accompagnera toute votre vie.",
+  "missel_tel": "Pas encore de missel ? Les textes de la messe du jour sont sur ce site, en latin et en français : touchez le bouton « Textes » à côté de la messe, dans l'encadré « Aujourd'hui » de l'accueil ou dans l'agenda.",
+  "deroule_titre": "La messe, pas à pas",
+  "gestes_intro": "Les attitudes ne sont pas tout à fait les mêmes à la messe basse (messe lue, en semaine notamment) et à la grand'messe (messe chantée du dimanche). Les voici moment par moment. En cas de doute, demandez simplement à vos voisins.",
+  "latin_intro": "Le latin est la langue de l'Église : il unit les fidèles à travers les siècles et d'un pays à l'autre. Voici les réponses des fidèles, avec leur traduction. Ne vous inquiétez pas si vous ne les savez pas encore : on les apprend vite en écoutant.",
+  "parties_intro": "La messe traditionnelle se divise en deux grandes parties. Leurs noms remontent aux premiers siècles : les catéchumènes, qui se préparaient au baptême, quittaient l'église avant l'offertoire.",
+  "cat_titre": "La messe des catéchumènes",
+  "cat_sous": "On se prépare et l'on écoute la parole de Dieu.",
+  "fid_titre": "La messe des fidèles",
+  "fid_sous": "Le sacrifice du Christ est offert, puis l'on communie.",
+  "communion_titre": "La communion",
+  "communion": "La communion est donnée **à genoux, à la table de communion, et sur la langue**. Quand votre rang se lève, avancez-vous et agenouillez-vous à la table de communion. Le prêtre dit pour chacun : « Corpus Domini nostri Jesu Christi custodiat animam tuam in vitam æternam. Amen. » On ne répond rien : on reçoit l'hostie sur la langue, puis on regagne sa place.\n\nPour communier, il faut être catholique, en état de grâce (ne pas avoir commis de péché grave) et avoir respecté le jeûne eucharistique.\n\nSi vous ne communiez pas, vous pouvez vous avancer pour **recevoir une bénédiction** : agenouillez-vous et croisez les bras sur la poitrine.",
+  "dom_intro": "Le prêtre présente l'hostie en disant « Ecce Agnus Dei… ». On répond trois fois, en se frappant la poitrine :",
+  "dom_la": "Dómine, non sum dignus, ut intres sub tectum meum : sed tantum dic verbo, et sanábitur ánima mea.",
+  "dom_fr": "Seigneur, je ne suis pas digne que vous entriez sous mon toit, mais dites seulement une parole, et mon âme sera guérie.",
+  "fin_titre": "Une question ?",
+  "fin": "Les prêtres sont à votre disposition à la sortie de la messe. Vous pouvez aussi écrire au secrétariat : secretariat@croix-glorieuse.org."
+ },
+ "images": {
+  "hero": "/images/messe/hero.webp",
+  "missel": "/images/messe/missel.webp",
+  "barroux": "/images/messe/barroux.webp",
+  "communion": "/images/messe/communion.webp"
+ },
+ "moments": [
+  {
+   "id": "g1",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Procession",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "On se lève quand le prêtre et les servants entrent dans le chœur.",
+   "resume": "Le prêtre et les servants entrent : on se lève.",
+   "image": "/images/messe/g1.webp"
+  },
+  {
+   "id": "g2",
+   "partie": "cat",
+   "seulement": "grande",
+   "titre": "Aspersion (Asperges me)",
+   "basse": "Pas d'aspersion",
+   "grande": "Debout",
+   "commentaire": "Le dimanche, avant la grand'messe, le prêtre asperge les fidèles d'eau bénite : on fait le signe de croix quand l'eau nous atteint.",
+   "resume": "Le dimanche, le prêtre bénit l'assemblée avec l'eau bénite.",
+   "image": "/images/messe/g2.webp"
+  },
+  {
+   "id": "g3",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Prières au bas de l'autel",
+   "basse": "À genoux",
+   "grande": "Debout, la chorale chante l'introït",
+   "commentaire": "Au pied de l'autel, le prêtre récite le psaume 42 et le Confiteor : il se reconnaît pécheur avant de monter à l'autel.",
+   "resume": "Au pied de l'autel, le prêtre se prépare et demande pardon.",
+   "image": "/images/messe/g3.webp"
+  },
+  {
+   "id": "g4",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Introït, Kyrie, Gloria",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "Au Gloria, on incline la tête au nom de Jésus.",
+   "resume": "Le chant d'entrée, puis on implore et on loue Dieu.",
+   "image": "/images/messe/g4.webp"
+  },
+  {
+   "id": "g5",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Collecte",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "La prière du jour, que le prêtre dit au nom de tous. On répond Amen.",
+   "resume": "La prière du jour, dite au nom de tous.",
+   "image": "/images/messe/g5.webp"
+  },
+  {
+   "id": "g6",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Épître et graduel",
+   "basse": "Assis",
+   "grande": "Assis",
+   "commentaire": "Lecture d'une lettre des Apôtres, puis chant du graduel.",
+   "resume": "On écoute une lettre des Apôtres.",
+   "image": "/images/messe/g6.webp"
+  },
+  {
+   "id": "g7",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Évangile",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "Avec le prêtre, on trace trois petites croix avec le pouce : sur le front, sur les lèvres et sur le cœur.",
+   "resume": "On se lève pour écouter la parole du Christ.",
+   "image": "/images/messe/g7.webp"
+  },
+  {
+   "id": "g8",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Sermon",
+   "basse": "Assis",
+   "grande": "Assis",
+   "commentaire": "Le prêtre commente les textes du jour.",
+   "resume": "Le prêtre explique les textes du jour.",
+   "image": "/images/messe/g8.webp"
+  },
+  {
+   "id": "g9",
+   "partie": "cat",
+   "seulement": "",
+   "titre": "Credo",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "Le Credo est prié aux grandes fêtes et le dimanche. On fait la génuflexion à « Et incarnatus est ».",
+   "resume": "Ensemble, on proclame la foi de l'Église.",
+   "image": "/images/messe/g9.webp"
+  },
+  {
+   "id": "g10",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Offertoire",
+   "basse": "Assis",
+   "grande": "Assis (debout pour l'encensement)",
+   "commentaire": "Le prêtre offre le pain et le vin.",
+   "resume": "Le prêtre offre le pain et le vin.",
+   "image": "/images/messe/g10.webp"
+  },
+  {
+   "id": "g11",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Préface et Sanctus",
+   "basse": "Debout, on se met à genoux à la fin du Sanctus",
+   "grande": "Debout, on se met à genoux à la fin du Sanctus",
+   "commentaire": "La préface est un chant d'action de grâce ; elle s'achève par le Sanctus. Le servant sonne trois fois les cloches.",
+   "resume": "Une prière d'action de grâce, qui s'achève par le Sanctus.",
+   "image": "/images/messe/g11.webp"
+  },
+  {
+   "id": "g12",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Canon et consécration",
+   "basse": "À genoux",
+   "grande": "À genoux",
+   "commentaire": "Le cœur de la messe. À l'élévation, la clochette sonne : regardez l'hostie puis le calice, et inclinez-vous.",
+   "resume": "Le cœur de la messe : le pain et le vin deviennent le Corps et le Sang du Christ.",
+   "image": "/images/messe/g12.webp"
+  },
+  {
+   "id": "g13",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Pater noster et Agnus Dei",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "On prie le Notre Père avec le prêtre.",
+   "resume": "On prie le Notre Père et l'on se prépare à communier.",
+   "image": "/images/messe/g13.webp"
+  },
+  {
+   "id": "g14",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Communion",
+   "basse": "À genoux",
+   "grande": "À genoux",
+   "commentaire": "",
+   "resume": "Les fidèles reçoivent le Corps du Christ.",
+   "image": "/images/messe/g14.webp"
+  },
+  {
+   "id": "g15",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Postcommunion et Ite missa est",
+   "basse": "Debout",
+   "grande": "Debout",
+   "commentaire": "Dernière oraison, puis renvoi : on répond « Deo gratias ».",
+   "resume": "Une dernière prière, puis l'envoi.",
+   "image": "/images/messe/g15.webp"
+  },
+  {
+   "id": "g16",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Bénédiction",
+   "basse": "À genoux",
+   "grande": "À genoux",
+   "commentaire": "On fait le signe de croix.",
+   "resume": "Le prêtre bénit l'assemblée.",
+   "image": "/images/messe/g16.webp"
+  },
+  {
+   "id": "g17",
+   "partie": "fid",
+   "seulement": "",
+   "titre": "Dernier Évangile",
+   "basse": "Debout",
+   "grande": "Debout. Le Dernier Évangile est prié en silence par le prêtre",
+   "commentaire": "Le début de l'Évangile selon saint Jean. On fait la génuflexion à « Et Verbum caro factum est ».",
+   "resume": "Le début de l'Évangile selon saint Jean clôt la messe.",
+   "image": "/images/messe/g17.webp"
+  }
+ ],
+ "reponses": [
+  {
+   "moment": "g3",
+   "pretre": "Introíbo ad altáre Dei.",
+   "reponse": "Ad Deum qui lætíficat iuventútem meam.",
+   "traduction": "Je m'approcherai de l'autel de Dieu. — Du Dieu qui réjouit ma jeunesse.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Adiutórium nostrum in nómine Dómini.",
+   "reponse": "Qui fecit cælum et terram.",
+   "traduction": "Notre secours est dans le nom du Seigneur. — Qui a fait le ciel et la terre.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "(Après le Confiteor du prêtre)",
+   "reponse": "Misereátur tui omnípotens Deus, et dimíssis peccátis tuis, perdúcat te ad vitam ætérnam.",
+   "traduction": "Que Dieu tout-puissant vous fasse miséricorde, qu'il vous pardonne vos péchés et vous conduise à la vie éternelle.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "(Les fidèles disent à leur tour le Confiteor)",
+   "reponse": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Ioánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater : quia peccávi nimis cogitatióne, verbo et ópere : mea culpa, mea culpa, mea máxima culpa. Ídeo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Ioánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum Deum nostrum.",
+   "traduction": "Je confesse à Dieu tout-puissant, à la bienheureuse Marie toujours vierge, à saint Michel archange, à saint Jean-Baptiste, aux saints apôtres Pierre et Paul, à tous les saints, et à vous, mon père, que j'ai beaucoup péché, en pensées, en paroles et en actions : c'est ma faute, c'est ma faute, c'est ma très grande faute. C'est pourquoi je supplie la bienheureuse Marie toujours vierge, saint Michel archange, saint Jean-Baptiste, les saints apôtres Pierre et Paul, tous les saints, et vous, mon père, de prier pour moi le Seigneur notre Dieu.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Misereátur vestri omnípotens Deus…",
+   "reponse": "Amen.",
+   "traduction": "Que Dieu tout-puissant vous fasse miséricorde… — Amen.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Indulgéntiam, absolutiónem et remissiónem peccatórum nostrórum…",
+   "reponse": "Amen.",
+   "traduction": "Que le Seigneur tout-puissant et miséricordieux nous accorde le pardon… — Amen.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Deus, tu convérsus vivificábis nos.",
+   "reponse": "Et plebs tua lætábitur in te.",
+   "traduction": "Ô Dieu, tournez-vous vers nous et vous nous rendrez la vie. — Et votre peuple se réjouira en vous.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Osténde nobis, Dómine, misericórdiam tuam.",
+   "reponse": "Et salutáre tuum da nobis.",
+   "traduction": "Montrez-nous, Seigneur, votre miséricorde. — Et donnez-nous votre salut.",
+   "titre": ""
+  },
+  {
+   "moment": "g3",
+   "pretre": "Dómine, exáudi oratiónem meam.",
+   "reponse": "Et clamor meus ad te véniat.",
+   "traduction": "Seigneur, exaucez ma prière. — Et que mon cri parvienne jusqu'à vous.",
+   "titre": ""
+  },
+  {
+   "moment": "g4",
+   "pretre": "Kýrie, eléison. / Christe, eléison.",
+   "reponse": "Les fidèles répondent en alternance avec le prêtre : trois Kyrie, trois Christe, trois Kyrie.",
+   "traduction": "Seigneur, ayez pitié. — Christ, ayez pitié.",
+   "titre": ""
+  },
+  {
+   "moment": "g5",
+   "pretre": "Dóminus vobíscum.",
+   "reponse": "Et cum spíritu tuo.",
+   "traduction": "Le Seigneur soit avec vous. — Et avec votre esprit.",
+   "titre": ""
+  },
+  {
+   "moment": "g5",
+   "pretre": "Per ómnia sǽcula sæculórum.",
+   "reponse": "Amen.",
+   "traduction": "Pour les siècles des siècles. — Amen.",
+   "titre": ""
+  },
+  {
+   "moment": "g6",
+   "pretre": "(À la fin de l'épître)",
+   "reponse": "Deo grátias.",
+   "traduction": "Rendons grâce à Dieu.",
+   "titre": ""
+  },
+  {
+   "moment": "g7",
+   "pretre": "Sequéntia sancti Evangélii secúndum N.",
+   "reponse": "Glória tibi, Dómine.",
+   "traduction": "Suite du saint Évangile selon N. — Gloire à vous, Seigneur.",
+   "titre": ""
+  },
+  {
+   "moment": "g7",
+   "pretre": "(À la fin de l'Évangile)",
+   "reponse": "Laus tibi, Christe.",
+   "traduction": "Louange à vous, ô Christ.",
+   "titre": ""
+  },
+  {
+   "moment": "g10",
+   "pretre": "Oráte, fratres…",
+   "reponse": "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ sanctæ.",
+   "traduction": "Priez, mes frères… — Que le Seigneur reçoive de vos mains ce sacrifice, à la louange et à la gloire de son nom, pour notre bien et celui de toute sa sainte Église.",
+   "titre": ""
+  },
+  {
+   "moment": "g11",
+   "pretre": "Sursum corda.",
+   "reponse": "Habémus ad Dóminum.",
+   "traduction": "Élevons nos cœurs. — Nous les tenons tournés vers le Seigneur.",
+   "titre": ""
+  },
+  {
+   "moment": "g11",
+   "pretre": "Grátias agámus Dómino Deo nostro.",
+   "reponse": "Dignum et iustum est.",
+   "traduction": "Rendons grâce au Seigneur notre Dieu. — Cela est digne et juste.",
+   "titre": ""
+  },
+  {
+   "moment": "g13",
+   "pretre": "",
+   "reponse": "Pater Noster, qui es in cælis,\nSanctificétur nomen tuum,\nAdvéniat regnum tuum,\nFiat volúntas tua, sicut in cælo, et in terra.\nPanem nostrum quotidiánum da nobis hódie,\nEt dimítte nobis débita nostra,\nSicut et nos dimíttimus debitóribus nostris.\nEt ne nos indúcas in tentatiónem,\nSed líbera nos a malo.\nAmen.",
+   "traduction": "Notre Père, qui êtes aux cieux,\nQue votre nom soit sanctifié,\nQue votre règne arrive,\nQue votre volonté soit faite sur la terre comme au ciel.\nDonnez-nous aujourd'hui notre pain de chaque jour,\nPardonnez-nous nos offenses,\nComme nous pardonnons à ceux qui nous ont offensés,\nEt ne nous laissez pas succomber à la tentation,\nMais délivrez-nous du mal.\nAinsi soit-il.",
+   "titre": "Le Notre Père"
+  },
+  {
+   "moment": "g13",
+   "pretre": "Pax Dómini sit semper vobíscum.",
+   "reponse": "Et cum spíritu tuo.",
+   "traduction": "Que la paix du Seigneur soit toujours avec vous. — Et avec votre esprit.",
+   "titre": ""
+  },
+  {
+   "moment": "g15",
+   "pretre": "Ite, missa est.",
+   "reponse": "Deo grátias.",
+   "traduction": "Allez, la messe est dite. — Rendons grâce à Dieu.",
+   "titre": ""
+  },
+  {
+   "moment": "g16",
+   "pretre": "Benedícat vos omnípotens Deus, Pater, et Fílius, et Spíritus Sanctus.",
+   "reponse": "Amen.",
+   "traduction": "Que Dieu tout-puissant vous bénisse, le Père, le Fils et le Saint-Esprit. — Amen.",
+   "titre": ""
+  },
+  {
+   "moment": "g17",
+   "pretre": "Inítium sancti Evangélii secúndum Ioánnem.",
+   "reponse": "Glória tibi, Dómine.",
+   "traduction": "Commencement du saint Évangile selon saint Jean. — Gloire à vous, Seigneur.",
+   "titre": ""
+  },
+  {
+   "moment": "g17",
+   "pretre": "(À la fin du dernier Évangile)",
+   "reponse": "Deo grátias.",
+   "traduction": "Rendons grâce à Dieu.",
+   "titre": ""
+  }
+ ],
+ "chants": [
+  {
+   "moment": "g4",
+   "nom": "Kyrie",
+   "latin": "Kýrie, eléison. (3 fois)\nChriste, eléison. (3 fois)\nKýrie, eléison. (3 fois)",
+   "francais": "Seigneur, ayez pitié.\nChrist, ayez pitié.\nSeigneur, ayez pitié."
+  },
+  {
+   "moment": "g4",
+   "nom": "Gloria",
+   "latin": "Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Iesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Iesu Christe. Cum Sancto Spíritu, in glória Dei Patris. Amen.",
+   "francais": "Gloire à Dieu au plus haut des cieux, et paix sur la terre aux hommes de bonne volonté. Nous vous louons. Nous vous bénissons. Nous vous adorons. Nous vous glorifions. Nous vous rendons grâce pour votre immense gloire. Seigneur Dieu, Roi du ciel, Dieu le Père tout-puissant. Seigneur, Fils unique, Jésus-Christ. Seigneur Dieu, Agneau de Dieu, Fils du Père. Vous qui enlevez les péchés du monde, ayez pitié de nous. Vous qui enlevez les péchés du monde, recevez notre prière. Vous qui êtes assis à la droite du Père, ayez pitié de nous. Car vous seul êtes saint. Vous seul êtes le Seigneur. Vous seul êtes le Très-Haut, Jésus-Christ, avec le Saint-Esprit, dans la gloire de Dieu le Père. Amen."
+  },
+  {
+   "moment": "g9",
+   "nom": "Credo",
+   "latin": "Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium. Et in unum Dóminum Iesum Christum, Fílium Dei unigénitum. Et ex Patre natum ante ómnia sǽcula. Deum de Deo, lumen de lúmine, Deum verum de Deo vero. Génitum, non factum, consubstantiálem Patri : per quem ómnia facta sunt. Qui propter nos hómines et propter nostram salútem descéndit de cælis. Et incarnátus est de Spíritu Sancto ex María Vírgine : et homo factus est. Crucifíxus étiam pro nobis : sub Póntio Piláto passus, et sepúltus est. Et resurréxit tértia die, secúndum Scriptúras. Et ascéndit in cælum : sedet ad déxteram Patris. Et íterum ventúrus est cum glória iudicáre vivos et mórtuos : cuius regni non erit finis. Et in Spíritum Sanctum, Dóminum et vivificántem : qui ex Patre Filióque procédit. Qui cum Patre et Fílio simul adorátur et conglorificátur : qui locútus est per Prophétas. Et unam, sanctam, cathólicam et apostólicam Ecclésiam. Confíteor unum baptísma in remissiónem peccatórum. Et exspécto resurrectiónem mortuórum. Et vitam ventúri sǽculi. Amen.",
+   "francais": "Je crois en un seul Dieu, le Père tout-puissant, créateur du ciel et de la terre, de toutes les choses visibles et invisibles. Et en un seul Seigneur, Jésus-Christ, Fils unique de Dieu, né du Père avant tous les siècles. Dieu né de Dieu, lumière née de la lumière, vrai Dieu né du vrai Dieu ; engendré, non pas créé, consubstantiel au Père, et par qui tout a été fait. Pour nous, les hommes, et pour notre salut, il est descendu des cieux. Par l'Esprit-Saint, il a pris chair de la Vierge Marie, et il s'est fait homme. Crucifié pour nous sous Ponce Pilate, il a souffert et il a été enseveli. Il est ressuscité le troisième jour, selon les Écritures. Il est monté au ciel, il est assis à la droite du Père. Il reviendra dans la gloire pour juger les vivants et les morts, et son règne n'aura pas de fin. Je crois en l'Esprit-Saint, qui est Seigneur et qui donne la vie ; il procède du Père et du Fils ; avec le Père et le Fils, il reçoit même adoration et même gloire ; il a parlé par les prophètes. Je crois en l'Église, une, sainte, catholique et apostolique. Je reconnais un seul baptême pour la rémission des péchés. J'attends la résurrection des morts et la vie du siècle à venir. Amen."
+  },
+  {
+   "moment": "g11",
+   "nom": "Sanctus",
+   "latin": "Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus qui venit in nómine Dómini. Hosánna in excélsis.",
+   "francais": "Saint, saint, saint le Seigneur, Dieu des armées. Le ciel et la terre sont remplis de votre gloire. Hosanna au plus haut des cieux. Béni soit celui qui vient au nom du Seigneur. Hosanna au plus haut des cieux."
+  },
+  {
+   "moment": "g13",
+   "nom": "Agnus Dei",
+   "latin": "Agnus Dei, qui tollis peccáta mundi : miserére nobis. (2 fois)\nAgnus Dei, qui tollis peccáta mundi : dona nobis pacem.",
+   "francais": "Agneau de Dieu, qui enlevez les péchés du monde, ayez pitié de nous. (2 fois)\nAgneau de Dieu, qui enlevez les péchés du monde, donnez-nous la paix."
+  }
+ ],
+ "ancien": [
+  "/apprendre-à-suivre-la-messe"
+ ]
+}

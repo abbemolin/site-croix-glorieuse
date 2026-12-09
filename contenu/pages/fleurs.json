@@ -1,0 +1,23 @@
+{
+ "titre": "Fleurs",
+ "rubrique": "engager",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p>Chaque dimanche, vous avez la joie de découvrir notre église fleurie ! Cela se fait par les bons soins de l’une et l'autre d’entre nous...</p><p><em>Des personnes libres de leurs temps seraient les bienvenues. C’est aussi l’occasion d’acquérir cet art.</em></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/DkLGDUxglM08o2hz8IRJHC"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/fleurs"
+ ]
+}

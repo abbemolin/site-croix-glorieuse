@@ -1,0 +1,75 @@
+{
+ "titre": "Neuvaines",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/chapelets-55.webp",
+     "alt": "",
+     "lien": "/478-ordination-diacres",
+     "titre": "Neuvaine à Saint Joseph pour l'ordination des diacres des Missionnaires de la Miséricorde"
+    },
+    {
+     "src": "/images/neuvaines-1.webp",
+     "alt": "",
+     "lien": "/469-neuv-noel-2025",
+     "titre": "Neuvaine de Noël 2025"
+    },
+    {
+     "src": "/images/chapelets-10.webp",
+     "alt": "",
+     "lien": "/418-neuvaine-a-saint-joseph-2025",
+     "titre": "Neuvaine à saint Joseph avec les enfants de l'école Herrade de Landsberg"
+    },
+    {
+     "src": "/images/chapelets-33.webp",
+     "alt": "",
+     "lien": "/neuvaine-à-sainte-marie-madeleine",
+     "titre": "Neuvaine à Sainte Marie Madeleine"
+    },
+    {
+     "src": "/images/neuvaines-2.webp",
+     "alt": "",
+     "lien": "/3",
+     "titre": "Neuvaine à Saint Joseph"
+    },
+    {
+     "src": "/images/neuvaines-3.webp",
+     "alt": "",
+     "lien": "/neuvaine-assomption",
+     "titre": "Neuvaine de l'Assomption"
+    },
+    {
+     "src": "/images/neuvaines-4.webp",
+     "alt": "",
+     "lien": "/neuvaine-immaculée-conception",
+     "titre": "Neuvaine à l'Immaculée Conception"
+    },
+    {
+     "src": "/images/neuvaines-5.webp",
+     "alt": "",
+     "lien": "/5",
+     "titre": "Neuvaine à St Joseph, artisan de paix"
+    },
+    {
+     "src": "/images/neuvaines-6.webp",
+     "alt": "",
+     "lien": "/neuvaine-à-st-charles-de-foucuald",
+     "titre": "Neuvaine à St Charles de Foucauld"
+    },
+    {
+     "src": "/images/neuvaines-7.webp",
+     "alt": "",
+     "lien": "/la-miséricorde-divine",
+     "titre": "La miséricorde divine"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/neuvaines"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "titre": "Saint Joseph",
+ "rubrique": null,
+ "description": "",
+ "blocs": [
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/chapelets-9.webp",
+     "alt": "",
+     "lien": "/102-rosaire-saint-joseph-gouyaud",
+     "titre": "Rosaire en l'honneur de saint Joseph médité par le chanoine Christian GOUYAUD"
+    },
+    {
+     "src": "/images/saint-joseph-1.webp",
+     "alt": "",
+     "lien": "/439-lettre-a-saint-soseph-1er-mai",
+     "titre": "Lettre à saint Joseph pour le 1er mai, fête du travail"
+    },
+    {
+     "src": "/images/saint-joseph-2.webp",
+     "alt": "",
+     "lien": "/438-chapelet-pour-le-1er-mai",
+     "titre": "Chapelet pour lae 1er mai, fête de saint Joseph travailleur"
+    },
+    {
+     "src": "/images/saint-joseph-2.webp",
+     "alt": "",
+     "lien": "/413-fete-de-saint-joseph",
+     "titre": "Chapelet : Joseph, le juste"
+    },
+    {
+     "src": "/images/saint-joseph-2.webp",
+     "alt": "",
+     "lien": "/413-fete-de-saint-joseph",
+     "titre": "Chapelet : Joseph, le gardien de la Sainte Famille"
+    },
+    {
+     "src": "/images/chapelets-10.webp",
+     "alt": "",
+     "lien": "/418-neuvaine-a-saint-joseph-2025",
+     "titre": "Neuvaine à Saint Joseph avec les enfants de l'école Herrade de Landsberg"
+    },
+    {
+     "src": "/images/saint-joseph-3.webp",
+     "alt": "",
+     "lien": "/12",
+     "titre": "Lettre à Saint Joseph pour sa fête"
+    },
+    {
+     "src": "/images/neuvaines-2.webp",
+     "alt": "",
+     "lien": "/10",
+     "titre": "Allez à Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-4.webp",
+     "alt": "",
+     "lien": "/8",
+     "titre": "Les 7 douleurs et les 7 joies de saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-5.webp",
+     "alt": "",
+     "lien": "/9",
+     "titre": "Rosaire en l'honneur de Saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-6.webp",
+     "alt": "",
+     "lien": "/5",
+     "titre": "Neuvaine à saint Joseph, artisan de paix"
+    },
+    {
+     "src": "/images/saint-joseph-7.webp",
+     "alt": "",
+     "lien": "/7",
+     "titre": "Le Cœur très chaste de Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-8.webp",
+     "alt": "",
+     "lien": "/4",
+     "titre": "Un mois avec Saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-9.webp",
+     "alt": "",
+     "lien": "/3",
+     "titre": "Neuvaine paroissiale à saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-10.webp",
+     "alt": "",
+     "lien": "/2",
+     "titre": "Les saints nous parlent de Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-11.webp",
+     "alt": "",
+     "lien": "/les-litanies-de-saint-joseph",
+     "titre": "Les litanies de Saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-12.webp",
+     "alt": "",
+     "lien": "/6",
+     "titre": "Rosaire avec Saint Joseph"
+    },
+    {
+     "src": "/images/un-mois-avec-26.webp",
+     "alt": "",
+     "lien": "/copie-de-allez-a-joseph",
+     "titre": "Saint Joseph, un, homme pour notre temps"
+    },
+    {
+     "src": "/images/saint-joseph-13.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-avec-saint-joseph",
+     "titre": "Chemin de Croix avec saint Joseph"
+    },
+    {
+     "src": "/images/saint-joseph-14.webp",
+     "alt": "",
+     "lien": "/223-prieres-a-saint-joseph",
+     "titre": "Prières à saint Joseph"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/stjoseph"
+ ],
+ "hors_menu": true
+}

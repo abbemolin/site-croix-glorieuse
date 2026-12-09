@@ -1,0 +1,31 @@
+{
+ "titre": "Adoration",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h2>Adorer l’Eucharistie</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>«Tu adoreras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme, de toute ta force et de tout ton esprit; et tu aimeras ton prochain comme toi-­même» (Lc 10, 27). Ainsi, Dieu seul mérite notre adoration.</p>"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Qu’est ce que l’Eucharistie?</h3><p>L'Eucharistie est le don que Jésus-­Christ nous fait de son Corps, de son Sang, de son Âme et de sa Divinité sous les apparences du pain et du vin. Il s’offre à nous à chaque messe. Il se donne en nourriture dans la communion. Il reste avec nous en personne au tabernacle, dans le Saint Sacrement. Dans l’Hostie consacrée, Jésus voile sa gloire infinie, sa beauté et sa majesté divine pour que nous l’approchions dans la foi et que nous l'aimions pour lui-­même.</p><h3>Qu’est ce que l’adoration eucharistique ou adoration du Saint-­Sacrement?</h3><p>«L'adoration eucharistique n'est rien d'autre que le développement explicite de la célébration eucharistique, qui est en elle-­même le plus grand acte d'adoration de l'Église». Dans le tabernacle, Jésus est présent dans sa grande adoration du Père à laquelle il veut tous nous associer. Jésus laisse sa grande adoration à son Église</p><p>L'adoration, c'est offrir ce qu'on a de meilleur au Père, c'est se remettre à Jésus et avec Jésus au Père.</p><p>Saint Pierre-­Julien Eymard écrit : <em>«L’adoration a pour objet la divine personne de notre Seigneur Jésus-­Christ présent au Saint Sacrement. Il est vivant, il veut que nous lui parlions, il nous parlera. Et ce colloque, qui s’établit entre l’âme et notre Seigneur, c’est la vraie méditation eucharistique, c’est l’adoration. Heureuse l’âme qui sait trouver Jésus en l’Eucharistie, et en l’Eucharistie toutes choses...»</em></p>"
+  },
+  {
+   "type": "image",
+   "src": "/images/adoration-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Adorer le Saint Sacrement à l'église Saint Louis</h2><p>Mardi : 6h45-7h45</p><p>Mercredi : 7h-8h</p><p>Jeudi : 7h-8h</p><p>Vendredi : 15h-18h (inscrivez vous au fond de l'église pour assurer une permanence de 16h à 17h et de 17h à 18h)</p><p>Samedi : 8h-9h</p><p>Dimanche : 8h-9h et Salut du Saint Sacrement à 18h (à la fin des vêpres)</p>"
+  }
+ ],
+ "ancien": [
+  "/adoration"
+ ]
+}

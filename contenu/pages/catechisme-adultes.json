@@ -1,0 +1,37 @@
+{
+ "titre": "Catéchisme élémentaire pour les adultes",
+ "rubrique": "former",
+ "description": "",
+ "blocs": [
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Je m'inscris",
+     "lien": "/catechisme-adultes/#Inscriptioncea"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "/images/catechisme-adultes-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Dans un monde en perte de repères, il est essentiel de disposer de bonnes connaissances de notre foi et des bonnes réponses aux questions que la société nous amène à soulever concernant :</h3><ul><li>les dogmes de l’Eglise catholique</li><li>les sacrements</li><li>la morale catholique et ses vertus théologales et cardinales</li><li>les Ecritures Saintes</li></ul><h3>9 rencontres le mercredi à 20h au presbytère Saint Louis - 2, quai Charles Frey</h3><h3><br></h3><h3>Dates pour l'année 2026-2027</h3><p>❖ 16 septembre 2026</p><p>La foi en la Révélation : pourquoi croire ?</p><p>- la Révélation de Dieu (Bible et Tradition)</p><p>- l’acte de foi</p><p>- les attributs de Dieu</p><p>❖ 14 octobre 2026</p><p>La création et le péché originel : d’où vient le mal dans le cœur de l’homme et le monde ?</p><p>- le but de la création : le bonheur de l’homme. L’homme à l’image de Dieu.</p><p>- le sens du péché originel et ses conséquences (Marie Immaculée Conception).</p><p>- Qu’est-ce que le péché personnel ? Véniel et mortel…</p><p>❖ 11 novembre 2026</p><p>L’Incarnation : qui est Jésus ?</p><p>- la préparation dans l’Ancien Testament</p><p>- Dieu se fait homme</p><p>❖ 16 décembre 2026</p><p>La Rédemption : pourquoi Jésus est-il mort ?</p><p>- le sens de la mort du Christ</p><p>- la question de la souffrance de l’homme</p><p>❖ 13 janvier 2027</p><p>La Résurrection et l’Ascension</p><p>- pourquoi est-ce central dans notre foi ?</p><p>- l’Ascension et la glorification du Fils</p><p>❖ 17 février 2027</p><p>La vie dans l’Esprit-Saint : quel est le rôle de l’Esprit-Saint ?</p><p>- la Personne de l’Esprit Saint et le mystère de la Trinité (la Pentecôte)</p><p>❖ 17 mars 2027</p><p>Le mystère de l’Eglise et de l’appartenance à l’Eglise</p><p>L’Eglise, prolongement du Christ</p><p>L’Eglise est voulue par le Christ comme source de sainteté.</p><p>L’Eglise est une, sainte, catholique et apostolique</p><p>L’appartenance à l’Eglise</p><p>❖ 14 avril 2027</p><p>Le don des sacrements</p><p>La grâce passe par les sacrements</p><p>Le Baptême</p><p>Le signe et les effets du sacrement</p><p>La nécessité du baptême</p><p>❖ 12 mai 2027</p><p>La vie éternelle : vers où allons-nous ?</p><p>Le ciel, l’enfer et le purgatoire</p><p>Le jugement particulier et le jugement général</p><p>❖ 16 juin 2027</p><p>Le Sacrifice eucharistique, soleil des sacrements : pourquoi la Messe est-elle si importante ?</p><h3>Que se passe-t-il à la Messe ?</h3>"
+  },
+  {
+   "type": "image",
+   "src": "/images/catechisme-adultes-2.webp",
+   "alt": ""
+  },
+  {
+   "type": "html",
+   "html": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"305\" scrolling=\"auto\" src=\"https://cc3f859c.sibforms.com/v2/serve/MUIFANEzc6npPebHaDIqM0x6sP2RxssKr53vqROjbzK1UAPq--P2QAzIrK00sQkb6Bg7hvD-BS_VvPj-8nM4AR7bwwPwbxl34LqoduOWMdXPZxqlPzSkxtwoHcNamdRhPPQkyMJjikwTBPMCbdlMDbNmi8lP_79LtpsUjUf0LYNkc8TEI5mztcKpHnnhcqG4nS-2T4Mcn15FPP9O\" style=\"display: block;margin-left: auto;margin-right: auto;max-width: 100%;\" title=\"Embedded content\" width=\"540\"></iframe>"
+  }
+ ],
+ "ancien": [
+  "/catéchisme-élémentaire-pour-les-adultes"
+ ]
+}

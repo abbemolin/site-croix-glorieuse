@@ -1,0 +1,155 @@
+{
+ "titre": "Contact",
+ "rubrique": "paroisse",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Secrétariat</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>03 88 36 08 42</p><p>secretariat@croix-glorieuse.org</p>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Presbytère</strong></p><p>2 quai Charles Frey</p><p>67000 STRASBOURG</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail au secrétariat",
+     "lien": "mailto:secretariat@croix-glorieuse.org"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Eglise Saint Louis en ville</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>11 rue Saint Louis</p><p>67000 STRASBOURG</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Trouver l'église Saint Louis",
+     "lien": "https://www.google.fr/maps/place/%C3%89glise+Saint-Louis/@48.5781583,7.7425005,17z/data=!3m1!4b1!4m6!3m5!1s0x4796c9b2a79f49f9:0xc2f4c3e900bb866e!8m2!3d48.5781583!4d7.7450754!16s%2Fg%2F1218f7xw?entry=ttu"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Les prêtres</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Monsieur l'abbé Florent MOLIN</p><p><em>curé</em></p>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Presbytère</p><p>2 quai Charles Frey</p><p>67000 STRASBOURG</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail",
+     "lien": "mailto:cure@croix-glorieuse.org"
+    }
+   ]
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Monsieur l'abbé Guillaume LE GALL</p><p><em>Vicaire à Strasbourg</em></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail",
+     "lien": "mailto:guillaume.lg289@gmail.com"
+    }
+   ]
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Monsieur l'abbé Alexander LEONHARDT</p><p><em>prêtre coopérateur à Strasbourg</em></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail",
+     "lien": "mailto:alexleo@laposte.net"
+    }
+   ]
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Monsieur l'abbé Montfort GILLET</p><p><em>prêtre coopérateur à Colmar</em></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail",
+     "lien": "mailto:abbemontfort@gmail.com"
+    }
+   ]
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Frère Médéric BERTAUD</p><p><em>à Colmar</em></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Envoyez un e-mail",
+     "lien": "mailto:abbe_mederic@yahoo.com"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Contactez-nous</h2>"
+  },
+  {
+   "type": "formulaire",
+   "champs": [
+    "Nom",
+    "numéro de téléphone",
+    "E-mail",
+    "Message"
+   ],
+   "a_revoir": true
+  },
+  {
+   "type": "texte",
+   "html": "<h2>S'inscrire aux informations paroissiales</h2>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"305\" scrolling=\"auto\" src=\"https://cc3f859c.sibforms.com/serve/MUIEAOk4rsdpD4mZGC1vTZ6yaivrsYB4uvOl5gjfkkjX0CETzSNVsnugSgPt0TM6shmsaM0owWkSZUnSC4CVzwMZ4npJXOdv_6PWAEkHCAqKG33YM1huTCZWp_Au3CHDXrzbdtqEUBHLHZStJQx16PnOI44iV_6Nua3iDRoCgJmhUu4Plh1ukbPLTsj9IhHtQ3TQ4v3zMls7WUmO\" style=\"display: block;margin-left: auto;margin-right: auto;max-width: 100%;\" title=\"Embedded content\" width=\"540\"></iframe>"
+  }
+ ],
+ "ancien": [
+  "/contactez-nous"
+ ]
+}

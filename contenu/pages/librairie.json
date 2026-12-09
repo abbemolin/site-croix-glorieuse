@@ -1,0 +1,14 @@
+{
+ "titre": "Librairie paroissiale",
+ "rubrique": "paroisse",
+ "description": "",
+ "blocs": [
+  {
+   "type": "html",
+   "html": "<iframe allowtransparency=\"true\" id=\"haWidget\" onload=\"window.scroll(0, this.offsetTop)\" scrolling=\"auto\" src=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/boutiques/commande-de-livres/widget\" style=\"width: 100%; height: 750px; border: none;\" title=\"Embedded content\"></iframe>"
+  }
+ ],
+ "ancien": [
+  "/librairie-paroissiale"
+ ]
+}

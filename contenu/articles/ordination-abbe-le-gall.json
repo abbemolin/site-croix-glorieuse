@@ -1,0 +1,52 @@
+{
+ "titre": "Ordination sacerdotale et Première Messe de l'abbé Le Gall",
+ "date": "2026-09-26",
+ "rubrique": "Vie de la paroisse",
+ "auteur": "",
+ "image": "/images/article-ordination-abbe-le-gall-1.webp",
+ "extrait": "L'abbé Guillaume Le Gall sera ordonné prêtre le 31 octobre 2026 et célébrera sa Première Messe à Saint-Louis-en-ville le dimanche 1er novembre à 10h30.",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Ordination sacerdotale le 31 octobre 2026</h3><h3>Première Messe le 1er novembre 2026</h3>"
+  },
+  {
+   "type": "image",
+   "src": "/images/article-ordination-abbe-le-gall-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "texte",
+   "html": "<p>La Société des Missionnaires de la Miséricorde Divine et le diocèse de Fréjus-Toulon ont la joie d’annoncer l’ordination sacerdotale de quatre diacres de la communauté</p><p><strong>Clément Anouil<br>Henri Gilliot<br>Guillaume Le Gall<br>Thibaud Perruchot</strong></p><p>La messe sera célébrée par Mgr François Touvet, évêque de Fréjus-Toulon, le <strong>samedi 31 octobre à 10 heures</strong>, en l’église abbatiale Notre-Dame de Triors.</p><p>Nous vous invitons à assister à cette célébration ou à vous y unir par la prière.</p><p>Pour des raisons d’organisation, le nombre de place dans l’abbaye étant limité, les personnes désirant participer sont invitées à signaler leur présence via le lien suivant.</p><p>Les places à la cérémonie d’ordinations étant limitées, nous vous encourageons à privilégier l’assistance aux premières messes.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Inscription à la Messe d'ordination",
+     "lien": "https://misericordedivine.fr/presence-aux-ordinations-sacerdotales-des-missionnaires-de-la-misericorde-divine/"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Première Messe de l'abbé Guillaume LE GALL et repas</h3>"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Monsieur l'abbé Guillaume LE GALL célèbrera sa Première Messe le dimanche 1er novembre 2026 en l'église Saint-Louis-en-Ville de Strasbourg à 10h30.</p><p><strong>Participez au cadeau d’ordination et au repas de la Première Messe :</strong></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Participation au repas de Première Messe et au cadeau pour l'abbé LE GALL",
+     "lien": "https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/evenements/repas-de-la-premiere-messe-de-l-abbe-guillaume-le-gall"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/ordination-sacerdotale-et-premiere-messe-de-l-abbe-le-gall"
+ ]
+}

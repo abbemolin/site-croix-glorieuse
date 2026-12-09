@@ -1,0 +1,53 @@
+{
+ "titre": "Nous aider",
+ "rubrique": "paroisse",
+ "description": "",
+ "blocs": [
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Faire un don à l'ACCTA",
+     "lien": "/nous-aider/#DonAccta"
+    },
+    {
+     "texte": "Adhérer à l'ACCTA",
+     "lien": "/nous-aider/#adhesionaccta"
+    },
+    {
+     "texte": "Je propose mes services à la paroisse",
+     "lien": "/services/"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>L’association pour le culte catholique traditionnel en Alsace</strong> (ACCTA) gère les ressources de la paroisse personnelle traditionnelle La Croix glorieuse. La paroisse La Croix glorieuse étant établie sur plusieurs sites, à Strasbourg et à Colmar, l’<strong>ACCTA</strong> participe aux frais qui incombent aux Conseils de Fabrique de ces églises respectives. A Strasbourg, les charges de l’église (chauffage, électricité, fournitures liturgiques, entretien de l’orgue, contrats d’assurances, etc.) sont partagées entre le Conseil de Fabrique de la paroisse territoriale Saint-Louis et l’<strong>ACCTA</strong>.</p><p>Il revient en plus à l’<strong>ACCTA</strong> d'assurer ce qui lui échoit en propre, notamment les fréquents déplacements entre Strasbourg et Colmar et l’acquisition et la restauration d’ornements liturgiques et autres objets de culte. Or les quêtes ne parviennent pas à couvrir tous ces frais. Le seul moyen d’éviter un déséquilibre dans notre trésorerie, c’est une prise de conscience accrue de la part des fidèles de cet aspect de la vie de l’Eglise.</p><p>Voici ce que dit à ce sujet le Code de droit canonique, can. 222 : « 1) Les fidèles sont tenus par l'obligation de subvenir aux besoins de l'Eglise afin qu'elle dispose de ce qui est nécessaire au culte divin, aux œuvres d'apostolat et de charité et à l'honnête subsistance de ses ministres. 2) Ils sont aussi tenus par l'obligation de promouvoir la justice sociale et encore, se souvenant du commandement du Seigneur, de secourir les pauvres sur leurs revenus personnels. »</p><p>Pour assurer l’équilibre entre les recettes et les dépenses et mieux prévoir le budget de la paroisse, les dons réguliers par virement bancaire s’avèrent très utiles. Bien sûr, les dons ponctuels sont aussi les bienvenus. L'<strong>ACCTA</strong>, association civile de droit local, est habilitée à délivrer des reçus fiscaux permettant de bénéficier d’une réduction d’impôts de 66% des montants versés, dans la limite des 20% du revenu imposable. Elle est également habilitée à recevoir des legs.</p><p>Merci beaucoup de votre compréhension et de votre générosité.</p><h3>Pour nous soutenir</h3><ul><li>Dons par internet : <a href=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/2/widget\">HelloAsso.com</a></li><li>Dons par chèques : merci de libeller vos chèques à l’ordre d'ACCTA et de les adresser 2 quai Charles Frey, 67000 Strasbourg.</li><li>Dons par virements : merci de communiquer les coordonnées bancaires de l'ACCTA à votre banque :</li><li>IBAN : FR76 1027 8010 8400 0209 5950 105</li><li>BIC : CMCIFR2A</li></ul>"
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Adhérer à l'ACCTA</h3><p>Est membre actif de l'ACCTA, la personne à jour de sa cotisation annuelle pour le montant est de 5€. Un don peut donner lieu à cotisation si le donateur en exprime le souhait et si ce souhait est entériné par l'ACCTA.</p>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe allowtransparency=\"true\" id=\"haWidget\" src=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/adhesions/cotisation/widget-bouton\" style=\"width: 100%; height: 70px; border: none;\" title=\"Embedded content\"></iframe>"
+  },
+  {
+   "type": "separateur"
+  },
+  {
+   "type": "texte",
+   "html": "<h3>Je soutiens l'ACCTA</h3>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe allowtransparency=\"true\" id=\"1806853104\" onload=\"window.scroll(0, this.offsetTop)\" scrolling=\"auto\" src=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/1/widget\" style=\"width:100%;height:750px;border:none;\" title=\"Embedded content\"></iframe>"
+  }
+ ],
+ "ancien": [
+  "/nous-aider"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "titre": "Lettres à Marie",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "galerie",
+   "images": [
+    {
+     "src": "/images/lettres-a-marie-1.webp",
+     "alt": "",
+     "lien": "/lettre-à-marie-pour-lannonciation",
+     "titre": "Lettre à Marie pour l'Annonciation"
+    },
+    {
+     "src": "/images/lettres-a-marie-2.webp",
+     "alt": "",
+     "lien": "/lettre-à-marie-pour-le-vendredi-saint",
+     "titre": "Lettre à Marie pour le Vendredi-saint"
+    },
+    {
+     "src": "/images/lettres-a-marie-3.webp",
+     "alt": "",
+     "lien": "/lettre-à-marie-pour-le-samedi-saint",
+     "titre": "Lettre à Marie pour le Samedi-saint"
+    },
+    {
+     "src": "/images/lettres-a-marie-4.webp",
+     "alt": "",
+     "lien": "/lettre-à-marie-pour-le-matin-de-pâques",
+     "titre": "Lettre à Marie pour le matin de Pâques"
+    },
+    {
+     "src": "/images/lettres-a-marie-5.webp",
+     "alt": "",
+     "lien": "/lettre-à-marie-pour-la-fête-de-la-miséricorde-divine",
+     "titre": "Lettre à Marie pour le dimanche de la miséricorde"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/lettres-à-marie"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "titre": "Des questions ?",
+ "rubrique": "paroisse",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Je suis baptisé, mais je ne pratique plus... Puis-je revenir à l'église ?</h3><h3>Comment fait-on pour se confesser ?</h3><h3>J'aimerais venir à la Messe à St Louis, mais je ne comprends pas le latin : vous pouvez m'aider ?</h3><h3>Peut-on faire sa première communion et recevoir le sacrement de confirmation quand on est adulte ?</h3><h3>Je n'ai jamais fait de catéchisme, puis-je commencer maintenant ?</h3><h3>Je me sens seul et isolé dans ma foi catholique, comment vous rejoindre ?</h3>"
+  },
+  {
+   "type": "html",
+   "html": "<iframe frameborder=\"0\" height=\"845\" marginheight=\"0\" marginwidth=\"0\" src=\"https://docs.google.com/forms/d/e/1FAIpQLScJQR5VRWqbyZoZKJG9XaxHhEpqFt2jVmqKahz1lqL5gFqoOA/viewform?embedded=true\" title=\"Embedded content\" width=\"640\">Chargement&amp;amp;amp;amp;amp;amp;hellip;</iframe>"
+  }
+ ],
+ "ancien": [
+  "/copie-de-contactez-nous"
+ ]
+}

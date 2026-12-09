@@ -1,0 +1,574 @@
+{
+"/images/adoration-1.webp": [
+482,
+262
+],
+"/images/chapelets-1.webp": [
+400,
+636
+],
+"/images/chapelets-2.webp": [
+570,
+380
+],
+"/images/chapelets-3.webp": [
+419,
+600
+],
+"/images/chapelets-4.webp": [
+471,
+626
+],
+"/images/chapelets-5.webp": [
+1134,
+1573
+],
+"/images/chapelets-6.webp": [
+1600,
+1268
+],
+"/images/chapelets-7.webp": [
+960,
+720
+],
+"/images/chapelets-8.webp": [
+697,
+1024
+],
+"/images/chapelets-9.webp": [
+1090,
+1594
+],
+"/images/chapelets-10.webp": [
+529,
+700
+],
+"/images/chapelets-11.webp": [
+626,
+417
+],
+"/images/chapelets-12.webp": [
+616,
+927
+],
+"/images/chapelets-13.webp": [
+1600,
+937
+],
+"/images/chapelets-14.webp": [
+609,
+509
+],
+"/images/chapelets-15.webp": [
+365,
+365
+],
+"/images/chapelets-16.webp": [
+810,
+487
+],
+"/images/chapelets-17.webp": [
+318,
+505
+],
+"/images/chapelets-18.webp": [
+550,
+534
+],
+"/images/chapelets-19.webp": [
+300,
+336
+],
+"/images/chapelets-20.webp": [
+640,
+640
+],
+"/images/chapelets-21.webp": [
+239,
+279
+],
+"/images/chapelets-22.webp": [
+586,
+768
+],
+"/images/chapelets-23.webp": [
+566,
+800
+],
+"/images/chapelets-24.webp": [
+225,
+225
+],
+"/images/chapelets-25.webp": [
+1200,
+900
+],
+"/images/chapelets-26.webp": [
+1184,
+1600
+],
+"/images/chapelets-27.webp": [
+1067,
+1600
+],
+"/images/chapelets-28.webp": [
+640,
+1045
+],
+"/images/chapelets-29.webp": [
+1259,
+1564
+],
+"/images/chapelets-30.webp": [
+1182,
+1600
+],
+"/images/chapelets-31.webp": [
+610,
+281
+],
+"/images/chapelets-32.webp": [
+1131,
+1600
+],
+"/images/chapelets-33.webp": [
+358,
+487
+],
+"/images/chapelets-34.webp": [
+1067,
+1600
+],
+"/images/chapelets-35.webp": [
+309,
+464
+],
+"/images/chapelets-36.webp": [
+1000,
+752
+],
+"/images/chapelets-37.webp": [
+334,
+480
+],
+"/images/chapelets-38.webp": [
+202,
+250
+],
+"/images/chapelets-39.webp": [
+200,
+200
+],
+"/images/chapelets-40.webp": [
+277,
+182
+],
+"/images/chapelets-41.webp": [
+236,
+314
+],
+"/images/chapelets-42.webp": [
+650,
+380
+],
+"/images/chapelets-43.webp": [
+327,
+410
+],
+"/images/chapelets-44.webp": [
+302,
+546
+],
+"/images/chapelets-45.webp": [
+741,
+444
+],
+"/images/chapelets-46.webp": [
+280,
+420
+],
+"/images/chapelets-47.webp": [
+1120,
+1600
+],
+"/images/chapelets-48.webp": [
+304,
+319
+],
+"/images/chapelets-49.webp": [
+327,
+291
+],
+"/images/chapelets-50.webp": [
+791,
+1000
+],
+"/images/chapelets-51.webp": [
+450,
+754
+],
+"/images/chapelets-52.webp": [
+700,
+700
+],
+"/images/chapelets-53.webp": [
+1122,
+1600
+],
+"/images/chapelets-54.webp": [
+1050,
+672
+],
+"/images/chapelets-55.webp": [
+746,
+994
+],
+"/images/chapelets-56.webp": [
+878,
+773
+],
+"/images/chemin-de-croix-1.webp": [
+866,
+566
+],
+"/images/chemin-de-croix-2.webp": [
+799,
+800
+],
+"/images/chemin-de-croix-3.webp": [
+1082,
+1472
+],
+"/images/chemin-de-croix-4.webp": [
+1354,
+547
+],
+"/images/chemin-de-croix-5.webp": [
+1119,
+1512
+],
+"/images/chemin-de-croix-6.webp": [
+1000,
+1285
+],
+"/images/chemin-de-croix-7.webp": [
+908,
+510
+],
+"/images/chemin-de-croix-8.webp": [
+480,
+412
+],
+"/images/chemin-de-croix-9.webp": [
+650,
+380
+],
+"/images/chemin-de-croix-10.webp": [
+341,
+500
+],
+"/images/chemin-de-croix-11.webp": [
+444,
+571
+],
+"/images/chemin-de-croix-12.webp": [
+480,
+640
+],
+"/images/chemin-de-croix-13.webp": [
+500,
+350
+],
+"/images/chemin-de-croix-14.webp": [
+378,
+474
+],
+"/images/chemin-de-croix-15.webp": [
+464,
+414
+],
+"/images/neuvaines-1.webp": [
+1600,
+900
+],
+"/images/neuvaines-2.webp": [
+418,
+511
+],
+"/images/neuvaines-3.webp": [
+197,
+192
+],
+"/images/neuvaines-4.webp": [
+599,
+711
+],
+"/images/neuvaines-5.webp": [
+273,
+372
+],
+"/images/neuvaines-6.webp": [
+577,
+846
+],
+"/images/neuvaines-7.webp": [
+239,
+303
+],
+"/images/lettres-a-marie-1.webp": [
+612,
+408
+],
+"/images/lettres-a-marie-2.webp": [
+297,
+301
+],
+"/images/lettres-a-marie-3.webp": [
+758,
+580
+],
+"/images/lettres-a-marie-4.webp": [
+392,
+596
+],
+"/images/lettres-a-marie-5.webp": [
+640,
+629
+],
+"/images/un-mois-avec-1.webp": [
+244,
+342
+],
+"/images/un-mois-avec-2.webp": [
+447,
+447
+],
+"/images/un-mois-avec-3.webp": [
+220,
+212
+],
+"/images/un-mois-avec-4.webp": [
+325,
+374
+],
+"/images/un-mois-avec-5.webp": [
+900,
+734
+],
+"/images/un-mois-avec-6.webp": [
+330,
+435
+],
+"/images/un-mois-avec-7.webp": [
+400,
+481
+],
+"/images/un-mois-avec-8.webp": [
+499,
+577
+],
+"/images/un-mois-avec-9.webp": [
+1386,
+837
+],
+"/images/un-mois-avec-10.webp": [
+1184,
+1600
+],
+"/images/un-mois-avec-11.webp": [
+1600,
+1576
+],
+"/images/un-mois-avec-12.webp": [
+1600,
+800
+],
+"/images/un-mois-avec-13.webp": [
+890,
+1600
+],
+"/images/un-mois-avec-14.webp": [
+792,
+1000
+],
+"/images/un-mois-avec-15.webp": [
+940,
+373
+],
+"/images/un-mois-avec-16.webp": [
+683,
+1024
+],
+"/images/un-mois-avec-17.webp": [
+250,
+333
+],
+"/images/un-mois-avec-18.webp": [
+194,
+259
+],
+"/images/un-mois-avec-19.webp": [
+800,
+965
+],
+"/images/un-mois-avec-20.webp": [
+400,
+533
+],
+"/images/un-mois-avec-21.webp": [
+1080,
+1600
+],
+"/images/un-mois-avec-22.webp": [
+296,
+393
+],
+"/images/un-mois-avec-23.webp": [
+586,
+768
+],
+"/images/un-mois-avec-24.webp": [
+927,
+1600
+],
+"/images/un-mois-avec-25.webp": [
+1168,
+1600
+],
+"/images/un-mois-avec-26.webp": [
+698,
+532
+],
+"/images/un-mois-avec-27.webp": [
+745,
+897
+],
+"/images/un-mois-avec-28.webp": [
+416,
+710
+],
+"/images/un-mois-avec-29.webp": [
+500,
+500
+],
+"/images/patronage-1.webp": [
+920,
+240
+],
+"/images/ecoles-1.webp": [
+709,
+709
+],
+"/images/ecoles-2.webp": [
+1600,
+1600
+],
+"/images/misericordiae-1.webp": [
+325,
+114
+],
+"/images/catechisme-adultes-1.webp": [
+650,
+1004
+],
+"/images/catechisme-adultes-2.webp": [
+1033,
+172
+],
+"/images/cor-unum-1.webp": [
+810,
+450
+],
+"/images/cor-unum-2.webp": [
+1080,
+1080
+],
+"/images/cor-unum-3.webp": [
+1080,
+1080
+],
+"/images/cor-unum-4.webp": [
+1080,
+1080
+],
+"/images/cor-unum-5.webp": [
+1080,
+1080
+],
+"/images/musique-sacree-1.webp": [
+1600,
+1067
+],
+"/images/musique-sacree-2.webp": [
+1068,
+1600
+],
+"/images/saint-joseph-1.webp": [
+900,
+1600
+],
+"/images/saint-joseph-2.webp": [
+960,
+720
+],
+"/images/saint-joseph-3.webp": [
+880,
+1324
+],
+"/images/saint-joseph-4.webp": [
+420,
+572
+],
+"/images/saint-joseph-5.webp": [
+600,
+750
+],
+"/images/saint-joseph-6.webp": [
+414,
+600
+],
+"/images/saint-joseph-7.webp": [
+1168,
+1600
+],
+"/images/saint-joseph-8.webp": [
+353,
+491
+],
+"/images/saint-joseph-9.webp": [
+1089,
+1600
+],
+"/images/saint-joseph-10.webp": [
+170,
+205
+],
+"/images/saint-joseph-11.webp": [
+1210,
+1600
+],
+"/images/saint-joseph-12.webp": [
+170,
+222
+],
+"/images/saint-joseph-13.webp": [
+412,
+241
+],
+"/images/saint-joseph-14.webp": [
+754,
+979
+],
+"/images/les-anges-1.webp": [
+800,
+1073
+],
+"/images/les-anges-2.webp": [
+262,
+180
+],
+"/images/article-ordination-abbe-le-gall-1.webp": [
+1024,
+463
+]
+}

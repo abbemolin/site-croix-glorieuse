@@ -1,0 +1,58 @@
+{
+ "titre": "Écoles",
+ "rubrique": "former",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<h3>Une bonne école doit être catholique, c'est-à-dire universelle. On doit y apprendre non seulement à lire, écrire et compter, mais aussi à prier, à jouer intelligemment et avec tous, à se pardonner, à obéir et à se donner.</h3><h3>C'est la raison pour laquelle la paroisse La Croix glorieuse et la Société des missionnaires de la Miséricorde Divine soutiennent fortement le cours Herrade de Landsberg et le projet d'ouverture du collège Saints Louis et Zélie Martin en septembre 2024 à Strasbourg.</h3><h3>Abbé Molin, aumônier du cours Herrade de Landsberg</h3>"
+  },
+  {
+   "type": "image",
+   "src": "/images/ecoles-1.webp",
+   "alt": ""
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Cours Herrade de Landsberg</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Le Cours Herrade de Landsberg est une école catholique primaire indépendante, hors-contrat, </strong>née de l’initiative d’enseignants et de parents désireux de transmettre aux enfants un enseignement complet intégrant la personnalité et l’intelligence.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "En savoir plus...",
+     "lien": "https://www.coursherrade.fr/"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "/images/ecoles-2.webp",
+   "alt": ""
+  },
+  {
+   "type": "texte",
+   "html": "<h2>Collège Saints Louis et Zélie Martin</h2>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Un collège indépendant, hors-contrat, a ouvert à la rentrée 2024. Ce projet est né d'un désir de continuité d'enseignement pour nos enfants, dans l'esprit du cours Herrade de Landsberg. <br></strong></p><p>Le collège, fort de son identité catholique, a à cœur de faire grandir les élèves en s'attachant à développer chez eux la foi, la persévérance dans le travail et le respect de ce qui nous rend pleinement humains, le tout dans une ambiance de bienveillante charité.</p><p>La transmission du savoir est faite dans un environnement sans écran par un corps enseignant qualifié afin de répondre à une exigence de qualité en termes d'enseignement.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "En savoir plus",
+     "lien": "http://college-lzm.fr"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/ecoles"
+ ]
+}

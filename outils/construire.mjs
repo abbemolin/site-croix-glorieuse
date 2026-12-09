@@ -1,0 +1,116 @@
+// Construit le site statique dans _site/ à partir de contenu/.
+// Usage : node outils/construire.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import * as R from '../gabarit/rendu.mjs';
+
+const RACINE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const SORTIE = path.join(RACINE, '_site');
+const lire = (f) => JSON.parse(fs.readFileSync(path.join(RACINE, f), 'utf8'));
+const ecrire = (chemin, html) => {
+  const f = path.join(SORTIE, chemin.endsWith('/') ? chemin + 'index.html' : chemin);
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.writeFileSync(f, html);
+};
+const copier = (de, vers) => fs.cpSync(path.join(RACINE, de), path.join(SORTIE, vers), { recursive: true });
+
+fs.rmSync(SORTIE, { recursive: true, force: true });
+fs.mkdirSync(SORTIE, { recursive: true });
+
+const site = lire('contenu/site.json');
+site.version = Date.now().toString(36);
+const dims = lire('contenu/images.json');
+const pages = Object.fromEntries(fs.readdirSync(path.join(RACINE, 'contenu/pages')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), lire('contenu/pages/' + f)]));
+const articles = fs.readdirSync(path.join(RACINE, 'contenu/articles')).filter((f) => f.endsWith('.json'))
+  .map((f) => ({ slug: f.slice(0, -5), ...lire('contenu/articles/' + f) }))
+  .filter((a) => !a.brouillon)
+  .sort((a, b) => b.date.localeCompare(a.date));
+
+// Nettoyage des blocs HTML repris de l'ancien site (polices Google : non, pour la vie privée)
+const nettoyerHtml = (h) => h.replace(/<link[^>]+fonts\.googleapis\.com[^>]*>/g, '').replace(/@import\s+url\([^)]*fonts\.googleapis[^)]*\);?/g, '');
+for (const p of Object.values(pages)) for (const b of p.blocs || []) if (b.type === 'html') b.html = nettoyerHtml(b.html);
+
+const texteBrut = (h) => String(h || '').replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' ')
+  .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
+const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type === 'encadre' ? texteBrut(b.html)
+  : b.type === 'galerie' ? b.images.map((i) => [i.titre, i.texte].filter(Boolean).join(' ')).join(' ')
+  : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
+const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
+
+const ctx = { site, dims, pages, articles };
+const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
+const plan = [];
+const index = [];
+const rubTitre = (id) => (site.menu.find((m) => m.id === id) || {}).titre || '';
+
+// ---------- pages de contenu ----------
+for (const [slug, p] of Object.entries(pages)) {
+  const chemin = `/${slug}/`;
+  const t = p.modele === 'suivre-la-messe' ? Object.values(p.textes).join(' ') + ' ' + p.moments.map((m) => m.titre + ' ' + m.commentaire).join(' ') : texteBlocs(p.blocs);
+  p.descriptionAuto = resume(t);
+  rendre(chemin, () => p.modele === 'suivre-la-messe' ? R.pageSuivreMesse(p, ctx) : R.pageStandard(p, ctx));
+  index.push({ t: p.titre, u: chemin, r: rubTitre(p.rubrique), k: p.motsCles || '', x: resume(t, 170), c: t });
+}
+
+// ---------- pages nouvelles (à compléter dans l'éditeur) ----------
+const SIMPLES = {
+  textes: { titre: 'Textes de la messe du jour', rubrique: 'horaires', corps: `<div class="b-encadre prose"><p>Les lectures et les prières de la messe du jour, selon le missel traditionnel, seront affichées ici.</p><p>En attendant, vous les trouverez dans l'application Messe de la paroisse.</p></div><div class="b-boutons"><a class="btn btn-plein" href="https://abbemolin.github.io/appMesse/" target="_blank" rel="noopener">Ouvrir l'application Messe</a><a class="btn" href="/suivre-la-messe/">Apprendre à suivre la messe</a></div>` },
+  'laudes-et-vepres': { titre: 'Laudes et Vêpres', rubrique: 'prier', corps: `<div class="b-texte prose"><h2>Laudes</h2><p>Mardi, mercredi et jeudi à 6h40</p><p>Vendredi, samedi et dimanche à 7h40</p><h2>Vêpres</h2><p>Mardi, mercredi, jeudi, vendredi et dimanche à 18h</p></div><p><a class="btn" href="/horaires/">Tous les horaires</a></p>` },
+  lettre: { titre: 'La lettre du dimanche', rubrique: 'paroisse', corps: `<p class="chapeau">Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir. Un e-mail par semaine, désinscription en un clic.</p>${(pages.horaires.blocs.find((b) => b.type === 'html' && /sibforms/.test(b.html)) || { html: '' }).html.replace(/^[\s\S]*?(<iframe[\s\S]*?<\/iframe>)[\s\S]*$/, '<div class="b-html">$1</div>')}<div class="b-encadre prose"><p>Vous pouvez aussi rejoindre la <a href="${site.reseaux.find((r) => r.titre === 'WhatsApp').lien}" target="_blank" rel="noopener">communauté WhatsApp de la paroisse</a>.</p></div>` },
+  'premiere-visite': { titre: 'Première visite ?', rubrique: 'paroisse', corps: `<div class="b-texte prose"><p>Soyez les bienvenus à l'église Saint-Louis-en-ville. ${R.esc(site.phrase)}.</p></div><div class="b-boutons"><a class="btn btn-plein" href="/suivre-la-messe/">Apprendre à suivre la messe</a><a class="btn" href="/horaires/">Horaires et agenda</a><a class="btn" href="/contact/">Nous écrire</a></div>` },
+  'mentions-legales': { titre: 'Mentions légales', rubrique: '', corps: `<div class="b-texte prose"><h2>Éditeur</h2><p>Paroisse personnelle La Croix glorieuse<br>${R.esc(site.secretariat.adresse)}<br>${R.esc(site.secretariat.telephone)} · <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a></p><h2>Responsable de la publication</h2><p>Abbé Florent Molin, curé de la paroisse.</p><h2>Hébergement</h2><p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p><h2>Données personnelles</h2><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi publicitaire. Les informations envoyées par les formulaires sont transmises au secrétariat de la paroisse et ne servent qu'à répondre à votre demande. Pour exercer vos droits d'accès, de rectification ou de suppression, écrivez à <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a>.</p><h2>Contenus tiers</h2><p>Certaines pages affichent des vidéos YouTube (mode sans cookie), l'agenda Google de la paroisse, des formulaires HelloAsso ou Brevo. Ces services ne sont chargés que sur les pages qui les contiennent.</p></div>` },
+};
+for (const [slug, p] of Object.entries(SIMPLES)) {
+  if (pages[slug]) continue;
+  rendre(`/${slug}/`, () => R.pageSimple({ ...p, description: p.titre + ' — ' + site.nom }, ctx));
+  index.push({ t: p.titre, u: `/${slug}/`, r: rubTitre(p.rubrique), x: resume(texteBrut(p.corps), 170), c: texteBrut(p.corps) });
+}
+
+// ---------- rubriques ----------
+for (const r of site.menu) rendre(r.lien, () => R.pageRubrique(r, ctx));
+
+// ---------- articles ----------
+rendre('/actualites/', () => R.pageActualites(articles, ctx));
+for (const a of articles) {
+  rendre(`/actualites/${a.slug}/`, () => R.pageArticle(a, ctx));
+  const t = texteBlocs(a.blocs);
+  index.push({ t: a.titre, u: `/actualites/${a.slug}/`, r: 'Actualités', x: a.extrait || resume(t, 170), c: t });
+}
+
+// ---------- accueil, recherche, 404 ----------
+rendre('/', () => R.pageAccueil(ctx));
+rendre('/recherche/', () => R.pageSimple({ titre: 'Rechercher', rubrique: '', description: 'Rechercher sur le site de la paroisse', corps: `<form class="rech-form" data-recherche role="search"><label class="vh" for="q">Rechercher</label><input id="q" name="q" type="search" placeholder="Baptême, confession, catéchisme…" autofocus><button class="btn btn-plein" type="submit">Chercher</button></form><p class="rech-info" aria-live="polite"></p><ul class="rech-res"></ul>` }, ctx));
+ctx.chemin = '/404.html';
+ecrire('/404.html', R.pageSimple({ titre: 'Page introuvable', rubrique: '', corps: `<p class="chapeau">Cette page n'existe pas ou a changé d'adresse depuis la refonte du site.</p><form class="rech-form" action="/recherche/" role="search"><label class="vh" for="q404">Rechercher</label><input id="q404" name="q" type="search" placeholder="Que cherchez-vous ?"><button class="btn btn-plein" type="submit">Chercher</button></form><p><a class="btn" href="/">Retour à l'accueil</a></p>` }, ctx));
+
+const plat = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae');
+for (const i of index) i.c = plat(i.c);
+ecrire('/recherche/index.json', JSON.stringify(index));
+
+// ---------- redirections des anciennes adresses ----------
+const redirections = {};
+for (const [slug, p] of Object.entries(pages)) for (const a of p.ancien || []) redirections[a] = `/${slug}/`;
+for (const a of articles) for (const x of a.ancien || []) redirections[x] = `/actualites/${a.slug}/`;
+Object.assign(redirections, {
+  '/home': '/', '/accueil': '/', '/blog': '/actualites/', '/sacrements': '/sacrements/', '/prier': '/prier/',
+  '/se-former': '/se-former/', '/s-engager': '/s-engager/', '/la-paroisse': '/la-paroisse/',
+});
+let nRedir = 0;
+for (const [ancien, nouveau] of Object.entries(redirections)) {
+  const f = path.join(SORTIE, ancien.replace(/\/$/, ''), 'index.html');
+  if (fs.existsSync(f)) continue;
+  ecrire(ancien.replace(/\/?$/, '/'), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Redirection</title><link rel="canonical" href="${site.url}${nouveau}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${nouveau}"></head><body><p>Cette page a déménagé : <a href="${nouveau}">${nouveau}</a></p><script>location.replace(${JSON.stringify(nouveau)} + location.hash)</script></body></html>`);
+  nRedir++;
+}
+
+// ---------- fichiers statiques ----------
+copier('images', 'images');
+copier('statique', 'statique');
+fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
+fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));
+fs.writeFileSync(path.join(SORTIE, '.nojekyll'), '');
+fs.writeFileSync(path.join(SORTIE, 'CNAME'), new URL(site.url).hostname + '\n');
+fs.writeFileSync(path.join(SORTIE, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
+fs.writeFileSync(path.join(SORTIE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${plan.map((c) => `<url><loc>${site.url}${encodeURI(c)}</loc></url>`).join('\n')}\n</urlset>\n`);
+
+console.log(`${plan.length} pages, ${articles.length} article(s), ${nRedir} redirections → _site/`);
