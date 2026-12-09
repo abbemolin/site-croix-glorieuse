@@ -348,7 +348,7 @@ ${site.menu.map((r, i) => `<nav aria-label="${attr(r.titre)}"><p class="p-rub">$
 ${(site.formulaires || {}).lettre && !sansLettre ? `<div class="p-lettre">${formulaireBrevo(FORMULAIRES.lettre, { formulaire: 'lettre' }, site, true)}</div>` : ''}
 <div class="p-bas">
 <div><strong class="p-nom">${inl(site.nom)}</strong><p>${inl(site.eglise.nom)}<br>${inl(site.eglise.adresse)}</p></div>
-<div><strong>Secrétariat</strong><p>${inl(site.secretariat.adresse)}<br>${lien('tel:' + site.secretariat.telephone.replace(/\s/g, ''), inl(site.secretariat.telephone))}<br>${lien('mailto:' + site.secretariat.email, esc(site.secretariat.email))}</p></div>
+<div><strong>Secrétariat</strong><p>${inl(site.secretariat.adresse)}<br>${lien('/contact/', 'Écrire au secrétariat →')}</p></div>
 <div><strong>Suivre la paroisse</strong><p>${site.reseaux.map((r) => lien(r.lien, inl(r.titre))).join('<br>')}<br>${lien('/lettre/', 'La lettre du dimanche')}</p></div>
 <div><strong>Le site</strong><p>${lien('/contact/', 'Contact')}<br>${lien('/mentions-legales/', 'Mentions légales')}<br>${lien('/recherche/', 'Rechercher')}</p></div>
 </div>
