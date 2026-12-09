@@ -197,7 +197,26 @@
       return `<article class="an${a.prioritaire ? ' an-prio' : ''}${img ? '' : ' an-sans'}" id="annonce-${esc(a.id)}">${img}<div class="an-corps">${a.prioritaire ? '<span class="an-badge">À la une</span>' : ''}<h3>${esc(a.titre)}</h3>${q ? `<p class="an-date">${icHorloge}${esc(q)}</p>` : ''}${a.description ? `<p class="an-texte${complet ? '' : ' an-court'}">${texte(a.description)}</p>` : ''}${complet ? lienA(a) : `<p class="an-pied">${lienA(a)}<a class="an-suite" href="/annonces/#annonce-${esc(a.id)}">Lire l'annonce</a></p>`}</div></article>`;
     };
     const icHorloge = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>';
-    const afficher = (l) => zonesAn.forEach((z) => {
+    // Ordre : par date de l'événement (la plus proche d'abord), puis sans date, puis passées
+    const auj = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    const rang = (a) => (!a.event_date ? 1 : a.event_date >= auj ? 0 : 2);
+    const trier = (l) => l.slice().sort((a, b) => rang(a) - rang(b) || (rang(a) === 2 ? String(b.event_date).localeCompare(a.event_date) : String(a.event_date || '').localeCompare(b.event_date || '') || String(a.event_heure || '').localeCompare(b.event_heure || '')));
+    const petite = (a) => {
+      const q = quand(a);
+      return `<a class="anb-c" href="/annonces/#annonce-${esc(a.id)}">${a.image_url ? `<img src="${esc(a.image_url)}" alt="" loading="lazy">` : '<span class="anb-sans" aria-hidden="true">✠</span>'}<span class="anb-t">${q ? `<span class="anb-d">${esc(q)}</span>` : ''}<strong>${esc(a.titre)}</strong></span></a>`;
+    };
+    const bande = (z, l) => {
+      const c = $('.an-liste', z);
+      c.innerHTML = `<div class="anb"><button type="button" class="anb-fl anb-g" aria-label="Annonces précédentes" hidden>‹</button><div class="anb-rail">${l.map(petite).join('')}<a class="anb-c anb-tout" href="/annonces/"><span>Toutes les annonces</span><span aria-hidden="true">→</span></a></div><button type="button" class="anb-fl anb-d2" aria-label="Annonces suivantes" hidden>›</button></div>`;
+      const rail = $('.anb-rail', c), g = $('.anb-g', c), d = $('.anb-d2', c);
+      const maj = () => { g.hidden = rail.scrollLeft < 8; d.hidden = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8; };
+      g.addEventListener('click', () => rail.scrollBy({ left: -rail.clientWidth * 0.8, behavior: 'smooth' }));
+      d.addEventListener('click', () => rail.scrollBy({ left: rail.clientWidth * 0.8, behavior: 'smooth' }));
+      rail.addEventListener('scroll', () => requestAnimationFrame(maj), { passive: true }); addEventListener('resize', maj); maj();
+    };
+    const afficher = (l0) => zonesAn.forEach((z) => {
+      const l = trier(l0);
+      if (z.dataset.annonces !== 'tout') { if (!l.length) { z.hidden = true; return; } z.hidden = false; bande(z, l); return; }
       const tout = z.dataset.annonces === 'tout', n = tout ? l.length : +z.dataset.annonces;
       const cible = $('.an-liste', z) || z;
       if (!l.length) { if (tout) cible.innerHTML = '<p class="ev-info">Aucune annonce en ce moment. Retrouvez les rendez-vous dans <a href="/horaires/">l\'agenda</a>.</p>'; else z.hidden = true; return; }
