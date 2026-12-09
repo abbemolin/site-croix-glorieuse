@@ -1,0 +1,90 @@
+{
+ "hero": {
+  "image": "/images/messe/hero.webp",
+  "surtitre": "Église Saint-Louis-en-ville · Strasbourg",
+  "titre": "La beauté de la liturgie, au cœur de Strasbourg",
+  "phrase": "",
+  "raccourcis": [
+   {
+    "texte": "Se confesser",
+    "lien": "/confession/"
+   },
+   {
+    "texte": "Baptême",
+    "lien": "/bapteme/"
+   },
+   {
+    "texte": "Mariage",
+    "lien": "/mariage/"
+   },
+   {
+    "texte": "Catéchisme",
+    "lien": "/catechisme/"
+   }
+  ]
+ },
+ "actions": [
+  {
+   "icone": "croix",
+   "titre": "Faire célébrer une messe",
+   "texte": "Choisir une date en ligne",
+   "lien": "/faire-celebrer-une-messe/"
+  },
+  {
+   "icone": "eau",
+   "titre": "Demander un baptême",
+   "texte": "Enfant ou adulte · formulaire en ligne",
+   "lien": "/bapteme/"
+  },
+  {
+   "icone": "anneaux",
+   "titre": "Préparer son mariage",
+   "texte": "Prendre contact au moins un an avant",
+   "lien": "/mariage/"
+  },
+  {
+   "icone": "maison",
+   "titre": "Se confesser",
+   "texte": "Voir les horaires des confessions",
+   "lien": "/confession/"
+  },
+  {
+   "icone": "livre",
+   "titre": "Inscrire mon enfant",
+   "texte": "Catéchisme et aumônerie 2026-2027",
+   "lien": "/inscriptions/"
+  },
+  {
+   "icone": "coeur",
+   "titre": "Soutenir la paroisse",
+   "texte": "Don en ligne",
+   "lien": "/nous-aider/"
+  }
+ ],
+ "blocs": {
+  "haut": [],
+  "apresActions": [],
+  "apresVisite": [],
+  "apresActualites": []
+ },
+ "bandeau": {
+  "actif": false,
+  "texte": "",
+  "lien": "",
+  "debut": "",
+  "fin": ""
+ },
+ "popup": {
+  "actif": false,
+  "id": "",
+  "titre": "",
+  "texte": "",
+  "image": "",
+  "bouton": {
+   "texte": "",
+   "lien": ""
+  },
+  "debut": "",
+  "fin": ""
+ }
+}

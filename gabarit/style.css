@@ -567,3 +567,63 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 .pd-note{color:var(--gris-f);font-size:.95rem;margin:0 0 .8em}
 .pd-pied{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:4px}
 .pd-pied a{font-weight:700;font-size:.92rem;text-decoration:none}
+
+/* ===== Blocs ajoutés pour l'éditeur ===== */
+.prose .a-centre,.prose p.a-centre,.prose h2.a-centre,.prose h3.a-centre{text-align:center}
+.prose .a-droite{text-align:right}
+.c-bordeaux{color:var(--bordeaux)}
+.c-or{color:var(--or-f)}
+.c-gris{color:var(--gris)}
+.prose table{border:1px solid var(--ligne);border-radius:10px;overflow:hidden;border-collapse:separate;border-spacing:0;background:#fff}
+.prose th{background:var(--doux);font-weight:700;color:var(--bordeaux)}
+.prose tr:last-child td{border-bottom:0}
+.b-intertitre{margin:1.6em 0 .4em}
+.b-colonnes{display:grid;gap:26px;margin:1.4em 0}
+.b-colonnes.c2{grid-template-columns:1fr 1fr}
+.b-colonnes.c3{grid-template-columns:1fr 1fr 1fr}
+.b-colonnes .col>:first-child{margin-top:0}
+@media (max-width:760px){.b-colonnes.c2,.b-colonnes.c3{grid-template-columns:1fr}}
+.e-or{background:var(--sable)}
+.e-bordeaux{background:var(--bordeaux);color:#fff}
+.e-bordeaux a,.e-bordeaux h2,.e-bordeaux h3{color:#fff}
+.e-blanc{background:#fff;border:1px solid var(--ligne)}
+.b-faq{margin:1.6em 0}
+.b-faq h2{margin:0 0 .5em}
+.b-faq details{background:#fff;border:1px solid var(--ligne);border-radius:12px;margin:8px 0;overflow:hidden}
+.b-faq summary{cursor:pointer;list-style:none;padding:14px 46px 14px 18px;font-weight:700;color:var(--bordeaux);position:relative}
+.b-faq summary::-webkit-details-marker{display:none}
+.b-faq summary::after{content:'+';position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.4rem;font-weight:400;color:var(--or-f)}
+.b-faq details[open] summary::after{content:'−'}
+.b-faq details>.prose{padding:0 18px 12px}
+.b-fichier{margin:1.2em 0}
+.f-lien{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--ligne);border-radius:12px;padding:12px 18px 12px 12px;text-decoration:none;color:var(--encre);box-shadow:var(--ombre)}
+.f-lien:hover{border-color:var(--ligne-f)}
+.f-ic{width:46px;height:54px;border-radius:6px;background:var(--bordeaux);color:#fff;display:grid;place-items:center;font:800 .72rem var(--texte);letter-spacing:.04em}
+.f-txt{display:flex;flex-direction:column}
+.f-txt strong{font-size:1rem}
+.f-txt span{font-size:.85rem;color:var(--gris)}
+.b-contact{margin:1.6em 0}
+.b-contact h2{margin:0 0 .5em}
+.ct-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ct-pers,.ct-lieu{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--ligne);border-radius:14px;padding:16px 18px}
+.ct-pers>div,.ct-lieu>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ct-pers a,.ct-lieu a{font-size:.92rem;overflow-wrap:anywhere}
+.ct-role{font-size:.88rem;color:var(--gris)}
+.ct-photo{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.ct-lieu{background:var(--doux);border-color:transparent;color:var(--bordeaux)}
+.ct-lieu span{color:var(--gris-f);font-size:.92rem}
+.b-integration{margin:1.4em 0}
+.b-integration iframe{width:100%;border:0;border-radius:var(--r);background:#fff}
+.a-epingle{display:inline-block;background:var(--bordeaux);color:#fff;border-radius:99px;padding:.05em .6em;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.a-evt{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:700;color:var(--or-f)}
+.a-evt-grand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--or-f);margin:-.2em 0 1em}
+.a-tete img{width:100%;border-radius:var(--r)}
+.bloc-libre{margin-top:48px}
+/* fenêtre d'accueil */
+.popup{position:fixed;inset:0;z-index:250;background:rgba(30,12,16,.55);display:grid;place-items:center;padding:20px}
+.popup-boite{position:relative;background:var(--ivoire);border-radius:20px;max-width:520px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.popup-img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.popup-corps{padding:22px 26px 24px}
+.popup-corps h2{margin:0 0 .4em}
+.popup-fermer{position:absolute;top:10px;right:10px;z-index:1}
+@media (prefers-reduced-motion:no-preference){.popup:not([hidden]) .popup-boite{animation:glisseD .3s ease}}

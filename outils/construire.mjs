@@ -17,14 +17,29 @@ const copier = (de, vers) => fs.cpSync(path.join(RACINE, de), path.join(SORTIE, 
 fs.rmSync(SORTIE, { recursive: true, force: true });
 fs.mkdirSync(SORTIE, { recursive: true });
 
+const existe = (f) => fs.existsSync(path.join(RACINE, f));
+const dossierJson = (d) => (existe(d) ? fs.readdirSync(path.join(RACINE, d)).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), lire(d + '/' + f)]) : []);
+const MAINTENANT = new Date();
+// Visible maintenant ? (masquée, ou en dehors de ses dates de publication)
+const visible = (x) => !x.masquee && !x.brouillon && (!x.publication || ((!x.publication.debut || new Date(x.publication.debut) <= MAINTENANT) && (!x.publication.fin || new Date(x.publication.fin) > MAINTENANT)));
+
 const site = lire('contenu/site.json');
 site.version = Date.now().toString(36);
 const dims = lire('contenu/images.json');
-const pages = Object.fromEntries(fs.readdirSync(path.join(RACINE, 'contenu/pages')).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), lire('contenu/pages/' + f)]));
-const articles = fs.readdirSync(path.join(RACINE, 'contenu/articles')).filter((f) => f.endsWith('.json'))
-  .map((f) => ({ slug: f.slice(0, -5), ...lire('contenu/articles/' + f) }))
-  .filter((a) => !a.brouillon)
-  .sort((a, b) => b.date.localeCompare(a.date));
+const accueil = existe('contenu/accueil.json') ? lire('contenu/accueil.json') : {};
+const photos = existe('contenu/phototheque.json') ? lire('contenu/phototheque.json') : {};
+const reutilisables = Object.fromEntries(dossierJson('contenu/blocs'));
+const toutesPages = Object.fromEntries(dossierJson('contenu/pages'));
+const pages = Object.fromEntries(Object.entries(toutesPages).filter(([, p]) => visible(p)));
+const tousArticles = dossierJson('contenu/articles').map(([slug, a]) => ({ slug, ...a }));
+const articles = tousArticles.filter((a) => visible(a) && (!a.publication || !a.publication.debut || new Date(a.publication.debut) <= MAINTENANT))
+  .sort((a, b) => (b.epingle ? 1 : 0) - (a.epingle ? 1 : 0) || b.date.localeCompare(a.date));
+if (accueil.bandeau) site.bandeau = accueil.bandeau;
+
+// Menu : les liens vers une page masquée ou hors de ses dates disparaissent
+const pageDuLien = (l) => l.replace(/^\/|\/$/g, '');
+for (const r of site.menu) for (const g of r.groupes) g.liens = g.liens.filter((l) => !toutesPages[pageDuLien(l.lien)] || pages[pageDuLien(l.lien)]);
+for (const r of site.menu) r.groupes = r.groupes.filter((g) => g.liens.length);
 
 // Nettoyage des blocs HTML repris de l'ancien site (polices Google : non, pour la vie privée)
 const nettoyerHtml = (h) => h.replace(/<link[^>]+fonts\.googleapis\.com[^>]*>/g, '').replace(/@import\s+url\([^)]*fonts\.googleapis[^)]*\);?/g, '');
@@ -34,10 +49,16 @@ const texteBrut = (h) => String(h || '').replace(/<(script|style)[\s\S]*?<\/\1>/
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
 const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type === 'encadre' ? texteBrut(b.html)
   : b.type === 'galerie' ? b.images.map((i) => [i.titre, i.texte].filter(Boolean).join(' ')).join(' ')
+  : b.type === 'cartes' ? (b.cartes || []).map((i) => [i.titre, i.texte].filter(Boolean).join(' ')).join(' ')
+  : b.type === 'colonnes' ? (b.colonnes || []).map((x) => texteBlocs(x.blocs)).join(' ')
+  : b.type === 'faq' ? [b.titre].concat((b.questions || []).map((x) => x.q + ' ' + texteBrut(x.r))).join(' ')
+  : b.type === 'contact' ? (b.personnes || []).map((p) => [p.nom, p.role].join(' ')).join(' ')
+  : b.type === 'intertitre' ? b.texte || '' : b.type === 'fichier' ? b.titre || ''
   : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
 const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 
-const ctx = { site, dims, pages, articles };
+const ctx = { site, dims, pages, articles, accueil, photos, reutilisables };
+R.preparer(ctx);
 const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
 const plan = [];
 const index = [];
@@ -109,6 +130,17 @@ copier('statique', 'statique');
 fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/liturgie.js'), path.join(SORTIE, 'statique/liturgie.js'));
+fs.copyFileSync(path.join(RACINE, 'gabarit/rendu.mjs'), path.join(SORTIE, 'statique/rendu.mjs'));
+
+// ---------- paquet de contenu pour l'éditeur (tuile « Site » du secrétariat) ----------
+const corbeille = Object.fromEntries(dossierJson('contenu/corbeille'));
+const paquet = {
+  publie_le: MAINTENANT.toISOString(),
+  site: lire('contenu/site.json'), accueil, images: dims, phototheque: photos,
+  pages: toutesPages, articles: Object.fromEntries(tousArticles.map(({ slug, ...a }) => [slug, a])), blocs: reutilisables, corbeille,
+};
+fs.mkdirSync(path.join(SORTIE, '_contenu'), { recursive: true });
+fs.writeFileSync(path.join(SORTIE, '_contenu/tout.json'), JSON.stringify(paquet));
 fs.writeFileSync(path.join(SORTIE, '.nojekyll'), '');
 fs.writeFileSync(path.join(SORTIE, 'CNAME'), new URL(site.url).hostname + '\n');
 fs.writeFileSync(path.join(SORTIE, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);

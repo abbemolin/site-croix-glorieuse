@@ -26,6 +26,23 @@
   addEventListener('resize', () => { if (bureau() && menu.classList.contains('ouvert')) basculer(false); });
   document.documentElement.style.setProperty('--haut-entete', entete.offsetHeight + 'px');
 
+  /* ---------- bandeau d'avis et fenêtre d'accueil (selon leurs dates) ---------- */
+  const dansLesDates = (el) => { const n = Date.now(), d = el.dataset.debut, f = el.dataset.fin; return (!d || new Date(d) <= n) && (!f || new Date(f) > n); };
+  const bd = $('[data-bandeau]'); if (bd && bd.textContent.trim() && dansLesDates(bd)) bd.hidden = false;
+  const pop = $('[data-popup]');
+  if (pop && dansLesDates(pop)) {
+    const cle = 'popup-vu-' + pop.dataset.popup;
+    let vu = false; try { vu = localStorage.getItem(cle) === '1'; } catch (e) { /* rien */ }
+    if (!vu) {
+      const fermerPop = () => { pop.hidden = true; document.body.style.overflow = ''; try { localStorage.setItem(cle, '1'); } catch (e) { /* rien */ } };
+      setTimeout(() => { pop.hidden = false; document.body.style.overflow = 'hidden'; $('.popup-fermer', pop).focus(); }, 600);
+      $('.popup-fermer', pop).addEventListener('click', fermerPop);
+      pop.addEventListener('click', (e) => { if (e.target === pop) fermerPop(); });
+      $$('.popup-btn', pop).forEach((b) => b.addEventListener('click', () => { try { localStorage.setItem(cle, '1'); } catch (e) { /* rien */ } }));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pop.hidden) fermerPop(); });
+    }
+  }
+
   /* ---------- galerie / visionneuse ---------- */
   let vision = null;
   const fermerVision = () => { if (vision) { vision.el.remove(); vision.retour?.focus(); vision = null; document.body.style.overflow = ''; } };

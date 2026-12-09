@@ -2,6 +2,9 @@ name: Publier le site
 on:
   push:
     branches: [main]
+    paths-ignore: ['images/**', 'fichiers/**']   # photos et fichiers envoyés par l'éditeur : publiés avec la page qui les utilise
+  schedule:
+    - cron: '7 * * * *'   # chaque heure : pages et articles programmés
   workflow_dispatch:
 permissions:
   contents: read

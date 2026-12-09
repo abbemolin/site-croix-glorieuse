@@ -35,10 +35,15 @@ const lien = (href, contenu, cls = '', autres = '') => {
 };
 
 // ---------- image ----------
-export function image(src, alt = '', { tailles, cls = '', lazy = true, dims } = {}) {
+// Données communes à tout le rendu (dimensions des images, photothèque) : posées par preparer(ctx)
+let DIMS = {}, PHOTOS = {};
+export function preparer(ctx) { DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; }
+export function image(src, alt = '', { cls = '', lazy = true, dims } = {}) {
   if (!src) return '';
-  const d = dims && dims[src];
-  return `<img src="${attr(src)}" alt="${attr(alt)}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}>`;
+  const d = (dims || DIMS)[src], p = PHOTOS[src] || {};
+  const a = alt || p.alt || '';
+  const pos = p.point ? ` style="object-position:${Math.round(p.point[0])}% ${Math.round(p.point[1])}%"` : '';
+  return `<img src="${attr(src)}" alt="${attr(a)}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}${pos}>`;
 }
 
 // ---------- blocs ----------
@@ -71,7 +76,44 @@ export function bloc(b, ctx) {
     case 'separateur':
       return '<hr class="b-sep">';
     case 'encadre':
-      return `<aside class="b-encadre prose">${typo(b.html)}</aside>`;
+      return `<aside class="b-encadre prose${b.couleur && b.couleur !== 'doux' ? ' e-' + attr(b.couleur) : ''}">${typo(b.html)}</aside>`;
+    case 'colonnes': {
+      const cols = (b.colonnes || []).filter(Boolean);
+      return `<div class="b-colonnes c${cols.length}">${cols.map((c) => `<div class="col">${blocs(c.blocs, ctx)}</div>`).join('')}</div>`;
+    }
+    case 'cartes':
+      return `<div class="b-tuiles">${(b.cartes || []).map((i) => {
+        const c = `${i.src ? image(i.src, i.alt || '') : ''}<span class="t-corps">${i.titre ? `<strong>${inl(i.titre)}</strong>` : ''}${i.texte ? `<span>${inl(i.texte)}</span>` : ''}</span>`;
+        return i.lien ? lien(i.lien, c, 'tuile') : `<div class="tuile">${c}</div>`;
+      }).join('')}</div>`;
+    case 'faq':
+      return `<div class="b-faq">${b.titre ? `<h2>${inl(b.titre)}</h2>` : ''}${(b.questions || []).map((x) => `<details><summary>${inl(x.q)}</summary><div class="prose">${typo(x.r)}</div></details>`).join('')}</div>`;
+    case 'fichier': {
+      const ext = (String(b.src || '').split('.').pop() || '').toUpperCase().slice(0, 4);
+      return `<div class="b-fichier">${lien(b.src, `<span class="f-ic">${ext || 'FICHIER'}</span><span class="f-txt"><strong>${inl(b.titre || b.nom || 'Télécharger')}</strong><span>${b.taille ? esc(b.taille) + ' · ' : ''}Télécharger</span></span>`, 'f-lien', 'download')}</div>`;
+    }
+    case 'contact': {
+      const pers = (b.personnes || []).map((p) => `<div class="ct-pers">${p.photo ? image(p.photo, p.nom, { cls: 'ct-photo' }) : ''}<div><strong>${inl(p.nom)}</strong>${p.role ? `<span class="ct-role">${inl(p.role)}</span>` : ''}${p.email ? lien('mailto:' + p.email, esc(p.email)) : ''}${p.telephone ? lien('tel:' + p.telephone.replace(/[^+\d]/g, ''), esc(p.telephone)) : ''}</div></div>`).join('');
+      const l = b.lieu && (b.lieu.nom || b.lieu.adresse) ? `<div class="ct-lieu">${icone('lieu', 20)}<div><strong>${inl(b.lieu.nom || '')}</strong>${b.lieu.adresse ? `<span>${inl(b.lieu.adresse)}</span>` : ''}${lien('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([b.lieu.nom, b.lieu.adresse].filter(Boolean).join(', ')), 'Itinéraire →')}</div></div>` : '';
+      return `<div class="b-contact">${b.titre ? `<h2>${inl(b.titre)}</h2>` : ''}<div class="ct-grille">${pers}${l}</div></div>`;
+    }
+    case 'integration': {
+      const u = String(b.url || '');
+      let src = '', h = 520, t = b.titre || 'Contenu intégré';
+      const yt = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/), pl = u.match(/[?&]list=([\w-]+)/);
+      if (yt || pl) return bloc({ type: 'video', src: pl && !yt ? 'https://www.youtube.com/embed/videoseries?list=' + pl[1] : 'https://www.youtube.com/embed/' + yt[1], titre: b.titre }, ctx);
+      if (/helloasso\.com/.test(u)) { src = /\/widget/.test(u) ? u : u.replace(/\/?(\?.*)?$/, '/widget'); h = 750; t = b.titre || 'Formulaire HelloAsso'; }
+      else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(u)) { src = /\/embed/.test(u) ? u : 'https://maps.google.com/maps?q=' + encodeURIComponent(b.adresse || u) + '&output=embed'; h = 380; t = b.titre || 'Plan'; }
+      else if (/^https:\/\//.test(u)) src = u;
+      if (!src) return '';
+      return `<div class="b-integration"><iframe src="${attr(src)}" title="${attr(t)}" loading="lazy" style="height:${+b.hauteur || h}px" allowfullscreen></iframe></div>`;
+    }
+    case 'reutilisable': {
+      const r = (ctx.reutilisables || {})[b.ref];
+      return r ? blocs(r.blocs, ctx) : '';
+    }
+    case 'intertitre':
+      return `<h2 class="b-intertitre">${inl(b.texte)}</h2>`;
     case 'html':
       return `<div class="b-html">${b.html}</div>`;
     case 'formulaire':
@@ -90,6 +132,14 @@ export function bloc(b, ctx) {
 }
 export const blocs = (liste, ctx) => (liste || []).map((b) => bloc(b, ctx)).join('\n');
 
+// ---------- bandeau d'avis (toutes les pages) ----------
+function bandeau(site) {
+  const b = site.bandeau;
+  if (!b || !b.actif || !b.texte) return '<div class="bandeau" data-bandeau hidden></div>';
+  const t = inl(b.texte);
+  return `<div class="bandeau" data-bandeau${b.debut ? ` data-debut="${attr(b.debut)}"` : ''}${b.fin ? ` data-fin="${attr(b.fin)}"` : ''} hidden>${b.lien ? lien(b.lien, t) : t}</div>`;
+}
+
 // ---------- en-tête ----------
 function entete(site, actif) {
   const nav = site.menu.map((r) => `
@@ -103,7 +153,7 @@ function entete(site, actif) {
 </div>
 </li>`).join('');
   return `<a class="evitement" href="#contenu">Aller au contenu</a>
-<div class="bandeau" data-bandeau hidden></div>
+${bandeau(site)}
 <header class="entete">
 <div class="e-int">
 <a class="logo" href="/">${image('/statique/logo.png', 'Accueil — La Croix glorieuse', { lazy: false })}<span><span class="l-nom">${inl(site.nom)}</span><span class="l-sous">${inl(site.sousTitre)}</span></span></a>
@@ -189,7 +239,7 @@ ${filAriane(ctx.site, p.rubrique, p.titre)}
 ${p.chapeau ? `<p class="chapeau">${inl(p.chapeau)}</p>` : ''}
 ${blocs(p.blocs, ctx)}
 </div>`;
-  return gabarit({ site: ctx.site, titre: p.titre, description: p.description || p.descriptionAuto, chemin: ctx.chemin, corps, actif: p.rubrique });
+  return gabarit({ site: ctx.site, titre: p.titre, description: (p.seo && p.seo.description) || p.description || p.descriptionAuto, chemin: ctx.chemin, corps, actif: p.rubrique, image: (p.seo && p.seo.image) || p.image });
 }
 
 // ---------- page de rubrique ----------
@@ -212,8 +262,9 @@ ${r.groupes.map((g) => `<section class="r-groupe"><h2>${inl(g.titre)}</h2><div c
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 export const dateLongue = (iso) => { const [a, m, j] = iso.split('-').map(Number); return `${j === 1 ? '1er' : j} ${MOIS[m - 1]} ${a}`; };
 
+const evenementTexte = (e) => e && e.date ? `${dateLongue(e.date)}${e.heure ? ' à ' + e.heure.replace(':', 'h').replace(/h00$/, 'h') : ''}${e.lieu ? ' · ' + e.lieu : ''}` : '';
 export function carteArticle(a, ctx) {
-  return lien(`/actualites/${a.slug}/`, `${a.image ? image(a.image, '', { dims: ctx.dims }) : '<span class="a-sans"></span>'}<span class="a-corps"><span class="a-meta"><time datetime="${a.date}">${dateLongue(a.date)}</time>${a.rubrique ? ` · ${inl(a.rubrique)}` : ''}</span><strong>${inl(a.titre)}</strong>${a.extrait ? `<span class="a-extrait">${inl(a.extrait)}</span>` : ''}</span>`, 'a-carte');
+  return lien(`/actualites/${a.slug}/`, `${a.image ? image(a.image, '') : '<span class="a-sans"></span>'}<span class="a-corps"><span class="a-meta">${a.epingle ? '<span class="a-epingle">À la une</span> ' : ''}<time datetime="${a.date}">${dateLongue(a.date)}</time>${a.rubrique ? ` · ${inl(a.rubrique)}` : ''}</span><strong>${inl(a.titre)}</strong>${a.evenement && a.evenement.date ? `<span class="a-evt">${icone('horloge', 15)} ${inl(evenementTexte(a.evenement))}</span>` : ''}${a.extrait ? `<span class="a-extrait">${inl(a.extrait)}</span>` : ''}</span>`, 'a-carte');
 }
 export function listeArticles(liste, ctx, { parPage = 10 } = {}) {
   if (!liste.length) return '<p class="vide">Aucun article pour le moment.</p>';
@@ -234,46 +285,69 @@ export function pageArticle(a, ctx) {
 <nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › ${lien('/actualites/', 'Actualités')} › <span aria-current="page">${inl(a.titre)}</span></nav>
 <p class="a-meta">${a.rubrique ? `<span class="puce">${inl(a.rubrique)}</span> ` : ''}<time datetime="${a.date}">${dateLongue(a.date)}</time>${a.auteur ? ` · ${inl(a.auteur)}` : ''}</p>
 <h1>${inl(a.titre)}</h1>
+${a.evenement && a.evenement.date ? `<p class="a-evt-grand">${icone('horloge', 18)} ${inl(evenementTexte(a.evenement))}</p>` : ''}
+${a.image && !(a.blocs || []).some((b) => b.type === 'image' && b.src === a.image) ? `<figure class="b-image a-tete">${image(a.image, a.titre, { lazy: false })}</figure>` : ''}
 ${blocs(a.blocs, ctx)}
 <p class="retour">${lien('/actualites/', '← Tous les articles')}</p>
 </article>`;
-  return gabarit({ site: ctx.site, titre: a.titre, description: a.extrait, chemin: ctx.chemin, corps, actif: 'paroisse', image: a.image });
+  return gabarit({ site: ctx.site, titre: a.titre, description: (a.seo && a.seo.description) || a.extrait, chemin: ctx.chemin, corps, actif: 'paroisse', image: (a.seo && a.seo.image) || a.image });
 }
 
 // ---------- accueil ----------
+export const ACCUEIL_DEFAUT = {
+  hero: { image: '/images/messe/hero.webp', surtitre: 'Église Saint-Louis-en-ville · Strasbourg', titre: 'La beauté de la liturgie, au cœur de Strasbourg', phrase: '',
+    raccourcis: [{ texte: 'Se confesser', lien: '/confession/' }, { texte: 'Baptême', lien: '/bapteme/' }, { texte: 'Mariage', lien: '/mariage/' }, { texte: 'Catéchisme', lien: '/catechisme/' }] },
+  actions: [
+    { icone: 'croix', titre: 'Faire célébrer une messe', texte: 'Choisir une date en ligne', lien: '/faire-celebrer-une-messe/' },
+    { icone: 'eau', titre: 'Demander un baptême', texte: 'Enfant ou adulte · formulaire en ligne', lien: '/bapteme/' },
+    { icone: 'anneaux', titre: 'Préparer son mariage', texte: 'Prendre contact au moins un an avant', lien: '/mariage/' },
+    { icone: 'maison', titre: 'Se confesser', texte: 'Voir les horaires des confessions', lien: '/confession/' },
+    { icone: 'livre', titre: 'Inscrire mon enfant', texte: 'Catéchisme et aumônerie 2026-2027', lien: '/inscriptions/' },
+    { icone: 'coeur', titre: 'Soutenir la paroisse', texte: 'Don en ligne', lien: '/nous-aider/' },
+  ],
+  blocs: { haut: [], apresActions: [], apresVisite: [], apresActualites: [] },
+  popup: null,
+};
+export const ICONES_ACTIONS = ['croix', 'eau', 'anneaux', 'maison', 'livre', 'coeur', 'horloge', 'lieu', 'tel', 'textes', 'loupe'];
+const zoneBlocs = (l, ctx) => (l && l.length ? `<section class="conteneur etroit bloc-accueil bloc-libre">${blocs(l, ctx)}</section>` : '');
+
+function popup(p) {
+  if (!p || !p.actif || !(p.titre || p.texte)) return '';
+  return `<div class="popup" data-popup="${attr(p.id || 'p')}"${p.debut ? ` data-debut="${attr(p.debut)}"` : ''}${p.fin ? ` data-fin="${attr(p.fin)}"` : ''} hidden role="dialog" aria-modal="true" aria-labelledby="popup-titre">
+<div class="popup-boite">
+<button type="button" class="popup-fermer rond" aria-label="Fermer">${icone('fermer', 20)}</button>
+${p.image ? image(p.image, '', { cls: 'popup-img', lazy: false }) : ''}
+<div class="popup-corps"><h2 id="popup-titre">${inl(p.titre || '')}</h2>${p.texte ? `<div class="prose">${typo(p.texte)}</div>` : ''}${p.bouton && p.bouton.texte && p.bouton.lien ? `<p>${lien(p.bouton.lien, inl(p.bouton.texte), 'btn btn-plein popup-btn')}</p>` : ''}</div>
+</div></div>`;
+}
+
 export function pageAccueil(ctx) {
   const { site } = ctx;
-  const taches = [
-    ['croix', 'Faire célébrer une messe', 'Choisir une date en ligne', '/faire-celebrer-une-messe/'],
-    ['eau', 'Demander un baptême', 'Enfant ou adulte · formulaire en ligne', '/bapteme/'],
-    ['anneaux', 'Préparer son mariage', 'Prendre contact au moins un an avant', '/mariage/'],
-    ['maison', 'Se confesser', 'Voir les horaires des confessions', '/confession/'],
-    ['livre', 'Inscrire mon enfant', 'Catéchisme et aumônerie 2026-2027', '/inscriptions/'],
-    ['coeur', 'Soutenir la paroisse', 'Don en ligne', '/nous-aider/'],
-  ];
+  const A = { ...ACCUEIL_DEFAUT, ...(ctx.accueil || {}) };
+  const H = { ...ACCUEIL_DEFAUT.hero, ...(A.hero || {}) }, B = { ...ACCUEIL_DEFAUT.blocs, ...(A.blocs || {}) };
   const corps = `
 <section class="h-hero">
-${image('/images/messe/hero.webp', '', { lazy: false, cls: 'h-fond' })}
+${image(H.image, '', { lazy: false, cls: 'h-fond' })}
 <div class="h-int">
 <div class="h-texte">
-<span class="surtitre">${inl(site.eglise.nom)} · Strasbourg</span>
-<h1>La beauté de la liturgie, au cœur de Strasbourg</h1>
-<p class="h-phrase">${inl(site.phrase)}</p>
+<span class="surtitre">${inl(H.surtitre)}</span>
+<h1>${inl(H.titre)}</h1>
+<p class="h-phrase">${inl(H.phrase || site.phrase)}</p>
 <form class="h-recherche" action="/recherche/" role="search">
 <label for="q-accueil">Que cherchez-vous ?</label>
 <div><input id="q-accueil" name="q" type="search" placeholder="Baptême, confession, catéchisme…"><button type="submit" class="btn-or">Chercher</button></div>
-<p class="h-raccourcis">${lien('/confession/', 'Se confesser')}${lien('/bapteme/', 'Baptême')}${lien('/mariage/', 'Mariage')}${lien('/catechisme/', 'Catéchisme')}</p>
+<p class="h-raccourcis">${(H.raccourcis || []).map((x) => lien(x.lien, inl(x.texte))).join('')}</p>
 </form>
 </div>
 <div class="h-aujourdhui" data-aujourdhui><span class="surtitre">Aujourd'hui</span><p class="ev-info">Chargement de l'agenda…</p><p>${lien('/horaires/', 'Horaires et agenda', 'btn btn-plein')}</p></div>
 </div>
 </section>
-
+${zoneBlocs(B.haut, ctx)}
 <section class="conteneur bloc-accueil" aria-labelledby="t-taches">
 <h2 id="t-taches">Que souhaitez-vous faire ?</h2>
-<div class="taches">${taches.map(([i, t, s, l]) => lien(l, `<span class="t-ic">${icone(i, 24)}</span><span class="t-txt"><strong>${inl(t)}</strong><span>${inl(s)}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
+<div class="taches">${(A.actions || []).map((x) => lien(x.lien, `<span class="t-ic">${icone(x.icone || 'croix', 24)}</span><span class="t-txt"><strong>${inl(x.titre)}</strong><span>${inl(x.texte || '')}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
 </section>
-
+${zoneBlocs(B.apresActions, ctx)}
 <section class="conteneur bloc-accueil" aria-labelledby="t-avenir" data-avenir hidden>
 <div class="titre-ligne"><h2 id="t-avenir">À venir</h2>${lien('/horaires/', 'Horaires et agenda complets →')}</div>
 <div class="avenir-grille"></div>
@@ -290,16 +364,17 @@ ${image('/images/messe/hero.webp', '', { lazy: false, cls: 'h-fond' })}
 ${lien('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Église Saint-Louis, 11 rue Saint-Louis, Strasbourg'), icone('lieu', 18) + ' Itinéraire', 'btn btn-plein')}
 </div>
 </section>
-
+${zoneBlocs(B.apresVisite, ctx)}
 <section class="conteneur bloc-accueil" aria-labelledby="t-actu">
 <div class="titre-ligne"><h2 id="t-actu">Actualités</h2>${lien('/actualites/', 'Tous les articles →')}</div>
 ${listeArticles(ctx.articles, ctx, { parPage: 10 })}
 </section>
-
+${zoneBlocs(B.apresActualites, ctx)}
 <section class="conteneur bloc-accueil">
 ${lettre(site)}
-</section>`;
-  return gabarit({ site, titre: site.nom, description: site.phrase, chemin: '/', corps, classe: 'accueil', image: '/images/messe/hero.webp' });
+</section>
+${popup(A.popup)}`;
+  return gabarit({ site, titre: site.nom, description: site.phrase, chemin: '/', corps, classe: 'accueil', image: H.image });
 }
 
 export function lettre(site) {
