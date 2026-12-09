@@ -18,6 +18,26 @@
   {
    "type": "texte",
    "html": "<p><strong>« les fleurs de la foi et de la piété ne poussent pas dans les espaces désertiques d’une catéchèse sans mémoire » St Jean-Paul II</strong></p><p>La catéchèse que nous proposons se caractérise par le souci de transmettre de façon articulée le contenu révélé en vue de susciter, avec la grâce de Dieu, une adhésion personnelle de tout notre être au Christ et à son Évangile. La pédagogie mise en œuvre vise non pas à sélectionner parmi les articles de foi entre ceux qui seraient recevables par la mentalité moderne et ceux qui ne le seraient pas mais à présenter l’ensemble du mystère chrétien de façon proportionnée à l’aptitude des enfants selon leur âge scolaire.</p><p>Le catéchisme est donné entre autres par les prêtres sur la base des meilleurs ouvrages, l'apprentissage est requis et les connaissances sont testées régulièrement.</p><p><strong>PRIMAIRE</strong></p><ul><li>Grande Section et CP – éveil à la foi et préparation à la première communion</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><ul><li>Ce1 et Ce2 – Histoire sainte</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><ul><li>Cm1 et Cm2 – Le Credo</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><p><strong>COLLEGE</strong></p><ul><li>6e et 5e – La Foi</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 17h à 18h</p><ul><li>4e et 3e - Aumônerie</li></ul><p>Tous les samedis, hors vacances scolaires, de 9h30 à 11h30</p><p><strong>LYCEE</strong></p><p>Aumônerie tous les vendredis, hors vacances scolaires, de 19h30 à 21h30.</p>"
+  },
+  {
+   "type": "intertitre",
+   "texte": "Inscriptions"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "premiere_communion",
+   "replie": true,
+   "ancre": "premiere-communion",
+   "titre_replie": "Inscription à la première communion",
+   "texte_replie": "À la paroisse ou dans l'école de votre enfant."
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "profession_foi",
+   "replie": true,
+   "ancre": "profession-de-foi",
+   "titre_replie": "Inscription à la profession de foi",
+   "texte_replie": "Pour les jeunes en 3e."
   }
  ],
  "ancien": [

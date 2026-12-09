@@ -129,4 +129,45 @@
     };
     addEventListener('scroll', () => requestAnimationFrame(prog), { passive: true }); prog();
   }
+
+  // ----- Formulaires du site : lettre (Brevo) et contact (appli du secrétariat) -----
+  const MAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  $$('form[data-fs]').forEach((f) => {
+    const msg = $('.fs-msg', f), bouton = $('button[type=submit]', f);
+    const dire = (t, ok) => { msg.textContent = t; msg.className = 'fs-msg ' + (ok ? 'fs-ok' : 'fs-ko'); msg.hidden = false; };
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const manque = $$('[required]', f).filter((x) => (x.type === 'checkbox' ? !x.checked : !x.value.trim()));
+      $$('[aria-invalid]', f).forEach((x) => x.removeAttribute('aria-invalid'));
+      if (manque.length) { manque.forEach((x) => x.setAttribute('aria-invalid', 'true')); dire(manque[0].type === 'checkbox' ? 'Merci de cocher la case d\'accord.' : 'Merci de remplir les champs marqués d\'une étoile.', false); manque[0].focus(); return; }
+      const mail = $('[type=email]', f);
+      if (mail && !MAIL.test(mail.value.trim())) { mail.setAttribute('aria-invalid', 'true'); dire('Cette adresse e-mail ne semble pas valide.', false); mail.focus(); return; }
+      const texte = bouton.textContent; bouton.disabled = true; bouton.textContent = 'Envoi…'; msg.hidden = true;
+      try {
+        if (f.dataset.fs === 'brevo') {
+          const d = new FormData();
+          d.append('EMAIL', mail.value.trim()); d.append('email_address_check', f.email_address_check.value); d.append('locale', 'fr');
+          if ('optin' in f.dataset) d.append('OPT_IN', '1');
+          const r = await fetch(f.dataset.action + (f.dataset.action.includes('?') ? '&' : '?') + 'isAjax=1', { method: 'POST', body: d });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok || j.success === false) throw new Error(j.message || '');
+          f.classList.add('fs-fini'); dire(f.dataset.merci, true);
+        } else {
+          const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
+          const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'public.contact', payload: { nom: v('nom'), email: v('email'), telephone: v('telephone'), objet: v('objet'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+          const j = await r.json();
+          if (!j.ok) throw new Error(j.message || '');
+          f.classList.add('fs-fini'); dire('Merci ! Votre message a bien été envoyé au secrétariat. Nous vous répondrons par e-mail.', true);
+        }
+        msg.focus && msg.setAttribute('tabindex', '-1'); msg.focus();
+      } catch (err) {
+        bouton.disabled = false; bouton.textContent = texte;
+        dire((err && err.message && err.message.length < 200 ? err.message + ' ' : 'L\'envoi n\'a pas fonctionné. ') + 'Vous pouvez aussi écrire à secretariat@croix-glorieuse.org.', false);
+      }
+    });
+  });
+  // Formulaire replié : s'ouvre aussi quand on arrive par son ancre
+  const cible = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (cible && cible.tagName === 'DETAILS') cible.open = true;
 })();

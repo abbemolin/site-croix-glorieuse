@@ -57,7 +57,22 @@ const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type ==
   : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
 const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 
-const ctx = { site, dims, pages, articles, accueil, photos, reutilisables };
+// Formulaires de l'appli du secrétariat (baptême, mariage…) : la dernière version de l'appli, sinon la copie du gabarit
+const formulaires = {};
+await Promise.all(Object.entries(R.FORMULAIRES).filter(([, f]) => f.genre === 'app').map(async ([cle]) => {
+  const copie = path.join(RACINE, 'gabarit/formulaires', cle + '.html');
+  try {
+    const r = await fetch(`https://raw.githubusercontent.com/abbemolin/secretariat-paroisse/main/app/public/formulaires/${cle}.html`, { signal: AbortSignal.timeout(15000) });
+    if (!r.ok) throw new Error(r.status);
+    const t = await r.text();
+    if (!/class="cg-form"/.test(t)) throw new Error('format');
+    formulaires[cle] = t;
+  } catch (e) {
+    if (fs.existsSync(copie)) formulaires[cle] = fs.readFileSync(copie, 'utf8');
+    console.log(`Formulaire ${cle} : copie du gabarit (${e.message})`);
+  }
+}));
+const ctx = { site, dims, pages, articles, accueil, photos, reutilisables, formulaires };
 R.preparer(ctx);
 const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
 const plan = [];
@@ -77,9 +92,9 @@ for (const [slug, p] of Object.entries(pages)) {
 const SIMPLES = {
   textes: { titre: 'Textes de la messe du jour', rubrique: 'horaires', corps: `<p class="tx-date"><span data-textes-date></span><span class="tx-fete" data-textes-fete></span></p><div class="b-textes" data-textes-jour><p class="tx-info">Chargement…</p></div><p class="tx-source">Textes du missel et du bréviaire de 1962, d'après l'application Messe de la paroisse (Divinum Officium). <a href="/suivre-la-messe/">Apprendre à suivre la messe</a></p>` },
   'laudes-et-vepres': { titre: 'Laudes et Vêpres', rubrique: 'prier', corps: `<div class="b-texte prose"><h2>Laudes</h2><p>Mardi, mercredi et jeudi à 6h40</p><p>Vendredi, samedi et dimanche à 7h40</p><h2>Vêpres</h2><p>Mardi, mercredi, jeudi, vendredi et dimanche à 18h</p></div><p><a class="btn" href="/horaires/">Tous les horaires</a></p>` },
-  lettre: { titre: 'La lettre du dimanche', rubrique: 'paroisse', corps: `<p class="chapeau">Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir. Un e-mail par semaine, désinscription en un clic.</p>${(pages.horaires.blocs.find((b) => b.type === 'html' && /sibforms/.test(b.html)) || { html: '' }).html.replace(/^[\s\S]*?(<iframe[\s\S]*?<\/iframe>)[\s\S]*$/, '<div class="b-html">$1</div>')}<div class="b-encadre prose"><p>Vous pouvez aussi rejoindre la <a href="${site.reseaux.find((r) => r.titre === 'WhatsApp').lien}" target="_blank" rel="noopener">communauté WhatsApp de la paroisse</a>.</p></div>` },
+  lettre: { titre: 'La lettre du dimanche', rubrique: 'paroisse', corps: `<p class="chapeau">Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir. Un e-mail par semaine, désinscription en un clic.</p>${R.blocs([{ type: 'formulaire', formulaire: 'lettre', titre: 'S\'inscrire à la lettre', intro: 'Indiquez votre adresse e-mail : la lettre arrive chaque dimanche.' }], ctx)}<div class="b-encadre prose"><p>Vous pouvez aussi rejoindre la <a href="${site.reseaux.find((r) => r.titre === 'WhatsApp').lien}" target="_blank" rel="noopener">communauté WhatsApp de la paroisse</a>.</p></div>` },
   'premiere-visite': { titre: 'Première visite ?', rubrique: 'paroisse', corps: `<div class="b-texte prose"><p>Soyez les bienvenus à l'église Saint-Louis-en-ville. ${R.esc(site.phrase)}.</p></div><div class="b-boutons"><a class="btn btn-plein" href="/suivre-la-messe/">Apprendre à suivre la messe</a><a class="btn" href="/horaires/">Horaires et agenda</a><a class="btn" href="/contact/">Nous écrire</a></div>` },
-  'mentions-legales': { titre: 'Mentions légales', rubrique: '', corps: `<div class="b-texte prose"><h2>Éditeur</h2><p>Paroisse personnelle La Croix glorieuse<br>${R.esc(site.secretariat.adresse)}<br>${R.esc(site.secretariat.telephone)} · <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a></p><h2>Responsable de la publication</h2><p>Abbé Florent Molin, curé de la paroisse.</p><h2>Hébergement</h2><p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p><h2>Données personnelles</h2><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi publicitaire. Les informations envoyées par les formulaires sont transmises au secrétariat de la paroisse et ne servent qu'à répondre à votre demande. Pour exercer vos droits d'accès, de rectification ou de suppression, écrivez à <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a>.</p><h2>Contenus tiers</h2><p>Certaines pages affichent des vidéos YouTube (mode sans cookie), l'agenda Google de la paroisse, des formulaires HelloAsso ou Brevo. Ces services ne sont chargés que sur les pages qui les contiennent.</p></div>` },
+  'mentions-legales': { titre: 'Mentions légales', rubrique: '', corps: `<div class="b-texte prose"><h2>Éditeur</h2><p>Paroisse personnelle La Croix glorieuse<br>${R.esc(site.secretariat.adresse)}<br>${R.esc(site.secretariat.telephone)} · <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a></p><h2>Responsable de la publication</h2><p>Abbé Florent Molin, curé de la paroisse.</p><h2>Hébergement</h2><p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p><h2>Données personnelles</h2><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi publicitaire. Les informations envoyées par les formulaires sont transmises au secrétariat de la paroisse et ne servent qu'à répondre à votre demande. Pour exercer vos droits d'accès, de rectification ou de suppression, écrivez à <a href="mailto:${site.secretariat.email}">${site.secretariat.email}</a>.</p><h2>Contenus tiers</h2><p>Certaines pages affichent des vidéos YouTube (mode sans cookie) et l'agenda Google de la paroisse. Les inscriptions à la lettre du dimanche sont transmises à Brevo, le service qui envoie nos e-mails. Les dons, adhésions et achats se font sur HelloAsso, et quelques inscriptions sur Google Forms : ces services s'ouvrent dans un nouvel onglet.</p></div>` },
 };
 for (const [slug, p] of Object.entries(SIMPLES)) {
   if (pages[slug]) continue;

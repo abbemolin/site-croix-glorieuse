@@ -54,21 +54,12 @@
    "html": "<p>Fréquence : <strong>un rendez-vous par mois</strong></p><p>Où : à la maison (4x par an) et à la paroisse (6x par an)</p><p>A chaque réunion : Un temps de prière en commun, l’<strong>activité du mois</strong> et un apéritif.</p><p>Mois 1 – <strong>Formation catéchétique</strong> (préparée par les abbés) en Fraternité</p><p>Mois 2 – <strong>Messe en semaine</strong> en Fraternité</p><p>Mois 3 – <strong>Etude de la Bible</strong> (préparée par les abbés) en Fraternité</p><p>Mois 4 – <strong>Temps de service</strong> (maraude, visite des malades, équipe d’accueil à l’entrée de l’église le dimanche, évangélisation, etc.) en Fraternité</p><p>Mois 5 – <strong>Adoration du Saint Sacrement</strong> en semaine en Fraternité</p><p>Mois 6, 7, 8, 9, 10 – On recommence le cycle.</p>"
   },
   {
-   "type": "texte",
-   "html": "<h3><strong>Vous êtes prêts à vous engager !</strong><br></h3>"
-  },
-  {
-   "type": "texte",
-   "html": "<p>Inscrivez-vous :</p><p>comme chef de Fraternité,</p><p>comme membre de Cor Unum !</p>"
-  },
-  {
-   "type": "boutons",
-   "boutons": [
-    {
-     "texte": "Je m'inscris",
-     "lien": "https://forms.gle/kdqy7CFnGBRV3AKw6"
-    }
-   ]
+   "type": "appel",
+   "icone": "coeur",
+   "titre": "Vous êtes prêts à vous engager ?",
+   "texte": "Inscrivez-vous comme chef de fraternité ou comme membre de Cor Unum.",
+   "bouton": "Je m'inscris",
+   "lien": "https://forms.gle/kdqy7CFnGBRV3AKw6"
   }
  ],
  "ancien": [

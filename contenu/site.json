@@ -10,7 +10,8 @@
  "secretariat": {
   "adresse": "2 quai Charles Frey, Strasbourg",
   "telephone": "03 88 36 08 42",
-  "email": "secretariat@croix-glorieuse.org"
+  "email": "secretariat@croix-glorieuse.org",
+  "script": "https://script.google.com/macros/s/AKfycbzSjwHZONGGz0xfWXo_u4MJRYBon8eZZzyTvWNrgo6418zkoOXpzVDx3Q8nthP5rLAleg/exec"
  },
  "boutons": [
   {
@@ -365,5 +366,13 @@
     }
    ]
   }
- ]
+ ],
+ "formulaires": {
+  "lettre": {
+   "brevo": "https://cc3f859c.sibforms.com/serve/MUIFAMCpRFsMbqTq3H3C-grSI9sWsI-_tfdXZHu4syn0O-XJ6wk8M63DlrvS-tSVLyFNLkSofG-1gXvVOTXUJDFcw2Rudn0HdKlRE5egxKINekVsvFTzUxnq71pVHuuKvA8tJGbCm4VnTA3fO85gfXAW2OulsG-ip9hwraXWVMNWRIOlSPDI9k0f5cT508R8fUG6JfJTjuJYC-aW"
+  },
+  "cea": {
+   "brevo": "https://cc3f859c.sibforms.com/v2/serve/MUIFANEzc6npPebHaDIqM0x6sP2RxssKr53vqROjbzK1UAPq--P2QAzIrK00sQkb6Bg7hvD-BS_VvPj-8nM4AR7bwwPwbxl34LqoduOWMdXPZxqlPzSkxtwoHcNamdRhPPQkyMJjikwTBPMCbdlMDbNmi8lP_79LtpsUjUf0LYNkc8TEI5mztcKpHnnhcqG4nS-2T4Mcn15FPP9O"
+  }
+ }
 }

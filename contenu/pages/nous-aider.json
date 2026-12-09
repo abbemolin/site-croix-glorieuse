@@ -32,8 +32,12 @@
    "html": "<h3>Adhérer à l'ACCTA</h3><p>Est membre actif de l'ACCTA, la personne à jour de sa cotisation annuelle pour le montant est de 5€. Un don peut donner lieu à cotisation si le donateur en exprime le souhait et si ce souhait est entériné par l'ACCTA.</p>"
   },
   {
-   "type": "html",
-   "html": "<iframe allowtransparency=\"true\" id=\"haWidget\" src=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/adhesions/cotisation/widget-bouton\" style=\"width: 100%; height: 70px; border: none;\" title=\"Embedded content\"></iframe>"
+   "type": "appel",
+   "ancre": "adhesionaccta",
+   "titre": "Adhérer à l'ACCTA",
+   "texte": "Cotisation annuelle de 5 €, pour devenir membre actif de l'association.",
+   "bouton": "J'adhère",
+   "lien": "https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/adhesions/cotisation"
   },
   {
    "type": "separateur"
@@ -43,8 +47,13 @@
    "html": "<h3>Je soutiens l'ACCTA</h3>"
   },
   {
-   "type": "html",
-   "html": "<iframe allowtransparency=\"true\" id=\"1806853104\" onload=\"window.scroll(0, this.offsetTop)\" scrolling=\"auto\" src=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/1/widget\" style=\"width:100%;height:750px;border:none;\" title=\"Embedded content\"></iframe>"
+   "type": "appel",
+   "ancre": "DonAccta",
+   "icone": "coeur",
+   "titre": "Faire un don à l'ACCTA",
+   "texte": "Votre don aide l'ACCTA à faire face aux frais de la paroisse, que les quêtes ne suffisent pas à couvrir.",
+   "bouton": "Je fais un don",
+   "lien": "https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/1"
   }
  ],
  "ancien": [

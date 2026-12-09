@@ -8,17 +8,11 @@
    "html": "<h2>Les inscriptions sont ouvertes pour l'année 2026-2027</h2>"
   },
   {
-   "type": "texte",
-   "html": "<p>Inscription pour les enfants de la Maternelle jusqu'à la terminale</p>"
-  },
-  {
-   "type": "boutons",
-   "boutons": [
-    {
-     "texte": "J'inscris mon enfant",
-     "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
-    }
-   ]
+   "type": "appel",
+   "titre": "Inscrire mon enfant",
+   "texte": "Pour les enfants de la maternelle jusqu'à la terminale.",
+   "bouton": "J'inscris mon enfant",
+   "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
   },
   {
    "type": "texte",

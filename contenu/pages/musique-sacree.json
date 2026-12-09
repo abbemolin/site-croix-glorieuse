@@ -68,12 +68,10 @@
   },
   {
    "type": "formulaire",
-   "champs": [
-    "Nom :",
-    "Email:",
-    "Téléphone:"
-   ],
-   "a_revoir": true
+   "formulaire": "contact",
+   "objet": "Musique sacrée",
+   "titre": "Rejoindre le chœur",
+   "intro": "Vous chantez et souhaitez rejoindre le chœur Laudem gloriae ? Laissez-nous un message : le chef de chœur vous recontactera."
   },
   {
    "type": "texte",
@@ -102,15 +100,6 @@
   {
    "type": "html",
    "html": "<iframe frameborder=\"0\" height=\"102px\" scrolling=\"no\" src=\"https://anchor.fm/florent-molin/embed/episodes/Tnbres-du-Vendredi-Saint-e1ta8d3\" title=\"Embedded content\" width=\"400px\"></iframe>"
-  },
-  {
-   "type": "formulaire",
-   "champs": [
-    "Nom :",
-    "Email:",
-    "Téléphone:"
-   ],
-   "a_revoir": true
   }
  ],
  "ancien": [

@@ -127,26 +127,14 @@
    ]
   },
   {
-   "type": "texte",
-   "html": "<h2>Contactez-nous</h2>"
+   "type": "formulaire",
+   "formulaire": "contact",
+   "ancre": "ecrire"
   },
   {
    "type": "formulaire",
-   "champs": [
-    "Nom",
-    "numéro de téléphone",
-    "E-mail",
-    "Message"
-   ],
-   "a_revoir": true
-  },
-  {
-   "type": "texte",
-   "html": "<h2>S'inscrire aux informations paroissiales</h2>"
-  },
-  {
-   "type": "html",
-   "html": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"305\" scrolling=\"auto\" src=\"https://cc3f859c.sibforms.com/serve/MUIEAOk4rsdpD4mZGC1vTZ6yaivrsYB4uvOl5gjfkkjX0CETzSNVsnugSgPt0TM6shmsaM0owWkSZUnSC4CVzwMZ4npJXOdv_6PWAEkHCAqKG33YM1huTCZWp_Au3CHDXrzbdtqEUBHLHZStJQx16PnOI44iV_6Nua3iDRoCgJmhUu4Plh1ukbPLTsj9IhHtQ3TQ4v3zMls7WUmO\" style=\"display: block;margin-left: auto;margin-right: auto;max-width: 100%;\" title=\"Embedded content\" width=\"540\"></iframe>"
+   "formulaire": "lettre",
+   "titre": "S'inscrire à la lettre du dimanche"
   }
  ],
  "ancien": [

@@ -7,12 +7,10 @@
    "type": "agenda"
   },
   {
-   "type": "texte",
-   "html": "<h3>Pour avoir tous les horaires, inscrivez-vous à la lettre d'informations paroissiale.</h3>"
-  },
-  {
-   "type": "html",
-   "html": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"305\" scrolling=\"auto\" src=\"https://cc3f859c.sibforms.com/serve/MUIFAMCpRFsMbqTq3H3C-grSI9sWsI-_tfdXZHu4syn0O-XJ6wk8M63DlrvS-tSVLyFNLkSofG-1gXvVOTXUJDFcw2Rudn0HdKlRE5egxKINekVsvFTzUxnq71pVHuuKvA8tJGbCm4VnTA3fO85gfXAW2OulsG-ip9hwraXWVMNWRIOlSPDI9k0f5cT508R8fUG6JfJTjuJYC-aW\" style=\"display: block;margin-left: auto;margin-right: auto;max-width: 100%;\" title=\"Embedded content\" width=\"540\"></iframe>"
+   "type": "formulaire",
+   "formulaire": "lettre",
+   "titre": "Tous les horaires chaque dimanche",
+   "intro": "Inscrivez-vous à la lettre du dimanche : les horaires de la semaine, les annonces et les rendez-vous à venir."
   }
  ],
  "ancien": [

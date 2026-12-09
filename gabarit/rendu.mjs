@@ -24,6 +24,9 @@ const ICONES = {
   lieu: '<path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/>',
   horloge: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',
   tel: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  courrier: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+  paiement: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/>',
+  formulaire: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM8.5 12h7M8.5 16h5"/>',
   textes: '<path d="M4 4.5C4 3.7 4.7 3 5.5 3H11v16H5.5c-.8 0-1.5.4-1.5 1V4.5zM13 3h5.5c.8 0 1.5.7 1.5 1.5V20c0-.6-.7-1-1.5-1H13V3z"/>',
 };
 export const icone = (n, t = 22, extra = '') => `<svg aria-hidden="true" width="${t}" height="${t}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" ${extra}>${ICONES[n] || ''}</svg>`;
@@ -107,7 +110,7 @@ export function bloc(b, ctx) {
       let src = '', h = 520, t = b.titre || 'Contenu intégré';
       const yt = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/), pl = u.match(/[?&]list=([\w-]+)/);
       if (yt || pl) return bloc({ type: 'video', src: pl && !/[?&]v=/.test(u) ? 'https://www.youtube.com/embed/videoseries?list=' + pl[1] : 'https://www.youtube.com/embed/' + yt[1], titre: b.titre }, ctx);
-      if (/helloasso\.com/.test(u)) { src = /\/widget/.test(u) ? u : u.replace(/\/?(\?.*)?$/, '/widget'); h = 750; t = b.titre || 'Formulaire HelloAsso'; }
+      if (/helloasso\.com/.test(u)) return appel({ lien: pageHelloAsso(u), titre: b.titre || 'Paiement en ligne', bouton: 'Ouvrir le formulaire' });
       else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(u)) { src = /\/embed/.test(u) ? u : 'https://maps.google.com/maps?q=' + encodeURIComponent(b.adresse || u) + '&output=embed'; h = 380; t = b.titre || 'Plan'; }
       else if (/^https:\/\//.test(u)) src = u;
       if (!src) return '';
@@ -122,7 +125,9 @@ export function bloc(b, ctx) {
     case 'html':
       return `<div class="b-html">${b.html}</div>`;
     case 'formulaire':
-      return `<div class="b-encadre prose"><p>Pour nous écrire : ${lien('mailto:' + ctx.site.secretariat.email, esc(ctx.site.secretariat.email))}</p></div>`;
+      return formulaire(b, ctx);
+    case 'appel':
+      return appel(b);
     case 'prochaines': {
       const q = b.recherche || (b.motifs || [])[0] || '';
       return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}"><h2>${inl(b.titre || 'Prochaines dates')}</h2>${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
@@ -178,12 +183,107 @@ ${site.boutons.map((b, i) => lien(b.lien, inl(b.titre), i ? 'btn btn-plein e-bou
 </header>`;
 }
 
+
+// ---------- formulaires ----------
+// Brevo (lettre, CEA) : formulaire du site qui envoie à Brevo. Contact : message vers l'appli du secrétariat.
+// Formulaires de l'appli (baptême, mariage…) : repris tels quels de l'appli (ctx.formulaires), au style du site.
+export const FORMULAIRES = {
+  lettre: { nom: 'Lettre du dimanche', genre: 'brevo', optin: true, icone: 'courrier', titre: 'Recevoir la lettre du dimanche',
+    intro: 'Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir.', bouton: 'S\'inscrire',
+    consentement: 'J\'accepte de recevoir les e-mails de la paroisse et j\'ai pris connaissance de la politique de confidentialité.',
+    merci: 'Merci ! Votre inscription est confirmée : vous recevrez la prochaine lettre du dimanche.' },
+  cea: { nom: 'Catéchisme élémentaire pour adultes (CEA)', genre: 'brevo', icone: 'livre', titre: 'S\'inscrire au catéchisme élémentaire pour adultes',
+    intro: 'Laissez votre adresse e-mail : vous recevrez les informations et les dates du CEA.', bouton: 'S\'inscrire',
+    consentement: 'J\'accepte que la paroisse utilise mon adresse e-mail pour m\'envoyer les informations du CEA.',
+    merci: 'Merci ! Votre inscription au catéchisme élémentaire pour adultes est confirmée.' },
+  contact: { nom: 'Écrire au secrétariat', genre: 'contact', icone: 'courrier', titre: 'Écrire au secrétariat',
+    intro: 'Le secrétariat vous répond par e-mail, en général sous quelques jours.' },
+  bapteme: { nom: 'Demande de baptême (enfant)', genre: 'app' },
+  catechumene: { nom: 'Baptême d\'un adulte', genre: 'app' },
+  mariage: { nom: 'Demande de mariage', genre: 'app' },
+  premiere_communion: { nom: 'Inscription à la première communion', genre: 'app' },
+  profession_foi: { nom: 'Inscription à la profession de foi', genre: 'app' },
+  confirmation_jeune: { nom: 'Inscription à la confirmation (jeunes)', genre: 'app' },
+  confirmand: { nom: 'Confirmation d\'un adulte', genre: 'app' },
+  parrainage: { nom: 'Certificat de parrain / marraine', genre: 'app' },
+};
+export const OBJETS_CONTACT = ['Faire célébrer une messe', 'Baptême, mariage, sacrements', 'Catéchisme', 'Rendez-vous avec un prêtre', 'Musique sacrée', 'Autre'];
+const PIEGE = (nom) => `<div class="fs-piege" aria-hidden="true"><label>Ne pas remplir<input name="${nom}" tabindex="-1" autocomplete="off"></label></div>`;
+let nFs = 0;
+/** Nettoie un formulaire de l'appli : sans son style propre (le site l'habille). */
+export function nettoyerFormulaireApp(h) {
+  h = String(h || '');
+  const m = h.match(/<main[^>]*>([\s\S]*)<\/main>/i);
+  if (m) h = m[1];
+  return h.replace(/<meta[^>]*>/gi, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<style[\s\S]*?<\/style>/gi, '').trim();
+}
+function formulaireBrevo(f, b, site, pied) {
+  const conf = (site.formulaires || {})[b.formulaire] || {};
+  if (!conf.brevo) return '';
+  const id = 'fs' + (++nFs);
+  const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
+  if (pied) return `<form class="fs fs-brevo fs-pied" data-fs="brevo" data-action="${attr(conf.brevo)}"${f.optin ? ' data-optin' : ''} data-merci="${attr(f.merci)}" novalidate>
+<p class="fs-pied-t"><strong>${inl(titre)}</strong>${inl(intro)}</p>
+<div class="fs-ligne"><label class="vh" for="${id}">Adresse e-mail</label><input id="${id}" type="email" name="EMAIL" placeholder="Votre adresse e-mail" autocomplete="email" required><button class="btn btn-or" type="submit">${inl(f.bouton)}</button></div>
+<label class="fs-case"><input type="checkbox" name="accord" required> <span>${inl(f.consentement)}</span></label>
+${PIEGE('email_address_check')}<p class="fs-msg" role="status" hidden></p></form>`;
+  return `<form class="fs fs-brevo" data-fs="brevo" data-action="${attr(conf.brevo)}"${f.optin ? ' data-optin' : ''} data-merci="${attr(b.merci || f.merci)}" novalidate>
+<div class="fs-tete">${icone(f.icone, 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
+<div class="fs-champs"><div class="fs-ligne"><label class="vh" for="${id}">Adresse e-mail</label><input id="${id}" type="email" name="EMAIL" placeholder="Votre adresse e-mail" autocomplete="email" required><button class="btn btn-plein" type="submit">${inl(b.bouton || f.bouton)}</button></div>
+<label class="fs-case"><input type="checkbox" name="accord" required> <span>${inl(f.consentement)}</span></label>
+<p class="fs-note">Désinscription en un clic à tout moment. Votre adresse est transmise à Brevo, le service qui envoie nos e-mails.</p></div>
+${PIEGE('email_address_check')}<p class="fs-msg" role="status" hidden></p></form>`;
+}
+function formulaireContact(f, b, site) {
+  const id = 'fs' + (++nFs), objet = b.objet || '';
+  const objets = OBJETS_CONTACT.includes(objet) || !objet ? OBJETS_CONTACT : [objet, ...OBJETS_CONTACT];
+  const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
+  return `<form class="fs fs-contact" data-fs="contact" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
+<div class="fs-tete">${icone(f.icone, 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
+<div class="fs-champs"><div class="fs-grille">
+<div><label for="${id}n">Nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>
+<div><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
+<div><label for="${id}t">Téléphone <span class="fs-opt">(facultatif)</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel"></div>
+<div><label for="${id}o">Objet <span class="fs-req">*</span></label><select id="${id}o" name="objet" required><option value="">Choisir…</option>${objets.map((o) => `<option${o === objet ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></div>
+<div class="fs-large"><label for="${id}m">Message <span class="fs-req">*</span></label><textarea id="${id}m" name="message" rows="6" required></textarea></div>
+</div>
+<label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse La Croix glorieuse utilise ces informations uniquement pour répondre à mon message. <span class="fs-req">*</span></span></label>
+${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer le message</button></div>
+<p class="fs-msg" role="status" hidden></p></form>`;
+}
+function formulaire(b, ctx) {
+  const cle = b.formulaire || (b.champs ? 'contact' : '');
+  const f = FORMULAIRES[cle];
+  if (!f) return '';
+  let h = '';
+  if (f.genre === 'brevo') h = formulaireBrevo(f, { ...b, formulaire: cle }, ctx.site);
+  else if (f.genre === 'contact') h = formulaireContact(f, b, ctx.site);
+  else {
+    const s = (ctx.formulaires || {})[cle];
+    h = s ? `<div class="fs fs-app">${nettoyerFormulaireApp(s)}</div>` : `<div class="fs fs-app"><p>Formulaire « ${inl(f.nom)} » : écrivez au secrétariat, ${lien('mailto:' + ctx.site.secretariat.email, esc(ctx.site.secretariat.email))}.</p></div>`;
+  }
+  if (!h) return '';
+  const ancre = b.ancre ? ` id="${attr(b.ancre)}"` : '';
+  if (b.replie) return `<details class="b-formulaire fs-replie"${ancre}><summary><span class="fs-r-icone">${icone(f.icone || 'formulaire', 22)}</span><span class="fs-r-t"><strong>${inl(b.titre_replie || b.titre || f.titre || f.nom)}</strong>${b.texte_replie ? `<span>${inl(b.texte_replie)}</span>` : ''}</span><span class="btn btn-plein fs-r-btn">Remplir le formulaire</span></summary>${h}</details>`;
+  return `<div class="b-formulaire"${ancre}>${h}</div>`;
+}
+// Carte qui ouvre un service extérieur (HelloAsso, Google Forms…) : un bouton au style du site.
+function appel(b) {
+  const u = String(b.lien || '');
+  const ha = /helloasso\.com/.test(u), gf = /docs\.google\.com\/forms|forms\.gle/.test(u);
+  const note = b.note ?? (ha ? 'Paiement sécurisé sur HelloAsso' : gf ? 'Formulaire Google : s\'ouvre dans un nouvel onglet' : '');
+  return `<div class="b-appel"${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><span class="ap-icone">${icone(b.icone || (ha ? 'paiement' : 'formulaire'), 26)}</span><div class="ap-corps">${b.titre ? `<h3>${inl(b.titre)}</h3>` : ''}${b.texte ? `<p>${inl(b.texte)}</p>` : ''}<p class="ap-action">${lien(u, inl(b.bouton || 'Ouvrir'), 'btn btn-plein')}${note ? `<span class="ap-note">${inl(note)}</span>` : ''}</p></div></div>`;
+}
+/** Adresse publique d'un formulaire HelloAsso (sans /widget). */
+export const pageHelloAsso = (u) => String(u || '').replace(/\/widget(-bouton|-vignette)?\/?(\?.*)?$/, '');
+
 // ---------- pied de page ----------
 function pied(site) {
   return `<footer class="pied">
 <div class="p-plan">
 ${site.menu.map((r) => `<nav aria-label="${attr(r.titre)}"><p class="p-rub">${lien(r.lien, inl(r.titre))}</p>${r.groupes.map((g) => `<ul>${g.liens.map((l) => `<li>${lien(l.lien, inl(l.titre))}</li>`).join('')}</ul>`).join('')}</nav>`).join('')}
 </div>
+${(site.formulaires || {}).lettre ? `<div class="p-lettre">${formulaireBrevo(FORMULAIRES.lettre, { formulaire: 'lettre' }, site, true)}</div>` : ''}
 <div class="p-bas">
 <div><strong class="p-nom">${inl(site.nom)}</strong><p>${inl(site.eglise.nom)}<br>${inl(site.eglise.adresse)}</p></div>
 <div><strong>Secrétariat</strong><p>${inl(site.secretariat.adresse)}<br>${lien('tel:' + site.secretariat.telephone.replace(/\s/g, ''), inl(site.secretariat.telephone))}<br>${lien('mailto:' + site.secretariat.email, esc(site.secretariat.email))}</p></div>
