@@ -1,18 +1,90 @@
 {
  "titre": "Des questions ?",
  "rubrique": "paroisse",
- "description": "",
+ "description": "Revenir à l'Église, se confesser, suivre la messe en latin, recevoir les sacrements adulte : les réponses aux questions fréquentes, et un prêtre répond à la vôtre.",
  "blocs": [
   {
-   "type": "texte",
-   "html": "<h3>Je suis baptisé, mais je ne pratique plus... Puis-je revenir à l'église ?</h3><h3>Comment fait-on pour se confesser ?</h3><h3>J'aimerais venir à la Messe à St Louis, mais je ne comprends pas le latin : vous pouvez m'aider ?</h3><h3>Peut-on faire sa première communion et recevoir le sacrement de confirmation quand on est adulte ?</h3><h3>Je n'ai jamais fait de catéchisme, puis-je commencer maintenant ?</h3><h3>Je me sens seul et isolé dans ma foi catholique, comment vous rejoindre ?</h3>"
+   "type": "entete",
+   "surtitre": "La paroisse · Nous connaître",
+   "titre": "Des questions ?",
+   "texte": "Vous découvrez la foi, vous revenez vers l'Église ou vous cherchez simplement une réponse : posez votre question, un prêtre vous répond personnellement.",
+   "boutons": [
+    {
+     "texte": "Poser ma question",
+     "lien": "#question"
+    },
+    {
+     "texte": "Questions fréquentes",
+     "lien": "#frequentes"
+    }
+   ]
   },
   {
-   "type": "appel",
-   "titre": "Poser votre question",
-   "texte": "Posez-nous votre question : nous vous répondrons.",
-   "bouton": "Poser ma question",
-   "lien": "https://docs.google.com/forms/d/e/1FAIpQLScJQR5VRWqbyZoZKJG9XaxHhEpqFt2jVmqKahz1lqL5gFqoOA/viewform"
+   "type": "intertitre",
+   "surtitre": "Questions fréquentes",
+   "texte": "Ce qu'on nous demande souvent",
+   "ancre": "frequentes"
+  },
+  {
+   "type": "faq",
+   "titre": "",
+   "questions": [
+    {
+     "q": "Je suis baptisé, mais je ne pratique plus… Puis-je revenir à l'Église ?",
+     "r": "<p>Oui, bien sûr : l'Église vous attend, et il n'est jamais trop tard. Le plus simple est de venir à la messe, puis de rencontrer un prêtre, souvent à l'occasion d'une <a href=\"/confession/\">confession</a>. Vous pouvez aussi nous écrire ci-dessous. Les <a href=\"/cor-unum/\">fraternités Cor Unum</a> vous aideront à retrouver une communauté.</p>"
+    },
+    {
+     "q": "Comment fait-on pour se confesser ?",
+     "r": "<p>Rien de compliqué : on vient pendant les horaires de confession, on dit au prêtre depuis quand on ne s'est pas confessé, puis on avoue simplement ses péchés. Le prêtre donne un conseil, une pénitence et l'absolution. Les horaires et toute la démarche, pas à pas, sont sur la page <a href=\"/confession/\">Confession</a>. Si cela fait longtemps, le prêtre vous aidera : n'ayez pas peur.</p>"
+    },
+    {
+     "q": "J'aimerais venir à la messe à Saint-Louis, mais je ne comprends pas le latin : vous pouvez m'aider ?",
+     "r": "<p>Oui. On n'a pas besoin de comprendre le latin pour prier la messe : un missel donne la traduction en face, et la page <a href=\"/suivre-la-messe/\">Suivre la messe</a> explique chaque moment et les attitudes. Les <a href=\"/textes/\">textes de la messe du jour</a> sont aussi sur le site, en français. N'hésitez pas à venir quelques minutes en avance et à vous présenter à un prêtre.</p>"
+    },
+    {
+     "q": "Peut-on faire sa première communion et recevoir la confirmation quand on est adulte ?",
+     "r": "<p>Oui, à tout âge. Une préparation est proposée aux adultes, qui commence par une rencontre avec un prêtre. Voir <a href=\"/confirmation/\">Confirmation</a> et, si vous n'êtes pas baptisé, <a href=\"/bapteme-adulte/\">Baptême d'un adulte</a>.</p>"
+    },
+    {
+     "q": "Je n'ai jamais fait de catéchisme, puis-je commencer maintenant ?",
+     "r": "<p>Oui, bien sûr : le <a href=\"/catechisme-adultes/\">catéchisme élémentaire pour adultes</a> est fait pour cela, quel que soit votre point de départ. Il présente la foi catholique simplement, en groupe. Vous pouvez vous y inscrire sur sa page.</p>"
+    },
+    {
+     "q": "Je me sens seul et isolé dans ma foi catholique, comment vous rejoindre ?",
+     "r": "<p>Vous n'êtes pas seul : rejoignez une <a href=\"/cor-unum/\">fraternité Cor Unum</a>, 8 à 10 fidèles de la paroisse qui se retrouvent chaque mois pour prier, se former et servir ensemble. Vous pouvez aussi recevoir <a href=\"/lettre/\">la lettre du dimanche</a>, rejoindre la <a href=\"https://chat.whatsapp.com/BWfpf5rkl5WJX1rIuRb1kq\" target=\"_blank\" rel=\"noopener\">communauté WhatsApp</a> de la paroisse, et venir saluer les prêtres après la messe.</p>"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Un prêtre vous répond",
+   "texte": "Posez votre question",
+   "ancre": "question"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "question",
+   "intro": "Un prêtre de la paroisse vous répond personnellement, en général sous quelques jours. Votre question reste confidentielle."
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "horloge",
+     "titre": "Réponse rapide",
+     "texte": "En général sous quelques jours, par e-mail ou par téléphone."
+    },
+    {
+     "icone": "coeur",
+     "titre": "En toute confiance",
+     "texte": "Votre question n'est lue que par les prêtres et le secrétariat de la paroisse."
+    },
+    {
+     "icone": "croix",
+     "titre": "Ou de vive voix",
+     "texte": "Un prêtre est à l'église pendant les confessions : venez simplement."
+    }
+   ]
   }
  ],
  "ancien": [
