@@ -46,12 +46,17 @@ export function image(src, alt = '', { cls = '', lazy = true, dims } = {}) {
   return `<img src="${attr(src)}" alt="${attr(a)}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}${pos}>`;
 }
 
+// Ancres des intertitres (liens « vers un endroit de la page ») : même calcul que l'éditeur
+export const ancre = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
+const texteBrutHtml = (h) => String(h).replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&[a-z]+;/g, ' ').trim();
+const ancrer = (h) => String(h || '').replace(/<(h[234])((?:(?!\bid=)[^>])*)>([\s\S]*?)<\/\1>/g, (m, t, a, c) => { const id = ancre(texteBrutHtml(c)); return id ? `<${t}${a} id="${id}">${c}</${t}>` : m; });
+
 // ---------- blocs ----------
 export function bloc(b, ctx) {
   const dims = ctx.dims;
   switch (b.type) {
     case 'texte':
-      return `<div class="b-texte prose">${typo(b.html)}</div>`;
+      return `<div class="b-texte prose">${ancrer(typo(b.html))}</div>`;
     case 'image': {
       const img = image(b.src, b.alt, { dims });
       const corps = b.lien ? lien(b.lien, img) : img;
@@ -76,7 +81,7 @@ export function bloc(b, ctx) {
     case 'separateur':
       return '<hr class="b-sep">';
     case 'encadre':
-      return `<aside class="b-encadre prose${b.couleur && b.couleur !== 'doux' ? ' e-' + attr(b.couleur) : ''}">${typo(b.html)}</aside>`;
+      return `<aside class="b-encadre prose${b.couleur && b.couleur !== 'doux' ? ' e-' + attr(b.couleur) : ''}">${ancrer(typo(b.html))}</aside>`;
     case 'colonnes': {
       const cols = (b.colonnes || []).filter(Boolean);
       return `<div class="b-colonnes c${cols.length}">${cols.map((c) => `<div class="col">${blocs(c.blocs, ctx)}</div>`).join('')}</div>`;
@@ -113,7 +118,7 @@ export function bloc(b, ctx) {
       return r ? blocs(r.blocs, ctx) : '';
     }
     case 'intertitre':
-      return `<h2 class="b-intertitre">${inl(b.texte)}</h2>`;
+      return `<h2 class="b-intertitre" id="${ancre(b.texte)}">${inl(b.texte)}</h2>`;
     case 'html':
       return `<div class="b-html">${b.html}</div>`;
     case 'formulaire':
