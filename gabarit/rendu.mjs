@@ -186,7 +186,7 @@ ${site.boutons.map((b, i) => lien(b.lien, inl(b.titre), i ? 'btn btn-plein e-bou
 
 // ---------- formulaires ----------
 // Brevo (lettre, CEA) : formulaire du site qui envoie à Brevo. Contact : message vers l'appli du secrétariat.
-// Formulaires de l'appli (baptême, mariage…) : repris tels quels de l'appli (ctx.formulaires), au style du site.
+// Demandes (baptême, mariage, communion…) : l'essentiel seulement ; le secrétariat envoie ensuite le formulaire complet.
 export const FORMULAIRES = {
   lettre: { nom: 'Lettre du dimanche', genre: 'brevo', optin: true, icone: 'courrier', titre: 'Recevoir la lettre du dimanche',
     intro: 'Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir.', bouton: 'S\'inscrire',
@@ -198,25 +198,24 @@ export const FORMULAIRES = {
     merci: 'Merci ! Votre inscription au catéchisme élémentaire pour adultes est confirmée.' },
   contact: { nom: 'Écrire au secrétariat', genre: 'contact', icone: 'courrier', titre: 'Écrire au secrétariat',
     intro: 'Le secrétariat vous répond par e-mail, en général sous quelques jours.' },
-  bapteme: { nom: 'Demande de baptême (enfant)', genre: 'app' },
-  catechumene: { nom: 'Baptême d\'un adulte', genre: 'app' },
-  mariage: { nom: 'Demande de mariage', genre: 'app' },
-  premiere_communion: { nom: 'Inscription à la première communion', genre: 'app' },
-  profession_foi: { nom: 'Inscription à la profession de foi', genre: 'app' },
-  confirmation_jeune: { nom: 'Inscription à la confirmation (jeunes)', genre: 'app' },
-  confirmand: { nom: 'Confirmation d\'un adulte', genre: 'app' },
-  parrainage: { nom: 'Certificat de parrain / marraine', genre: 'app' },
+  bapteme: { nom: 'Baptême d\'un enfant', genre: 'demande', icone: 'eau', concerne: 'Prénom de l\'enfant', date: true,
+    titre: 'Demander le baptême de votre enfant', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
+  catechumene: { nom: 'Baptême d\'un adulte', genre: 'demande', icone: 'eau',
+    titre: 'Demander le baptême', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet, puis un prêtre vous recontactera.' },
+  mariage: { nom: 'Mariage', genre: 'demande', icone: 'anneaux', concerne: 'Prénoms des fiancés', date: true,
+    titre: 'Demander le mariage', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
+  premiere_communion: { nom: 'Première communion', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
+    titre: 'Inscrire votre enfant à la première communion', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
+  profession_foi: { nom: 'Profession de foi', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
+    titre: 'Inscrire votre enfant à la profession de foi', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
+  confirmation_jeune: { nom: 'Confirmation (jeunes)', genre: 'demande', icone: 'croix', concerne: 'Prénom du jeune',
+    titre: 'Inscrire un jeune à la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
+  confirmand: { nom: 'Confirmation (adultes)', genre: 'demande', icone: 'croix',
+    titre: 'Demander la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
 };
 export const OBJETS_CONTACT = ['Faire célébrer une messe', 'Baptême, mariage, sacrements', 'Catéchisme', 'Rendez-vous avec un prêtre', 'Musique sacrée', 'Autre'];
 const PIEGE = (nom) => `<div class="fs-piege" aria-hidden="true"><label>Ne pas remplir<input name="${nom}" tabindex="-1" autocomplete="off"></label></div>`;
 let nFs = 0;
-/** Nettoie un formulaire de l'appli : sans son style propre (le site l'habille). */
-export function nettoyerFormulaireApp(h) {
-  h = String(h || '');
-  const m = h.match(/<main[^>]*>([\s\S]*)<\/main>/i);
-  if (m) h = m[1];
-  return h.replace(/<meta[^>]*>/gi, '').replace(/<!--[\s\S]*?-->/g, '').replace(/<style[\s\S]*?<\/style>/gi, '').trim();
-}
 function formulaireBrevo(f, b, site, pied) {
   const conf = (site.formulaires || {})[b.formulaire] || {};
   if (!conf.brevo) return '';
@@ -251,6 +250,23 @@ function formulaireContact(f, b, site) {
 ${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer le message</button></div>
 <p class="fs-msg" role="status" hidden></p></form>`;
 }
+function formulaireDemande(f, b, site) {
+  const id = 'fs' + (++nFs);
+  const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
+  return `<form class="fs fs-demande" data-fs="demande" data-formulaire="${attr(b.formulaire)}" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
+<div class="fs-tete">${icone(f.icone || 'formulaire', 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
+<div class="fs-champs"><div class="fs-grille">
+${f.concerne ? `<div class="fs-large"><label for="${id}c">${inl(f.concerne)} <span class="fs-req">*</span></label><input id="${id}c" name="concerne" required></div>` : ''}
+<div><label for="${id}n">Votre nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>
+<div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
+<div${f.date ? '' : ' class="fs-large"'}><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
+${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même approximative)</span></label><input id="${id}d" name="date_souhaitee" placeholder="Ex. : printemps 2027"></div>` : ''}
+<div class="fs-large"><label for="${id}m">Message <span class="fs-opt">(facultatif)</span></label><textarea id="${id}m" name="message" rows="3"></textarea></div>
+</div>
+<label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse La Croix glorieuse utilise ces informations uniquement pour traiter ma demande. <span class="fs-req">*</span></span></label>
+${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer ma demande</button></div>
+<p class="fs-msg" role="status" hidden></p></form>`;
+}
 function formulaire(b, ctx) {
   const cle = b.formulaire || (b.champs ? 'contact' : '');
   const f = FORMULAIRES[cle];
@@ -258,10 +274,7 @@ function formulaire(b, ctx) {
   let h = '';
   if (f.genre === 'brevo') h = formulaireBrevo(f, { ...b, formulaire: cle }, ctx.site);
   else if (f.genre === 'contact') h = formulaireContact(f, b, ctx.site);
-  else {
-    const s = (ctx.formulaires || {})[cle];
-    h = s ? `<div class="fs fs-app">${nettoyerFormulaireApp(s)}</div>` : `<div class="fs fs-app"><p>Formulaire « ${inl(f.nom)} » : écrivez au secrétariat, ${lien('mailto:' + ctx.site.secretariat.email, esc(ctx.site.secretariat.email))}.</p></div>`;
-  }
+  else if (f.genre === 'demande') h = formulaireDemande(f, { ...b, formulaire: cle }, ctx.site);
   if (!h) return '';
   const ancre = b.ancre ? ` id="${attr(b.ancre)}"` : '';
   if (b.replie) return `<details class="b-formulaire fs-replie"${ancre}><summary><span class="fs-r-icone">${icone(f.icone || 'formulaire', 22)}</span><span class="fs-r-t"><strong>${inl(b.titre_replie || b.titre || f.titre || f.nom)}</strong>${b.texte_replie ? `<span>${inl(b.texte_replie)}</span>` : ''}</span><span class="btn btn-plein fs-r-btn">Remplir le formulaire</span></summary>${h}</details>`;

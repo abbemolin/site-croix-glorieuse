@@ -152,6 +152,13 @@
           const j = await r.json().catch(() => ({}));
           if (!r.ok || j.success === false) throw new Error(j.message || '');
           f.classList.add('fs-fini'); dire(f.dataset.merci, true);
+        } else if (f.dataset.fs === 'demande') {
+          const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
+          const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+          const j = await r.json();
+          if (!j.ok) throw new Error(j.message || '');
+          f.classList.add('fs-fini'); dire('Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
         } else {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },

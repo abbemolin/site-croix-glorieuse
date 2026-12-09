@@ -57,22 +57,7 @@ const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type ==
   : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
 const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 
-// Formulaires de l'appli du secrétariat (baptême, mariage…) : la dernière version de l'appli, sinon la copie du gabarit
-const formulaires = {};
-await Promise.all(Object.entries(R.FORMULAIRES).filter(([, f]) => f.genre === 'app').map(async ([cle]) => {
-  const copie = path.join(RACINE, 'gabarit/formulaires', cle + '.html');
-  try {
-    const r = await fetch(`https://raw.githubusercontent.com/abbemolin/secretariat-paroisse/main/app/public/formulaires/${cle}.html`, { signal: AbortSignal.timeout(15000) });
-    if (!r.ok) throw new Error(r.status);
-    const t = await r.text();
-    if (!/class="cg-form"/.test(t)) throw new Error('format');
-    formulaires[cle] = t;
-  } catch (e) {
-    if (fs.existsSync(copie)) formulaires[cle] = fs.readFileSync(copie, 'utf8');
-    console.log(`Formulaire ${cle} : copie du gabarit (${e.message})`);
-  }
-}));
-const ctx = { site, dims, pages, articles, accueil, photos, reutilisables, formulaires };
+const ctx = { site, dims, pages, articles, accueil, photos, reutilisables };
 R.preparer(ctx);
 const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
 const plan = [];
