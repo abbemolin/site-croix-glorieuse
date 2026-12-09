@@ -863,3 +863,4 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
   .tx-corps.tx-office .v>div{padding-left:.7em;text-indent:-.7em;hyphens:auto;-webkit-hyphens:auto}
   .tx-corps.tx-office .v>.la{hyphens:none;-webkit-hyphens:none}
 }
+.h-seul .h-int{grid-template-columns:minmax(0,760px)}

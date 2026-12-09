@@ -482,7 +482,6 @@ export const ACCUEIL_DEFAUT = {
   popup: null,
 };
 export const ICONES_ACTIONS = ['croix', 'eau', 'anneaux', 'maison', 'livre', 'coeur', 'horloge', 'lieu', 'tel', 'textes', 'loupe'];
-const zoneBlocs = (l, ctx) => (l && l.length ? `<section class="conteneur etroit bloc-accueil bloc-libre">${blocs(l, ctx)}</section>` : '');
 
 function popup(p) {
   if (!p || !p.actif || !(p.titre || p.texte)) return '';
@@ -494,70 +493,105 @@ ${p.image ? image(p.image, '', { cls: 'popup-img', lazy: false }) : ''}
 </div></div>`;
 }
 
+/** Sections de l'accueil, dans l'ordre. Les anciens accueils (zones de blocs fixes) sont convertis. */
+export const SECTIONS_ACCUEIL = {
+  actions: { nom: 'Les actions', titre: 'Que souhaitez-vous faire ?' },
+  annonces: { nom: 'Annonces du secrétariat', titre: 'Annonces de la paroisse', lienTexte: 'Toutes les annonces →' },
+  avenir: { nom: 'À venir (agenda)', titre: 'À venir', lienTexte: 'Horaires et agenda complets →' },
+  visite: { nom: 'Première visite et Nous trouver', titre: 'Première visite ?', texte: 'Vous découvrez la messe selon le missel traditionnel ? Apprenez à utiliser le missel, à comprendre les gestes et à répondre en latin.', boutons: [{ texte: 'Apprendre à suivre la messe', lien: '/suivre-la-messe/' }, { texte: 'Se faire connaître', lien: '/premiere-visite/' }], lieuTitre: 'Nous trouver', lieuNom: '', lieuAdresse: '', lieuBouton: 'Itinéraire' },
+  actualites: { nom: 'Actualités', titre: 'Actualités', lienTexte: 'Tous les articles →', nombre: 10 },
+  lettre: { nom: 'Lettre du dimanche', titre: 'La lettre du dimanche', texte: 'Un e-mail par semaine. Désinscription en un clic.', bouton: 'Recevoir la lettre', whatsapp: true },
+  blocs: { nom: 'Blocs libres', titre: '' },
+};
+export function sectionsAccueil(A) {
+  if (Array.isArray(A.sections) && A.sections.length) return A.sections;
+  const B = { ...ACCUEIL_DEFAUT.blocs, ...(A.blocs || {}) }, z = (k) => (B[k] && B[k].length ? [{ type: 'blocs', blocs: B[k] }] : []);
+  return [...z('haut'), { type: 'actions' }, { type: 'annonces' }, ...z('apresActions'), { type: 'avenir' }, { type: 'visite' }, ...z('apresVisite'), { type: 'actualites' }, ...z('apresActualites'), { type: 'lettre' }];
+}
+const titreLigne = (id, titre, lienUrl, lienTexte) => `<div class="titre-ligne">${titre ? `<h2 id="${id}">${inl(titre)}</h2>` : '<span></span>'}${lienTexte ? lien(lienUrl, inl(lienTexte)) : ''}</div>`;
+function sectionAccueil(x, A, ctx, n) {
+  const { site } = ctx, d = SECTIONS_ACCUEIL[x.type] || {}, S = { ...d, ...x }, id = 't-' + x.type + (n ? '-' + n : '');
+  switch (x.type) {
+    case 'actions': {
+      const actions = x.actions || A.actions || [];
+      return `<section class="conteneur bloc-accueil"${S.titre ? ` aria-labelledby="${id}"` : ''}>
+${S.titre ? `<h2 id="${id}">${inl(S.titre)}</h2>` : ''}
+<div class="taches">${actions.map((a) => lien(a.lien, `<span class="t-ic">${icone(a.icone || 'croix', 24)}</span><span class="t-txt"><strong>${inl(a.titre)}</strong><span>${inl(a.texte || '')}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
+</section>`;
+    }
+    case 'annonces':
+      return `<section class="conteneur bloc-accueil" aria-labelledby="${id}" data-annonces="bande" data-url="${attr((site.secretariat || {}).script || '')}" hidden>
+${titreLigne(id, S.titre, '/annonces/', S.lienTexte)}
+<div class="an-liste"></div>
+</section>`;
+    case 'avenir':
+      return `<section class="conteneur bloc-accueil" aria-labelledby="${id}" data-avenir hidden>
+${titreLigne(id, S.titre, '/horaires/', S.lienTexte)}
+<div class="avenir-grille"></div>
+</section>`;
+    case 'visite': {
+      const nom = S.lieuNom || site.eglise.nom, adr = S.lieuAdresse || site.eglise.adresse;
+      return `<section class="conteneur bloc-accueil deux" id="venir">
+<div class="carte">
+${S.titre ? `<h2>${inl(S.titre)}</h2>` : ''}
+${S.texte ? `<p>${inl(S.texte)}</p>` : ''}
+${(S.boutons || []).filter((b) => b.texte && b.lien).length ? `<p class="boutons">${S.boutons.filter((b) => b.texte && b.lien).map((b, i) => lien(b.lien, inl(b.texte), i ? 'btn' : 'btn btn-plein')).join('')}</p>` : ''}
+</div>
+<div class="carte carte-lieu">
+<div>${S.lieuTitre ? `<h2>${inl(S.lieuTitre)}</h2>` : ''}<p><strong>${inl(nom)}</strong><br>${inl(adr)}</p></div>
+${S.lieuBouton ? lien('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(nom + ', ' + adr), icone('lieu', 18) + ' ' + inl(S.lieuBouton), 'btn btn-plein') : ''}
+</div>
+</section>`;
+    }
+    case 'actualites':
+      return `<section class="conteneur bloc-accueil"${S.titre ? ` aria-labelledby="${id}"` : ''}>
+${titreLigne(id, S.titre, '/actualites/', S.lienTexte)}
+${listeArticles(ctx.articles, ctx, { parPage: Math.max(1, +S.nombre || 10) })}
+</section>`;
+    case 'lettre':
+      return `<section class="conteneur bloc-accueil">
+${lettre(site, S)}
+</section>`;
+    case 'blocs':
+      return x.blocs && x.blocs.length ? `<section class="conteneur etroit bloc-accueil bloc-libre">${S.titre ? `<h2>${inl(S.titre)}</h2>` : ''}${blocs(x.blocs, ctx)}</section>` : '';
+    default: return '';
+  }
+}
+
 export function pageAccueil(ctx) {
   const { site } = ctx;
   const A = { ...ACCUEIL_DEFAUT, ...(ctx.accueil || {}) };
-  const H = { ...ACCUEIL_DEFAUT.hero, ...(A.hero || {}) }, B = { ...ACCUEIL_DEFAUT.blocs, ...(A.blocs || {}) };
+  const H = { ...ACCUEIL_DEFAUT.hero, ...(A.hero || {}) };
+  const vus = {};
+  const sections = sectionsAccueil(A).filter((x) => !x.masque).map((x) => { vus[x.type] = (vus[x.type] || 0) + 1; return sectionAccueil(x, A, ctx, vus[x.type] - 1); }).join('\n');
+  const recherche = H.recherche !== false, aujourdhui = H.aujourdhui !== false;
   const corps = `
-<section class="h-hero">
+<section class="h-hero${aujourdhui ? '' : ' h-seul'}">
 ${image(H.image, '', { lazy: false, cls: 'h-fond' })}
 <div class="h-int">
 <div class="h-texte">
-<span class="surtitre">${inl(H.surtitre)}</span>
+${H.surtitre ? `<span class="surtitre">${inl(H.surtitre)}</span>` : ''}
 <h1>${inl(H.titre)}</h1>
-<p class="h-phrase">${inl(H.phrase || site.phrase)}</p>
-<form class="h-recherche" action="/recherche/" role="search">
-<label for="q-accueil">Que cherchez-vous ?</label>
-<div><input id="q-accueil" name="q" type="search" placeholder="Baptême, confession…"><button type="submit" class="btn-or">Chercher</button></div>
+${(H.phrase || site.phrase) ? `<p class="h-phrase">${inl(H.phrase || site.phrase)}</p>` : ''}
+${recherche ? `<form class="h-recherche" action="/recherche/" role="search">
+<label for="q-accueil">${inl(H.rechercheTitre || 'Que cherchez-vous ?')}</label>
+<div><input id="q-accueil" name="q" type="search" placeholder="${attr(H.rechercheExemple || 'Baptême, confession…')}"><button type="submit" class="btn-or">Chercher</button></div>
 <p class="h-raccourcis">${(H.raccourcis || []).map((x) => lien(x.lien, inl(x.texte))).join('')}</p>
-</form>
+</form>` : (H.raccourcis || []).length ? `<p class="h-raccourcis">${H.raccourcis.map((x) => lien(x.lien, inl(x.texte))).join('')}</p>` : ''}
 </div>
-<div class="h-aujourdhui" data-aujourdhui><span class="surtitre">Aujourd'hui</span><p class="ev-info">Chargement de l'agenda…</p><p>${lien('/horaires/', 'Horaires et agenda', 'btn btn-plein')}</p></div>
-</div>
-</section>
-${zoneBlocs(B.haut, ctx)}
-<section class="conteneur bloc-accueil" aria-labelledby="t-taches">
-<h2 id="t-taches">Que souhaitez-vous faire ?</h2>
-<div class="taches">${(A.actions || []).map((x) => lien(x.lien, `<span class="t-ic">${icone(x.icone || 'croix', 24)}</span><span class="t-txt"><strong>${inl(x.titre)}</strong><span>${inl(x.texte || '')}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
-</section>
-<section class="conteneur bloc-accueil" aria-labelledby="t-annonces" data-annonces="bande" data-url="${attr((site.secretariat || {}).script || '')}" hidden>
-<div class="titre-ligne"><h2 id="t-annonces">Annonces de la paroisse</h2>${lien('/annonces/', 'Toutes les annonces →')}</div>
-<div class="an-liste"></div>
-</section>
-${zoneBlocs(B.apresActions, ctx)}
-<section class="conteneur bloc-accueil" aria-labelledby="t-avenir" data-avenir hidden>
-<div class="titre-ligne"><h2 id="t-avenir">À venir</h2>${lien('/horaires/', 'Horaires et agenda complets →')}</div>
-<div class="avenir-grille"></div>
-</section>
-
-<section class="conteneur bloc-accueil deux" id="venir">
-<div class="carte">
-<h2>Première visite ?</h2>
-<p>Vous découvrez la messe selon le missel traditionnel ? Apprenez à utiliser le missel, à comprendre les gestes et à répondre en latin.</p>
-<p class="boutons">${lien('/suivre-la-messe/', 'Apprendre à suivre la messe', 'btn btn-plein')}${lien('/premiere-visite/', 'Se faire connaître', 'btn')}</p>
-</div>
-<div class="carte carte-lieu">
-<div><h2>Nous trouver</h2><p><strong>${inl(site.eglise.nom)}</strong><br>${inl(site.eglise.adresse)}</p></div>
-${lien('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Église Saint-Louis, 11 rue Saint-Louis, Strasbourg'), icone('lieu', 18) + ' Itinéraire', 'btn btn-plein')}
+${aujourdhui ? `<div class="h-aujourdhui" data-aujourdhui><span class="surtitre">${inl(H.aujourdhuiTitre || "Aujourd'hui")}</span><p class="ev-info">Chargement de l'agenda…</p><p>${lien(H.aujourdhuiLien || '/horaires/', inl(H.aujourdhuiBouton || 'Horaires et agenda'), 'btn btn-plein')}</p></div>` : ''}
 </div>
 </section>
-${zoneBlocs(B.apresVisite, ctx)}
-<section class="conteneur bloc-accueil" aria-labelledby="t-actu">
-<div class="titre-ligne"><h2 id="t-actu">Actualités</h2>${lien('/actualites/', 'Tous les articles →')}</div>
-${listeArticles(ctx.articles, ctx, { parPage: 10 })}
-</section>
-${zoneBlocs(B.apresActualites, ctx)}
-<section class="conteneur bloc-accueil">
-${lettre(site)}
-</section>
+${sections}
 ${popup(A.popup)}`;
   return gabarit({ site, titre: site.nom, description: site.phrase, chemin: '/', corps, classe: 'accueil', image: H.image });
 }
 
-export function lettre(site) {
+export function lettre(site, o = {}) {
+  const wa = (site.reseaux || []).find((r) => r.titre === 'WhatsApp');
   return `<div class="lettre">
-<div><h2>La lettre du dimanche</h2><p>Un e-mail par semaine. Désinscription en un clic.</p></div>
-<div class="l-actions">${lien('/lettre/', 'Recevoir la lettre', 'btn-or')}${lien(site.reseaux.find((r) => r.titre === 'WhatsApp').lien, 'Rejoindre la communauté WhatsApp', 'l-wa')}</div>
+<div><h2>${inl(o.titre ?? 'La lettre du dimanche')}</h2>${(o.texte ?? 'Un e-mail par semaine. Désinscription en un clic.') ? `<p>${inl(o.texte ?? 'Un e-mail par semaine. Désinscription en un clic.')}</p>` : ''}</div>
+<div class="l-actions">${lien('/lettre/', inl(o.bouton || 'Recevoir la lettre'), 'btn-or')}${o.whatsapp !== false && wa ? lien(wa.lien, 'Rejoindre la communauté WhatsApp', 'l-wa') : ''}</div>
 </div>`;
 }
 
