@@ -175,7 +175,7 @@ ${pied(site)}
 
 const filAriane = (site, rub, titre) => {
   const r = site.menu.find((m) => m.id === rub);
-  return `<nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a>${r ? ` › ${lien(r.lien, inl(r.titre))}` : ''} › <span aria-current="page">${inl(titre)}</span></nav>`;
+  return `<nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a>${r && r.titre !== titre ? ` › ${lien(r.lien, inl(r.titre))}` : ''} › <span aria-current="page">${inl(titre)}</span></nav>`;
 };
 
 // ---------- page standard ----------
