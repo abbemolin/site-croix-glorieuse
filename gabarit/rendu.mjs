@@ -78,6 +78,8 @@ export function bloc(b, ctx) {
       return `<div class="b-encadre prose"><p>Pour nous écrire : ${lien('mailto:' + ctx.site.secretariat.email, esc(ctx.site.secretariat.email))}</p></div>`;
     case 'prochaines':
       return `<section class="b-prochaines" data-prochaines="${attr(b.filtre || '')}" aria-label="Prochaines dates"><h2>Prochaines dates</h2><ul class="pd-liste"><li class="pd-attente">Chargement de l'agenda…</li></ul>${lien('/horaires/', 'Voir dans l\'agenda →', 'pd-lien')}</section>`;
+    case 'agenda':
+      return '<div class="b-agenda" data-agenda><p class="ev-info">Chargement de l\'agenda…</p></div><noscript><p>L\'agenda a besoin de JavaScript.</p></noscript>';
     case 'articles':
       return '';
     default:
@@ -158,6 +160,7 @@ ${og ? `<meta property="og:image" content="${attr(site.url + og)}">` : ''}
 <link rel="preload" href="/statique/polices/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/statique/style.css?v=${site.version || 1}">
 <script src="/statique/site.js?v=${site.version || 1}" defer></script>
+${/data-(aujourdhui|agenda|textes-jour|prochaines)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
 ${scripts}
 </head>
 <body class="${classe}">
@@ -177,7 +180,8 @@ const filAriane = (site, rub, titre) => {
 
 // ---------- page standard ----------
 export function pageStandard(p, ctx) {
-  const corps = `<div class="conteneur etroit">
+  const large = (p.blocs || []).some((b) => b.type === 'agenda');
+  const corps = `<div class="conteneur${large ? '' : ' etroit'}">
 ${filAriane(ctx.site, p.rubrique, p.titre)}
 <h1>${inl(p.titre)}</h1>
 ${p.chapeau ? `<p class="chapeau">${inl(p.chapeau)}</p>` : ''}
@@ -259,12 +263,7 @@ ${image('/images/messe/hero.webp', '', { lazy: false, cls: 'h-fond' })}
 <p class="h-raccourcis">${lien('/confession/', 'Se confesser')}${lien('/bapteme/', 'Baptême')}${lien('/mariage/', 'Mariage')}${lien('/catechisme/', 'Catéchisme')}</p>
 </form>
 </div>
-<div class="h-aujourdhui" data-aujourdhui>
-<span class="surtitre">Aujourd'hui</span>
-<p class="aj-date" data-aj-date></p>
-<p class="aj-attente">Les horaires du jour se chargent…</p>
-<div class="aj-boutons">${lien('/horaires/', 'Horaires et agenda', 'btn btn-plein')}${lien('#venir', 'Y aller', 'btn')}</div>
-</div>
+<div class="h-aujourdhui" data-aujourdhui><span class="surtitre">Aujourd'hui</span><p class="ev-info">Chargement de l'agenda…</p><p>${lien('/horaires/', 'Horaires et agenda', 'btn btn-plein')}</p></div>
 </div>
 </section>
 

@@ -54,7 +54,7 @@ for (const [slug, p] of Object.entries(pages)) {
 
 // ---------- pages nouvelles (à compléter dans l'éditeur) ----------
 const SIMPLES = {
-  textes: { titre: 'Textes de la messe du jour', rubrique: 'horaires', corps: `<div class="b-encadre prose"><p>Les lectures et les prières de la messe du jour, selon le missel traditionnel, seront affichées ici.</p><p>En attendant, vous les trouverez dans l'application Messe de la paroisse.</p></div><div class="b-boutons"><a class="btn btn-plein" href="https://abbemolin.github.io/appMesse/" target="_blank" rel="noopener">Ouvrir l'application Messe</a><a class="btn" href="/suivre-la-messe/">Apprendre à suivre la messe</a></div>` },
+  textes: { titre: 'Textes de la messe du jour', rubrique: 'horaires', corps: `<p class="tx-date"><span data-textes-date></span><span class="tx-fete" data-textes-fete></span></p><div class="b-textes" data-textes-jour><p class="tx-info">Chargement…</p></div><p class="tx-source">Textes du missel et du bréviaire de 1962, d'après l'application Messe de la paroisse (Divinum Officium). <a href="/suivre-la-messe/">Apprendre à suivre la messe</a></p>` },
   'laudes-et-vepres': { titre: 'Laudes et Vêpres', rubrique: 'prier', corps: `<div class="b-texte prose"><h2>Laudes</h2><p>Mardi, mercredi et jeudi à 6h40</p><p>Vendredi, samedi et dimanche à 7h40</p><h2>Vêpres</h2><p>Mardi, mercredi, jeudi, vendredi et dimanche à 18h</p></div><p><a class="btn" href="/horaires/">Tous les horaires</a></p>` },
   lettre: { titre: 'La lettre du dimanche', rubrique: 'paroisse', corps: `<p class="chapeau">Chaque semaine, les annonces de la paroisse, les horaires et les rendez-vous à venir. Un e-mail par semaine, désinscription en un clic.</p>${(pages.horaires.blocs.find((b) => b.type === 'html' && /sibforms/.test(b.html)) || { html: '' }).html.replace(/^[\s\S]*?(<iframe[\s\S]*?<\/iframe>)[\s\S]*$/, '<div class="b-html">$1</div>')}<div class="b-encadre prose"><p>Vous pouvez aussi rejoindre la <a href="${site.reseaux.find((r) => r.titre === 'WhatsApp').lien}" target="_blank" rel="noopener">communauté WhatsApp de la paroisse</a>.</p></div>` },
   'premiere-visite': { titre: 'Première visite ?', rubrique: 'paroisse', corps: `<div class="b-texte prose"><p>Soyez les bienvenus à l'église Saint-Louis-en-ville. ${R.esc(site.phrase)}.</p></div><div class="b-boutons"><a class="btn btn-plein" href="/suivre-la-messe/">Apprendre à suivre la messe</a><a class="btn" href="/horaires/">Horaires et agenda</a><a class="btn" href="/contact/">Nous écrire</a></div>` },
@@ -108,6 +108,7 @@ copier('images', 'images');
 copier('statique', 'statique');
 fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));
+fs.copyFileSync(path.join(RACINE, 'gabarit/liturgie.js'), path.join(SORTIE, 'statique/liturgie.js'));
 fs.writeFileSync(path.join(SORTIE, '.nojekyll'), '');
 fs.writeFileSync(path.join(SORTIE, 'CNAME'), new URL(site.url).hostname + '\n');
 fs.writeFileSync(path.join(SORTIE, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
