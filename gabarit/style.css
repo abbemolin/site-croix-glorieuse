@@ -828,3 +828,25 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 }
 @media (min-width:761px){.b-etapes ol.n6{grid-template-columns:repeat(3,1fr)}}
 .b-colonnes>.col>.b-encadre:only-child{height:calc(100% - 2.8em)}
+
+/* ===== Téléphone : menu, fil d'Ariane, pied de page ===== */
+@media (max-width:1140px){
+  /* le flou de l'en-tête enfermait le menu (position fixed) dans la hauteur de l'en-tête */
+  .entete{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--ivoire)}
+  .menu{inset:var(--h-entete,65px) 0 0}
+}
+.ariane a{display:inline-block;padding:8px 0}
+.ariane{padding-top:18px}
+.p-ouvrir{display:none}
+@media (max-width:600px){
+  .p-plan{grid-template-columns:1fr;gap:0;padding-top:34px}
+  .p-plan nav{border-bottom:1px solid rgba(255,255,255,.12)}
+  .p-rub{display:flex;align-items:center;justify-content:space-between;margin:0;font-size:1.25rem}
+  .p-rub a{flex:1;padding:12px 0}
+  .p-ouvrir{display:grid;place-items:center;width:44px;height:44px;border:0;background:none;color:var(--or);cursor:pointer}
+  .p-ouvrir::after{content:'';width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+  .p-ouvrir[aria-expanded=true]::after{transform:rotate(-135deg);margin-top:4px}
+  .p-liens{display:none;padding:0 0 12px}
+  .p-liens.ouvert{display:block}
+  .p-plan li{font-size:.95rem;margin:0}.p-plan li a{display:block;padding:7px 0}
+}

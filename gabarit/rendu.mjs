@@ -340,12 +340,12 @@ function appel(b) {
 export const pageHelloAsso = (u) => String(u || '').replace(/\/widget(-bouton|-vignette)?\/?(\?.*)?$/, '');
 
 // ---------- pied de page ----------
-function pied(site) {
+function pied(site, sansLettre) {
   return `<footer class="pied">
 <div class="p-plan">
-${site.menu.map((r) => `<nav aria-label="${attr(r.titre)}"><p class="p-rub">${lien(r.lien, inl(r.titre))}</p>${r.groupes.map((g) => `<ul>${g.liens.map((l) => `<li>${lien(l.lien, inl(l.titre))}</li>`).join('')}</ul>`).join('')}</nav>`).join('')}
+${site.menu.map((r, i) => `<nav aria-label="${attr(r.titre)}"><p class="p-rub">${lien(r.lien, inl(r.titre))}<button type="button" class="p-ouvrir" aria-expanded="false" aria-controls="p-l${i}"><span class="vh">Afficher les pages de ${esc(r.titre)}</span></button></p><div class="p-liens" id="p-l${i}">${r.groupes.map((g) => `<ul>${g.liens.map((l) => `<li>${lien(l.lien, inl(l.titre))}</li>`).join('')}</ul>`).join('')}</div></nav>`).join('')}
 </div>
-${(site.formulaires || {}).lettre ? `<div class="p-lettre">${formulaireBrevo(FORMULAIRES.lettre, { formulaire: 'lettre' }, site, true)}</div>` : ''}
+${(site.formulaires || {}).lettre && !sansLettre ? `<div class="p-lettre">${formulaireBrevo(FORMULAIRES.lettre, { formulaire: 'lettre' }, site, true)}</div>` : ''}
 <div class="p-bas">
 <div><strong class="p-nom">${inl(site.nom)}</strong><p>${inl(site.eglise.nom)}<br>${inl(site.eglise.adresse)}</p></div>
 <div><strong>Secrétariat</strong><p>${inl(site.secretariat.adresse)}<br>${lien('tel:' + site.secretariat.telephone.replace(/\s/g, ''), inl(site.secretariat.telephone))}<br>${lien('mailto:' + site.secretariat.email, esc(site.secretariat.email))}</p></div>
@@ -387,7 +387,7 @@ ${entete(site, actif)}
 <main id="contenu">
 ${corps}
 </main>
-${pied(site)}
+${pied(site, chemin === '/' || /data-fs="brevo"[^>]*data-action="[^"]*"[^>]*data-optin/.test(corps) || /\/lettre\/|\/annonces\//.test(chemin))}
 </body>
 </html>`;
 }
@@ -508,7 +508,7 @@ ${image(H.image, '', { lazy: false, cls: 'h-fond' })}
 <p class="h-phrase">${inl(H.phrase || site.phrase)}</p>
 <form class="h-recherche" action="/recherche/" role="search">
 <label for="q-accueil">Que cherchez-vous ?</label>
-<div><input id="q-accueil" name="q" type="search" placeholder="Baptême, confession, catéchisme…"><button type="submit" class="btn-or">Chercher</button></div>
+<div><input id="q-accueil" name="q" type="search" placeholder="Baptême, confession…"><button type="submit" class="btn-or">Chercher</button></div>
 <p class="h-raccourcis">${(H.raccourcis || []).map((x) => lien(x.lien, inl(x.texte))).join('')}</p>
 </form>
 </div>

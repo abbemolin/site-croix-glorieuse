@@ -250,4 +250,13 @@
         afficher(l);
       }).catch(() => zonesAn.forEach((z) => { if (z.dataset.annonces === 'tout') z.innerHTML = '<p class="ev-info">Les annonces n\'ont pas pu être chargées. Réessayez dans un moment.</p>'; else z.hidden = true; }));
   }
+
+  // Pied de page sur téléphone : rubriques repliables
+  $$('.p-ouvrir').forEach((b) => b.addEventListener('click', () => {
+    const l = document.getElementById(b.getAttribute('aria-controls')), o = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', o); l.classList.toggle('ouvert', o);
+  }));
+  // Hauteur réelle de l'en-tête (le menu du téléphone s'ouvre juste dessous)
+  const ent = $('.entete');
+  if (ent) { const h = () => document.documentElement.style.setProperty('--h-entete', ent.getBoundingClientRect().height + 'px'); h(); addEventListener('resize', h); }
 })();
