@@ -14,6 +14,14 @@
     "Ouvroir"
    ],
    "recherche": "O"
+  },
+  {
+   "type": "appel",
+   "titre": "Rejoindre le groupe",
+   "texte": "",
+   "bouton": "",
+   "lien": "",
+   "icone": "coeur"
   }
  ],
  "ancien": [
