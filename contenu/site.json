@@ -338,6 +338,10 @@
        "lien": "/actualites/"
       },
       {
+       "titre": "Annonces",
+       "lien": "/annonces/"
+      },
+      {
        "titre": "La lettre du dimanche",
        "lien": "/lettre/"
       },

@@ -177,4 +177,43 @@
   // Formulaire replié : s'ouvre aussi quand on arrive par son ancre
   const cible = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (cible && cible.tagName === 'DETAILS') cible.open = true;
+
+  // ----- Annonces du secrétariat (lues à l'ouverture de la page ; gardées 5 minutes dans l'onglet) -----
+  const zonesAn = $$('[data-annonces]');
+  if (zonesAn.length) {
+    const url = zonesAn[0].dataset.url;
+    const JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+    const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+    const quand = (a) => {
+      if (!a.event_date) return '';
+      const [y, m, j] = a.event_date.split('-').map(Number), d = new Date(y, m - 1, j);
+      const h = a.event_heure ? ' · ' + a.event_heure.slice(0, 5).replace(':', ' h ').replace(/ h 00$/, ' h') : '';
+      return JOURS[d.getDay()].replace(/^./, (c) => c.toUpperCase()) + ' ' + j + (j === 1 ? 'er' : '') + ' ' + MOIS[m - 1] + (y !== new Date().getFullYear() ? ' ' + y : '') + h;
+    };
+    const texte = (t) => esc(t || '').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, '<br>');
+    const lienA = (a) => a.lien ? `<a class="btn btn-plein an-btn" href="${esc(a.lien)}"${/^https?:/.test(a.lien) && !/croix-glorieuse\.org/.test(a.lien) ? ' target="_blank" rel="noopener"' : ''}>${esc(a.lien_label || 'En savoir plus')}</a>` : '';
+    const carte = (a, complet) => {
+      const q = quand(a), img = a.image_url ? `<img class="an-img" src="${esc(a.image_url)}" alt="" loading="lazy">` : '';
+      return `<article class="an${a.prioritaire ? ' an-prio' : ''}${img ? '' : ' an-sans'}" id="annonce-${esc(a.id)}">${img}<div class="an-corps">${a.prioritaire ? '<span class="an-badge">À la une</span>' : ''}<h3>${esc(a.titre)}</h3>${q ? `<p class="an-date">${icHorloge}${esc(q)}</p>` : ''}${a.description ? `<p class="an-texte${complet ? '' : ' an-court'}">${texte(a.description)}</p>` : ''}${complet ? lienA(a) : `<p class="an-pied">${lienA(a)}<a class="an-suite" href="/annonces/#annonce-${esc(a.id)}">Lire l'annonce</a></p>`}</div></article>`;
+    };
+    const icHorloge = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>';
+    const afficher = (l) => zonesAn.forEach((z) => {
+      const tout = z.dataset.annonces === 'tout', n = tout ? l.length : +z.dataset.annonces;
+      const cible = $('.an-liste', z) || z;
+      if (!l.length) { if (tout) cible.innerHTML = '<p class="ev-info">Aucune annonce en ce moment. Retrouvez les rendez-vous dans <a href="/horaires/">l\'agenda</a>.</p>'; else z.hidden = true; return; }
+      cible.innerHTML = `<div class="an-grille">${l.slice(0, n).map((a) => carte(a, tout)).join('')}</div>`;
+      z.hidden = false;
+      if (tout && location.hash) { const c = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (c) { c.classList.add('an-vise'); c.scrollIntoView(); } }
+    });
+    let gardees = null;
+    try { const g = JSON.parse(sessionStorage.getItem('annonces') || 'null'); if (g && Date.now() - g.le < 300000) gardees = g.l; } catch (e) { /* stockage indisponible */ }
+    if (gardees) afficher(gardees);
+    else fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'public.annonces' }) })
+      .then((r) => r.json()).then((r) => {
+        if (!r.ok) throw new Error(r.message);
+        const l = Array.isArray(r.data) ? r.data : [];
+        try { sessionStorage.setItem('annonces', JSON.stringify({ le: Date.now(), l })); } catch (e) { /* stockage indisponible */ }
+        afficher(l);
+      }).catch(() => zonesAn.forEach((z) => { if (z.dataset.annonces === 'tout') z.innerHTML = '<p class="ev-info">Les annonces n\'ont pas pu être chargées. Réessayez dans un moment.</p>'; else z.hidden = true; }));
+  }
 })();

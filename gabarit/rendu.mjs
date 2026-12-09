@@ -465,6 +465,10 @@ ${zoneBlocs(B.haut, ctx)}
 <h2 id="t-taches">Que souhaitez-vous faire ?</h2>
 <div class="taches">${(A.actions || []).map((x) => lien(x.lien, `<span class="t-ic">${icone(x.icone || 'croix', 24)}</span><span class="t-txt"><strong>${inl(x.titre)}</strong><span>${inl(x.texte || '')}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
 </section>
+<section class="conteneur bloc-accueil" aria-labelledby="t-annonces" data-annonces="6" data-url="${attr((site.secretariat || {}).script || '')}" hidden>
+<div class="titre-ligne"><h2 id="t-annonces">Annonces de la paroisse</h2>${lien('/annonces/', 'Toutes les annonces →')}</div>
+<div class="an-liste"></div>
+</section>
 ${zoneBlocs(B.apresActions, ctx)}
 <section class="conteneur bloc-accueil" aria-labelledby="t-avenir" data-avenir hidden>
 <div class="titre-ligne"><h2 id="t-avenir">À venir</h2>${lien('/horaires/', 'Horaires et agenda complets →')}</div>
