@@ -826,3 +826,5 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
   .b-etapes ol{grid-template-columns:1fr 1fr}
   .b-pictos.n2,.b-pictos.n3,.b-pictos.n4,.bb-choix.n2,.bb-choix.n3,.fs-choix{grid-template-columns:1fr}
 }
+@media (min-width:761px){.b-etapes ol.n6{grid-template-columns:repeat(3,1fr)}}
+.b-colonnes>.col>.b-encadre:only-child{height:calc(100% - 2.8em)}

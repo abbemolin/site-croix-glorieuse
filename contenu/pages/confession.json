@@ -1,11 +1,35 @@
 {
  "titre": "Confession",
  "rubrique": "sacrements",
- "description": "",
+ "description": "Se confesser à l'église Saint-Louis-en-ville : prochaines confessions, le sacrement de la miséricorde, comment se confesser, examen de conscience.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Sacrements · Se réconcilier",
+   "titre": "Confession",
+   "citation": "Ceux à qui vous remettrez les péchés, ils leur seront remis ; ceux à qui vous les retiendrez, ils leur seront retenus.",
+   "reference": "Jean 20, 23",
+   "texte": "Recevoir la miséricorde infinie de Dieu est source de joie. Le Seigneur nous attend.",
+   "boutons": [
+    {
+     "texte": "Quand se confesser ?",
+     "lien": "#horaires"
+    },
+    {
+     "texte": "Préparer sa confession",
+     "lien": "#examen"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Quand se confesser ?",
+   "texte": "Les prochaines confessions",
+   "ancre": "horaires"
+  },
+  {
    "type": "prochaines",
-   "titre": "Prochaines dates",
+   "titre": "",
    "motifs": [
     "^confessions?$",
     "^catechisme - confessions"
@@ -13,33 +37,166 @@
    "recherche": "confession"
   },
   {
-   "type": "boutons",
-   "boutons": [
+   "type": "encadre",
+   "couleur": "blanc",
+   "html": "<p><strong>Le dimanche</strong>, un prêtre confesse pendant la messe de 10 h 30, s'il est disponible. <strong>En dehors de ces horaires</strong>, vous pouvez demander un rendez-vous à un prêtre de la paroisse.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Le sacrement",
+   "texte": "Le sacrement de la miséricorde",
+   "ancre": "sacrement"
+  },
+  {
+   "type": "pictos",
+   "items": [
     {
-     "texte": "Comprendre les indulgences",
-     "lien": "/indulgences/"
+     "icone": "coeur",
+     "titre": "Un acte de Dieu",
+     "texte": "Dieu a toujours l'initiative de l'amour : il met en notre cœur le désir du pardon, d'une conversion toujours plus vraie."
     },
     {
-     "texte": "Horaires des confessions",
-     "lien": "/confession/#Horairesdesconfessions"
+     "icone": "croix",
+     "titre": "Un acte de l'Église",
+     "texte": "L'Église porte notre démarche : le Christ, toujours présent à son Église, nous donne le pardon de Dieu par le ministère du prêtre."
+    },
+    {
+     "icone": "priere",
+     "titre": "Un acte personnel",
+     "texte": "Le chrétien accueille le don de Dieu : il regrette le mal fait, avoue son péché et décide de changer de vie, avec la grâce de Dieu."
     }
    ]
   },
   {
-   "type": "texte",
-   "html": "<p><strong>Ceux à qui vous remettrez les péchés, ils leur seront remis ; ceux à qui vous les retiendrez, ils leur seront retenus». Jn 20, 22</strong></p><p>C’est d’abord un <strong>acte de Dieu </strong>qui a toujours l’initiative de l’amour, qui met en notre cœur le désir du pardon, d’une conversion toujours plus vraie.</p><p>C’est un <strong>acte de L’Eglise</strong> qui porte notre démarche et permet notre rencontre avec le Père des Miséricordes : c’est pourquoi le Christ, toujours présent à son Eglise, nous donne le pardon de Dieu par le ministère du prêtre.</p><p>C’est un <strong>acte personnel du chrétien </strong>qui accueille le don de Dieu et s’engage dans la foi, l’espérance et la charité : il regrette le mal fait, avoue son péché, et décide de changer de vie, avec la grâce de Dieu.</p><p>Dieu seul nous sauve du péché. Le Christ Jésus nous invite à partager sa vie pour toujours ; Il nous appelle à la sainteté, la grandeur de notre vocation !</p><p>Recevoir la Miséricorde infinie de Dieu est source de joie. Le Seigneur nous attend.</p>"
+   "type": "citation",
+   "texte": "Dieu seul nous sauve du péché. Le Christ Jésus nous invite à partager sa vie pour toujours ; il nous appelle à la sainteté, la grandeur de notre vocation !"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pas à pas",
+   "texte": "Comment se confesser ?",
+   "ancre": "comment"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Étape",
+   "items": [
+    {
+     "titre": "Se préparer",
+     "texte": "Prendre un temps de prière et faire son examen de conscience (voir plus bas)."
+    },
+    {
+     "titre": "Commencer",
+     "texte": "« Bénissez-moi, mon Père, parce que j'ai péché. » Dire depuis quand on ne s'est pas confessé."
+    },
+    {
+     "titre": "Avouer ses péchés",
+     "texte": "Simplement et sans détour ; pour les péchés graves, préciser leur nombre."
+    },
+    {
+     "titre": "Écouter",
+     "texte": "Le prêtre donne un conseil et une pénitence."
+    },
+    {
+     "titre": "Recevoir le pardon",
+     "texte": "Réciter l'acte de contrition pendant que le prêtre donne l'absolution."
+    },
+    {
+     "titre": "Faire sa pénitence",
+     "texte": "Accomplir la pénitence reçue et rendre grâce à Dieu."
+    }
+   ]
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "encadre",
+       "couleur": "blanc",
+       "html": "<h3>Pour terminer l'aveu</h3><p><em>« Je m'accuse de ces péchés et de tous ceux dont je ne me souviens pas. J'en demande pardon à Dieu, et à vous, mon Père, pénitence et absolution. »</em></p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "encadre",
+       "couleur": "blanc",
+       "html": "<h3>Acte de contrition</h3><p><em>« Mon Dieu, j'ai un très grand regret de vous avoir offensé, parce que vous êtes infiniment bon, infiniment aimable, et que le péché vous déplaît. Je prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. »</em></p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Préparer sa confession",
+   "texte": "Examen de conscience",
+   "ancre": "examen"
   },
   {
    "type": "texte",
-   "html": "<h3>Se confesser à l'église Saint-Louis-en-ville</h3>"
+   "html": "<p><em>Cet examen de conscience est une aide proposée pour affiner sa conscience. Il doit être vécu à la lumière de la Miséricorde qui assure le pardon avec certitude quand on présente sa misère avec humilité. \"Plus grande est la misère, plus grand est le droit à la miséricorde\", dit Jésus à sainte Faustine</em></p>"
   },
   {
-   "type": "texte",
-   "html": "<ul><li>Lundi 17h45-18h20 (abbé Leonhardt)</li><li>Mardi 19h10-19h30 (abbé Molin)</li><li>Mercredi 19h10-19h30 (abbé Molin)</li><li>Jeudi 19h10-19h30 (abbé Molin)</li><li>Vendredi 19h10-19h30 (abbé Molin)</li><li>Samedi 8h-8h45 (abbé Molin)</li><li>Dimanche pendant la Messe de 10h30 (sous réserve de la disponibilité d'un prêtre)</li></ul>"
+   "type": "faq",
+   "titre": "",
+   "questions": [
+    {
+     "q": "1er commandement : « Tu adoreras Dieu seul et tu l’aimeras plus que tout. »",
+     "r": "<p>Dieu est-il au centre de ma vie ? Est-il bien pour moi un Père à l’amour duquel je réponds amour ? Jésus est-il vraiment mon Maître et mon modèle, celui dont je vis par la foi et les sacrements ? Tiédeur. Respect humain pour manifester sa foi. Adhésion à des mouvements incompatibles avec la foi catholique. Superstitions, spiritisme. Avoir tenté Dieu.</p><p>Péchés contre la foi : refus d’adhérer à une ou plusieurs vérités révélées. Doutes volontaires. Négligence dans sa propre formation religieuse.</p><p>Péchés contre l’espérance : manque de confiance en la bonté et la providence de Dieu. Découragement, désespoir. Compter sur ses seules forces. Prétexter de la bonté de Dieu pour pécher. Ne pas désirer le ciel.</p><p>Péchés contre la charité : indifférence par rapport à Dieu ; absence de prière et de pratique religieuse. Envers le prochain : refus de voir Dieu dans nos frères; haines, mépris, moqueries ; refus d’assister son prochain dans les graves nécessités.</p>"
+    },
+    {
+     "q": "2e commandement : « Tu ne prononceras le nom de Dieu qu’avec respect. »",
+     "r": "<p>Transgresser les serments et vœux faits en son nom. Associer son nom à des serments faux ou inutiles. Blasphémer son nom, celui de la Vierge ou des saints.</p>"
+    },
+    {
+     "q": "3e commandement : « Tu sanctifieras le jour du Seigneur. »",
+     "r": "<p>Avoir manqué à la Messe par sa faute, y être arrivé en retard. Avoir fait ou fait faire “des travaux et des occupations qui empêchent le culte dû à Dieu, la joie propre au jour du Seigneur, ou la détente convenable de l’esprit et du corps”.</p>"
+    },
+    {
+     "q": "4e commandement : « Tu honoreras ton père et ta mère. »",
+     "r": "<p>Enfants de tous âges : manque d’amour, de respect, d’obéissance (dans les limites de leur autorité), de reconnaissance et d’assistance (matérielle, spirituelle) aux parents.</p><p>Parents : ne pas témoigner de l’affection à tous ses enfants ; ne pas leur donner l’exemple d’une vie vertueuse et chrétienne. Envers ceux encore sous leur dépendance : manquements dans leur formation humaine et chrétienne (instruction religieuse, choix de l’école) ; et dans ses devoirs de surveillance, de conseil et de corrections nécessaires.</p><p>Tous : disputes d’intérêt en famille. Manquements dans l’accomplissement du travail dans le respect dû à l’autorité (dans le métier, la vie collective) ou dans les responsabilités des dirigeants (conditions de travail honnêtes, juste salaire, respect vis-à-vis des employés). Insoumission aux lois civiles justes (impôts, service militaire, devoir civique).</p>"
+    },
+    {
+     "q": "5e commandement : « Tu ne tueras point. »",
+     "r": "<p>Meurtre, tentative de suicide, imprudence exposant à tuer ou blesser son prochain (transgression grave et volontaire du code de la route, conduite en état d’ivresse). Colères, disputes, vengeances, refus de pardon, rancunes. Participation (par action ou par omission), à la stérilisation, à l’avortement, à l’euthanasie, au suicide. Incitation à la violence, à la lutte des classes. Haine raciale ou ethnique.</p>"
+    },
+    {
+     "q": "6e et 9e commandements : « Tu ne commettras pas d’impureté. Tu n’auras pas le désir impur volontaire. »",
+     "r": "<p>Pensées, désirs et actes commis seul ou avec d’autres contre la chasteté. Conversations déshonnêtes. Lectures, spectacles (films, internet…), fréquentation de lieux exposant à l’impureté. Responsabilité dans le péché d’autrui (impudeur). Situation de concubinage.</p><p>Personnes mariées : Moyens contraceptifs, ponctuels ou permanents. Refus des droits du conjoint. Adultère (pensées, désirs, actions). Infidélité affective. Liaison extra-matrimoniale. “Remariage”.</p><p>Fiancés : Gestes de tendresse excessivement sensuelles. Relations pré-matrimoniales. Cohabitation.</p>"
+    },
+    {
+     "q": "7e et 10e commandements : « Tu ne voleras pas. Tu ne désireras pas injustement le bien des autres. »",
+     "r": "<p>Participation direct ou indirect à des vols, fraudes, injustices. Dettes impayées. Non restitution. Recel d’objets volés. Tort causé dans les ventes, contrats, transactions. Tricheries. Fraudes. Pots de vin. Non-respect des lois sociales justes sur le travail, les assurances... Travail bâclé ; perte de temps. Dépenses excessives, par luxe, vanité, etc. Gaspillage.</p>"
+    },
+    {
+     "q": "8e commandement : « Tu ne mentiras point. »",
+     "r": "<p>Mensonges. Faux témoignage. Accusations injustes. Jugements téméraires. Calomnies (personnes ou institutions). Secrets violés. Médisances, ragots. Refus de réparer ou de rectifier</p>"
+    },
+    {
+     "q": "Commandements de l'Église",
+     "r": "<ul><li>Sanctifier les dimanches et fêtes d’obligation (en France : Noël, Pâques, Ascension, La Pentecôte, Assomption, Toussaint) : par l’assistance à la messe et l’abstention d’activités contraires à la sanctification du jour du Seigneur (voir 3e commandement de Dieu).</li><li>Se confesser au moins une fois par an.</li><li>Communier chaque année au Temps pascal (de Pâques à la Pentecôte).</li><li>Jeûner et faire abstinence les jours fixés. Jeûne et abstinence: Mercredi des Cendres et Vendredi Saint ; abstinence : tous les vendredis de l’année (les vendredis autres que ceux du Carême, on peut remplacer l’abstinence par une autre pénitence).</li><li>Contribuer selon ses moyens aux dépenses de l’Eglise.</li></ul>"
+    },
+    {
+     "q": "Devoirs d'état",
+     "r": "<p>Devoirs de chrétien : effort pour tendre à la perfection de la charité ; témoignage de cohérence entre la foi et les œuvres ; fidélité à la vocation reçue de Dieu ; dimension apostolique de sa vie ; approfondissement de sa foi ; aide à l’Eglise ; respect et obéissance à la hiérarchie dans ce qui dépend de son autorité.</p><p>Devoirs dans la famille : fidélité et don de soi dans le mariage ; générosité dans la procréation et l’éducation des enfants ; amour et entraide ; affection et assistance aux ascendants.</p><p>Devoirs dans la profession application au travail : sens de la justice dans les rapports professionnels, dans les contrats.</p><p>Devoirs dans la cité : participation à la vie de la cité, prise au sérieux de son devoir électoral ; respect des lois justes ; effort pour faire changer les lois injustes (avortement, ...) ; solidarité avec les plus démunis.</p>"
+    },
+    {
+     "q": "Maîtrise de son tempérament : les sept tendances",
+     "r": "<p>Il faut soumettre à la raison et à la loi de Dieu les passions déréglées par le péché originel et nos propres péchés. On distingue sept tendances qui nous inclinent au mal :</p><ul><li>l’orgueil : amour désordonné de soi-même qui engendre l’ambition, la présomption, la vaine gloire, les attitudes hautaines, les vanités mondaines.</li><li>l’avarice : attachement désordonné aux richesses qui engendre l’injustice, l’endurcissement du cœur, le défaut de générosité pour faire l’aumône, l’aveuglement de l’esprit.</li><li>la luxure : vice contraire à la chasteté, voir 6e et 9e commandements.</li><li>l’envie : nous attriste à la vue des qualités ou des succès d’autrui ; engendre la calomnie, la jalousie, les discordes, les actions portant tort à autrui.</li><li>la gourmandise : excès dans le manger et le boire (alcoolisme) qui met en danger notre santé et nous fait perdre la possession de nous-mêmes.</li><li>la colère : fait perdre le contrôle de soi-même et porte aux injures, querelles, coups...</li><li>la paresse : incline à fuir l’effort dans le travail, l’accomplissement des devoirs.</li></ul>"
+    }
+   ]
   },
   {
-   "type": "texte",
-   "html": "<ul><li><p>Examen de conscience</p><p><em>Cet examen de conscience est une aide proposée pour affiner sa conscience. Il doit être vécu à la lumière de la Miséricorde qui assure le pardon avec certitude quand on présente sa misère avec humilité. \"Plus grande est la misère, plus grand est le droit à la miséricorde\", dit Jésus à sainte Faustine</em></p><br><p><strong>COMMANDEMENTS DE DIEU</strong></p><p>ler Commandement : « Tu adoreras Dieu seul et tu l’aimeras plus que tout. »</p><br><p>Dieu est-il au centre de ma vie ? Est-il bien pour moi un Père à l’amour duquel je réponds amour ? Jésus est-il vraiment mon Maître et mon modèle, celui dont je vis par la foi et les sacrements ? Tiédeur. Respect humain pour manifester sa foi. Adhésion à des mouvements incompatibles avec la foi catholique. Superstitions, spiritisme. Avoir tenté Dieu.</p><br><p>Péchés contre la foi : refus d’adhérer à une ou plusieurs vérités révélées. Doutes volontaires. Négligence dans sa propre formation religieuse.</p><br><p>Péchés contre l’espérance : manque de confiance en la bonté et la providence de Dieu. Découragement, désespoir. Compter sur ses seules forces. Prétexter de la bonté de Dieu pour pécher. Ne pas désirer le ciel.</p><br><p>Péchés contre la charité : indifférence par rapport à Dieu ; absence de prière et de pratique religieuse. Envers le prochain : refus de voir Dieu dans nos frères; haines, mépris, moqueries ; refus d’assister son prochain dans les graves nécessités.</p><br><p>2e Commandement : « Tu ne prononceras le nom de Dieu qu’avec respect. »</p><br><p>Transgresser les serments et vœux faits en son nom. Associer son nom à des serments faux ou inutiles. Blasphémer son nom, celui de la Vierge ou des saints.</p><br><p>3e Commandement : « Tu sanctifieras le jour du Seigneur. »</p><br><p>Avoir manqué à la Messe par sa faute, y être arrivé en retard. Avoir fait ou fait faire “des travaux et des occupations qui empêchent le culte dû à Dieu, la joie propre au jour du Seigneur, ou la détente convenable de l’esprit et du corps”.</p><br><p>4e Commandement : « Tu honoreras ton père et ta mère. »</p><br><p>Enfants de tous âges : manque d’amour, de respect, d’obéissance (dans les limites de leur autorité), de reconnaissance et d’assistance (matérielle, spirituelle) aux parents.</p><br><p>Parents : ne pas témoigner de l’affection à tous ses enfants ; ne pas leur donner l’exemple d’une vie vertueuse et chrétienne. Envers ceux encore sous leur dépendance : manquements dans leur formation humaine et chrétienne (instruction religieuse, choix de l’école) ; et dans ses devoirs de surveillance, de conseil et de corrections nécessaires.</p><br><p>Tous : disputes d’intérêt en famille. Manquements dans l’accomplissement du travail dans le respect dû à l’autorité (dans le métier, la vie collective) ou dans les responsabilités des dirigeants (conditions de travail honnêtes, juste salaire, respect vis-à-vis des employés). Insoumission aux lois civiles justes (impôts, service militaire, devoir civique).</p><br><p>5e Commandement : « Tu ne tueras point. »</p><br><p>Meurtre, tentative de suicide, imprudence exposant à tuer ou blesser son prochain (transgression grave et volontaire du code de la route, conduite en état d’ivresse). Colères, disputes, vengeances, refus de pardon, rancunes. Participation (par action ou par omission), à la stérilisation, à l’avortement, à l’euthanasie, au suicide. Incitation à la violence, à la lutte des classes. Haine raciale ou ethnique.</p><br><p>6e et 9e Commandements : « Tu ne commettras pas d’impureté. Tu n’auras pas le désir impur volontaire. »</p><br><p>Pensées, désirs et actes commis seul ou avec d’autres contre la chasteté. Conversations déshonnêtes. Lectures, spectacles (films, internet…), fréquentation de lieux exposant à l’impureté. Responsabilité dans le péché d’autrui (impudeur). Situation de concubinage.</p><br><p>Personnes mariées : Moyens contraceptifs, ponctuels ou permanents. Refus des droits du conjoint. Adultère (pensées, désirs, actions). Infidélité affective. Liaison extra-matrimoniale. “Remariage”.</p><br><p>Fiancés : Gestes de tendresse excessivement sensuelles. Relations pré-matrimoniales. Cohabitation.</p><br><p>7e et 10e Commandements : « Tu ne voleras pas. Tu ne désireras pas injustement le bien des autres. »</p><br><p>Participation direct ou indirect à des vols, fraudes, injustices. Dettes impayées. Non restitution. Recel d’objets volés. Tort causé dans les ventes, contrats, transactions. Tricheries. Fraudes. Pots de vin. Non-respect des lois sociales justes sur le travail, les assurances... Travail bâclé ; perte de temps. Dépenses excessives, par luxe, vanité, etc. Gaspillage.</p><br><p>8e Commandement : « Tu ne mentiras point. »</p><br><p>Mensonges. Faux témoignage. Accusations injustes. Jugements téméraires. Calomnies (personnes ou institutions). Secrets violés. Médisances, ragots. Refus de réparer ou de rectifier</p><br><p>COMMANDEMENTS DE L’ÉGLISE</p><p>Sanctifier les dimanches et fêtes d’obligation (en France : Noël, Pâques, Ascension, La Pentecôte, Assomption, Toussaint) : par l’assistance à la messe et l’abstention d’activités contraires à la sanctification du jour du Seigneur (voir 3e commandement de Dieu).</p><p>Se confesser au moins une fois par an.</p><p>Communier chaque année au Temps pascal (de Pâques à la Pentecôte).</p><p>Jeûner et faire abstinence les jours fixés. Jeûne et abstinence: Mercredi des Cendres et Vendredi Saint ; abstinence : tous les vendredis de l’année (les vendredis autres que ceux du Carême, on peut remplacer l’abstinence par une autre pénitence).</p><p>Contribuer selon ses moyens aux dépenses de l’Eglise.</p><p>DEVOIRS D’ÉTAT</p><br><p>Devoirs de chrétien : effort pour tendre à la perfection de la charité ; témoignage de cohérence entre la foi et les œuvres ; fidélité à la vocation reçue de Dieu ; dimension apostolique de sa vie ; approfondissement de sa foi ; aide à l’Eglise ; respect et obéissance à la hiérarchie dans ce qui dépend de son autorité.</p><p>Devoirs dans la famille : fidélité et don de soi dans le mariage ; générosité dans la procréation et l’éducation des enfants ; amour et entraide ; affection et assistance aux ascendants.</p><p>Devoirs dans la profession application au travail : sens de la justice dans les rapports professionnels, dans les contrats.</p><p>Devoirs dans la cité : participation à la vie de la cité, prise au sérieux de son devoir électoral ; respect des lois justes ; effort pour faire changer les lois injustes (avortement, ...) ; solidarité avec les plus démunis.</p><p>MAÎTRISE DE SON TEMPÉRAMENT</p><br><p>Il faut soumettre à la raison et à la loi de Dieu les passions déréglées par le péché originel et nos propres péchés. On distingue sept tendances qui nous inclinent au mal :</p><br><p>- l’orgueil : amour désordonné de soi-même qui engendre l’ambition, la présomption, la vaine gloire, les attitudes hautaines, les vanités mondaines.</p><br><p>- l’avarice : attachement désordonné aux richesses qui engendre l’injustice, l’endurcissement du cœur, le défaut de générosité pour faire l’aumône, l’aveuglement de l’esprit.</p><br><p>- la luxure : vice contraire à la chasteté, voir 6e et 9e commandements.</p><br><p>- l’envie : nous attriste à la vue des qualités ou des succès d’autrui ; engendre la calomnie, la jalousie, les discordes, les actions portant tort à autrui.</p><br><p>- la gourmandise : excès dans le manger et le boire (alcoolisme) qui met en danger notre santé et nous fait perdre la possession de nous-mêmes.</p><br><p>- la colère : fait perdre le contrôle de soi-même et porte aux injures, querelles, coups...</p><br><p>- la paresse : incline à fuir l’effort dans le travail, l’accomplissement des devoirs.</p></li></ul>"
+   "type": "appel",
+   "icone": "etoile",
+   "titre": "Les indulgences",
+   "texte": "Comprendre ce que sont les indulgences et comment les obtenir.",
+   "bouton": "Comprendre les indulgences",
+   "lien": "/indulgences/"
   }
  ],
  "ancien": [

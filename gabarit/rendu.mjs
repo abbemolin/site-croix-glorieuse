@@ -149,7 +149,7 @@ export function bloc(b, ctx) {
       return appel(b);
     case 'prochaines': {
       const q = b.recherche || (b.motifs || [])[0] || '';
-      return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}"><h2>${inl(b.titre || 'Prochaines dates')}</h2>${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
+      return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}">${b.titre === '' ? '' : `<h2>${inl(b.titre || 'Prochaines dates')}</h2>`}${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
     }
     case 'agenda':
       return '<div class="b-agenda" data-agenda><p class="ev-info">Chargement de l\'agenda…</p></div><noscript><p>L\'agenda a besoin de JavaScript.</p></noscript>';
