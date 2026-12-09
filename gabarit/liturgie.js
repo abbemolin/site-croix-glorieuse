@@ -368,6 +368,8 @@
     racine.querySelectorAll("[data-t]").forEach(function(b){ b.addEventListener("click",function(){ t=Math.max(0,Math.min(TAILLES.length-1,t+(+b.dataset.t))); ecrirePref("cg-taille",t); app(); }); });
     app();
   }
+  // Offices (Laudes, Vêpres) : toujours latin et français côte à côte, sans choix de langue
+  function office(racine,corps,quoi){ var o=quoi!=="messe"; corps.classList.toggle("tx-office",o); racine.classList.toggle("tx-sans-langue",o); }
   function chargerTextes(j,quoi){
     var a=j.slice(0,4), md=j.slice(5);
     var url=quoi==="messe"?APP+"data/messe/"+a+"/"+md+".json":APP+"data/breviaire/"+a+"/"+md+"/"+quoi+".json";
@@ -415,7 +417,7 @@
     ov.innerHTML='<header class="tx-barre"><div class="tx-nom"><strong>'+nom+'</strong><span>'+maj(dateLongue(j,true))+'</span></div>'+outilsTextes()+
       '<button type="button" class="tx-fermer">✕<span> Fermer</span></button></header><div class="tx-defile"><div class="tx-corps"><p class="tx-info">Chargement…</p></div></div>';
     document.body.appendChild(ov); var defil=document.documentElement.style.overflow; document.documentElement.style.overflow="hidden";
-    var corps=ov.querySelector(".tx-corps"); brancherOutils(ov,corps);
+    var corps=ov.querySelector(".tx-corps"); brancherOutils(ov,corps); office(ov,corps,quoi);
     function fermer(){ ov.remove(); document.documentElement.style.overflow=defil; document.removeEventListener("keydown",echap); if(retour) retour.focus(); }
     function echap(e){ if(e.key==="Escape") fermer(); }
     document.addEventListener("keydown",echap);
@@ -572,6 +574,7 @@
       tj.querySelectorAll("[data-q]").forEach(function(b){ b.setAttribute("aria-selected",b.dataset.q===quoiT); });
       corpsT.innerHTML='<p class="tx-info">Chargement…</p>';
       var q=quoiT;
+      office(tj,corpsT,q);
       chargerTextes(jT,q).then(function(r){ if(q!==quoiT) return; corpsT.innerHTML=r.html; dessiner(corpsT,r.sources); })
         .catch(function(){ corpsT.innerHTML='<p class="tx-info">Les textes de ce jour ne sont pas disponibles.</p>'; });
     };

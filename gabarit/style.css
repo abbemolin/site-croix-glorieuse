@@ -850,3 +850,16 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
   .p-liens.ouvert{display:block}
   .p-plan li{font-size:.95rem;margin:0}.p-plan li a{display:block;padding:7px 0}
 }
+
+/* Offices : latin et français toujours côte à côte, verset par verset */
+.tx-sans-langue .tx-langue{display:none}
+.tx-sans-langue .tx-outils{justify-content:flex-end}
+.tx-corps.tx-office .cols,.tx-corps.tx-office .v{grid-template-columns:1fr 1fr}
+.tx-corps.tx-office .cols>div,.tx-corps.tx-office .v>div,.tx-corps.tx-office .trad-ant{display:block}
+.tx-corps.tx-office .v>[lang=fr],.tx-corps.tx-office .cols>[lang=fr]{color:#4a4346}
+@media (max-width:700px){
+  .tx-corps.tx-office{font-size:calc(14.5px * var(--k,1));line-height:1.45}
+  .tx-corps.tx-office .cols,.tx-corps.tx-office .v{gap:12px}
+  .tx-corps.tx-office .v>div{padding-left:.7em;text-indent:-.7em;hyphens:auto;-webkit-hyphens:auto}
+  .tx-corps.tx-office .v>.la{hyphens:none;-webkit-hyphens:none}
+}
