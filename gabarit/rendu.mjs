@@ -215,6 +215,8 @@ export const FORMULAIRES = {
     intro: 'Laissez votre adresse e-mail : vous recevrez les informations et les dates du CEA.', bouton: 'S\'inscrire',
     consentement: 'J\'accepte que la paroisse utilise mon adresse e-mail pour m\'envoyer les informations du CEA.',
     merci: 'Merci ! Votre inscription au catéchisme élémentaire pour adultes est confirmée.' },
+  question: { nom: 'Question à un prêtre', genre: 'question', icone: 'courrier', titre: 'Votre question',
+    intro: 'Un prêtre de la paroisse vous répond personnellement, en général sous quelques jours.' },
   contact: { nom: 'Écrire au secrétariat', genre: 'contact', icone: 'courrier', titre: 'Écrire au secrétariat',
     intro: 'Le secrétariat vous répond par e-mail, en général sous quelques jours.' },
   bapteme: { nom: 'Baptême d\'un enfant', genre: 'demande', icone: 'eau', concerne: 'Prénom de l\'enfant', date: true,
@@ -295,6 +297,24 @@ ${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même
 ${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">${f.cor ? 'Envoyer mon inscription' : 'Envoyer ma demande'}</button></div>
 <p class="fs-msg" role="status" hidden></p></form>`;
 }
+const THEMES_QUESTION = ['Revenir à l\'Église', 'Confession', 'La messe', 'Sacrements pour adultes', 'Se former', 'Autre'];
+function formulaireQuestion(f, b, site) {
+  const id = 'fs' + (++nFs);
+  const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
+  return `<form class="fs fs-contact fs-question" data-fs="question" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
+<div class="fs-tete">${icone(f.icone, 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
+<div class="fs-champs"><div class="fs-grille">
+<div><label for="${id}n">Votre prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="given-name" required></div>
+<div><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
+<div class="fs-large"><label for="${id}o">Votre question porte sur… <span class="fs-opt">(facultatif)</span></label><select id="${id}o" name="objet"><option value="">Choisir…</option>${THEMES_QUESTION.map((o) => `<option>${esc(o)}</option>`).join('')}</select></div>
+<div class="fs-large"><label for="${id}m">Votre question <span class="fs-req">*</span></label><textarea id="${id}m" name="message" rows="5" required placeholder="Écrivez librement : il n'y a pas de question bête."></textarea></div>
+<fieldset class="fs-large fs-choix"><legend>Comment souhaitez-vous la réponse ?</legend><label><input type="radio" name="reponse" value="email" checked> <span><strong>Par e-mail</strong>un prêtre vous écrit</span></label><label><input type="radio" name="reponse" value="telephone"> <span><strong>Par téléphone</strong>un prêtre vous rappelle</span></label></fieldset>
+<div class="fs-large fs-tel" hidden><label for="${id}t">Votre numéro de téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel"></div>
+</div>
+<label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse utilise ces informations uniquement pour répondre à ma question. <span class="fs-req">*</span></span></label>
+${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer ma question</button></div>
+<p class="fs-msg" role="status" hidden></p></form>`;
+}
 function formulaire(b, ctx) {
   const cle = b.formulaire || (b.champs ? 'contact' : '');
   const f = FORMULAIRES[cle];
@@ -302,6 +322,7 @@ function formulaire(b, ctx) {
   let h = '';
   if (f.genre === 'brevo') h = formulaireBrevo(f, { ...b, formulaire: cle }, ctx.site);
   else if (f.genre === 'contact') h = formulaireContact(f, b, ctx.site);
+  else if (f.genre === 'question') h = formulaireQuestion(f, b, ctx.site);
   else if (f.genre === 'demande') h = formulaireDemande(f, { ...b, formulaire: cle }, ctx.site);
   if (!h) return '';
   const ancre = b.ancre ? ` id="${attr(b.ancre)}"` : '';

@@ -161,11 +161,13 @@
           f.classList.add('fs-fini'); dire(f.dataset.formulaire === 'cor_unum' ? 'Merci ! Votre inscription a bien été transmise. Nous vous recontacterons pour vous proposer une fraternité.' : 'Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
         } else {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
+          const reponse = (f.querySelector('[name=reponse]:checked') || {}).value || '';
+          if (f.dataset.fs === 'question' && reponse === 'telephone' && !v('telephone')) { const t = f.elements.telephone; t.setAttribute('aria-invalid', 'true'); t.focus(); throw new Error('Merci d\'indiquer votre numéro de téléphone.'); }
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ action: 'public.contact', payload: { nom: v('nom'), email: v('email'), telephone: v('telephone'), objet: v('objet'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+            body: JSON.stringify({ action: 'public.contact', payload: { type: f.dataset.fs === 'question' ? 'question' : '', reponse, nom: v('nom'), email: v('email'), telephone: v('telephone'), objet: v('objet'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
           const j = await r.json();
           if (!j.ok) throw new Error(j.message || '');
-          f.classList.add('fs-fini'); dire('Merci ! Votre message a bien été envoyé au secrétariat. Nous vous répondrons par e-mail.', true);
+          f.classList.add('fs-fini'); dire(f.dataset.fs === 'question' ? (reponse === 'telephone' ? 'Merci ! Votre question a bien été transmise : un prêtre vous rappellera.' : 'Merci ! Votre question a bien été transmise : un prêtre vous répondra par e-mail.') : 'Merci ! Votre message a bien été envoyé au secrétariat. Nous vous répondrons par e-mail.', true);
         }
         msg.focus && msg.setAttribute('tabindex', '-1'); msg.focus();
       } catch (err) {
@@ -173,6 +175,11 @@
         dire((err && err.message && err.message.length < 200 ? err.message + ' ' : 'L\'envoi n\'a pas fonctionné. ') + 'Vous pouvez aussi écrire à secretariat@croix-glorieuse.org.', false);
       }
     });
+  });
+  // Question à un prêtre : le numéro n'est demandé que pour une réponse par téléphone
+  $$('form[data-fs="question"]').forEach((f) => {
+    const tel = $('.fs-tel', f), maj = () => { tel.hidden = (f.querySelector('[name=reponse]:checked') || {}).value !== 'telephone'; };
+    $$('[name=reponse]', f).forEach((r) => r.addEventListener('change', maj)); maj();
   });
   // Lien « #inscription-chef » / « #inscription-membre » : choisit le rôle dans le formulaire Cor Unum
   const choisirRole = () => {
