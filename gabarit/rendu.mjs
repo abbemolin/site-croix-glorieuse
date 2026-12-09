@@ -101,7 +101,7 @@ export function bloc(b, ctx) {
       const u = String(b.url || '');
       let src = '', h = 520, t = b.titre || 'Contenu intégré';
       const yt = u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/), pl = u.match(/[?&]list=([\w-]+)/);
-      if (yt || pl) return bloc({ type: 'video', src: pl && !yt ? 'https://www.youtube.com/embed/videoseries?list=' + pl[1] : 'https://www.youtube.com/embed/' + yt[1], titre: b.titre }, ctx);
+      if (yt || pl) return bloc({ type: 'video', src: pl && !/[?&]v=/.test(u) ? 'https://www.youtube.com/embed/videoseries?list=' + pl[1] : 'https://www.youtube.com/embed/' + yt[1], titre: b.titre }, ctx);
       if (/helloasso\.com/.test(u)) { src = /\/widget/.test(u) ? u : u.replace(/\/?(\?.*)?$/, '/widget'); h = 750; t = b.titre || 'Formulaire HelloAsso'; }
       else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(u)) { src = /\/embed/.test(u) ? u : 'https://maps.google.com/maps?q=' + encodeURIComponent(b.adresse || u) + '&output=embed'; h = 380; t = b.titre || 'Plan'; }
       else if (/^https:\/\//.test(u)) src = u;
