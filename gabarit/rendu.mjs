@@ -142,7 +142,7 @@ export function bloc(b, ctx) {
     case 'bandeau':
       return `<section class="b-bandeau"${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><div class="bb-int">${b.surtitre ? `<span class="surtitre-s">${inl(b.surtitre)}</span>` : ''}${b.titre ? `<h2>${inl(b.titre)}</h2>` : ''}${b.texte ? `<p class="bb-texte">${inl(b.texte)}</p>` : ''}${(b.choix || []).length ? `<div class="bb-choix n${Math.min(b.choix.length, 3)}">${b.choix.map((x) => `<div class="bb-c">${x.titre ? `<h3>${inl(x.titre)}</h3>` : ''}${x.texte ? `<p>${inl(x.texte)}</p>` : ''}${x.bouton ? lien(x.lien || '#', inl(x.bouton), 'btn btn-or') : ''}</div>`).join('')}</div>` : ''}</div></section>`;
     case 'html':
-      return `<div class="b-html">${b.html}</div>`;
+      return `<div class="b-html">${b.css ? `<style>${String(b.css).replace(/<\/style/gi, '')}</style>` : ''}${b.html || ''}</div>`;
     case 'formulaire':
       return formulaire(b, ctx);
     case 'appel':
