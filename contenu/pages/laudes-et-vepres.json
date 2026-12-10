@@ -4,8 +4,12 @@
  "description": "",
  "blocs": [
   {
+   "type": "texte",
+   "html": "<p class=\"a-justifie\">Chaque jour, l’Église ne cesse de prier. En plus de la messe, elle sanctifie les heures de la journée par l’Office divin, aussi appelé Liturgie des Heures. C’est la prière publique et officielle de l’Église, celle que le Christ lui-même adresse au Père par la voix de son Corps. </p><p class=\"a-justifie\"><strong>Les Laudes, la louange du matin</strong><br>Au lever du jour, l’Église loue Dieu pour la création et pour la Résurrection du Christ, vrai Soleil levant qui illumine nos vies. On lui offre la journée qui commence. L’Office culmine avec le cantique de Zacharie, le <em>Benedictus</em>.</p><p class=\"a-justifie\"><strong>Les Vêpres, l’action de grâce du soir</strong><br>À la tombée du jour, l’Église rend grâce pour les bienfaits reçus. Elle fait monter sa prière «&nbsp;comme l’encens&nbsp;» (Ps 140) et confie la nuit au Seigneur. Le sommet des Vêpres est le <em>Magnificat</em>, le chant de la Vierge Marie.</p><p class=\"a-justifie\"><strong>Prier au chœur, en grégorien</strong><br>Les Missionnaires de la Miséricorde divine prient chaque jour les Laudes et les Vêpres au chœur, en chant grégorien.</p><p class=\"a-justifie\"><em>Prier au chœur</em>, c’est prier ensemble, de façon solennelle, dans le chœur de l’église. Les prêtres se répartissent en deux côtés qui chantent les psaumes en alternance, verset après verset. Cette alternance rappelle la louange incessante que les anges chantent devant le trône de Dieu. L’Office n’est alors plus une dévotion privée&nbsp;: c’est toute l’Église qui prie, unie dans une seule voix.</p><p class=\"a-justifie\"><em>Le chant grégorien</em> est le chant propre de la liturgie romaine. Il est né de la prière des moines et s’est transmis au long des siècles. Le concile Vatican II lui reconnaît «&nbsp;la première place&nbsp;» dans les actions liturgiques. Ce chant est simple et sobre, entièrement au service de la Parole de Dieu. Il ne cherche pas à émouvoir par lui-même&nbsp;: il porte le texte sacré et dispose l’âme à la contemplation. En le chantant, on prie avec les mots des psaumes et les mélodies que des générations de chrétiens ont chantés avant nous.</p>"
+  },
+  {
    "type": "prochaines",
-   "titre": "Prochaines dates",
+   "titre": "Prochaines offices chantés",
    "motifs": [
     "^laudes",
     "^vepres",
@@ -14,22 +18,15 @@
    "recherche": "vêpres"
   },
   {
-   "type": "texte",
-   "html": "<p>Laudes le matin, Vêpres le soir : la prière de l'Église.</p>"
-  },
-  {
    "type": "boutons",
    "boutons": [
     {
      "texte": "Textes du jour : Laudes et Vêpres",
      "lien": "/textes/"
-    },
-    {
-     "texte": "Tous les horaires",
-     "lien": "/horaires/"
     }
    ]
   }
  ],
- "ancien": []
+ "ancien": [],
+ "descriptionAuto": "Laudes le matin, Vêpres le soir : la prière de l'Église. Textes du jour : Laudes et Vêpres Tous les horaires"
 }

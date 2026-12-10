@@ -16,6 +16,10 @@
      "lien": "#horaires"
     },
     {
+     "texte": "Qu'est-ce que la confession ?",
+     "lien": "#sacrement"
+    },
+    {
      "texte": "Préparer sa confession",
      "lien": "#examen"
     }
@@ -53,17 +57,17 @@
     {
      "icone": "coeur",
      "titre": "Un acte de Dieu",
-     "texte": "Dieu a toujours l'initiative de l'amour : il met en notre cœur le désir du pardon, d'une conversion toujours plus vraie."
+     "texte": "C'est Dieu qui nous cherche le premier. Riche en miséricorde, il touche notre cœur par sa grâce, éveille en nous le regret du péché et nous appelle à revenir vers lui, comme le père de l'enfant prodigue."
     },
     {
      "icone": "croix",
      "titre": "Un acte de l'Église",
-     "texte": "L'Église porte notre démarche : le Christ, toujours présent à son Église, nous donne le pardon de Dieu par le ministère du prêtre."
+     "texte": "Le Christ a confié à ses Apôtres le pouvoir de remettre les péchés (Jn 20, 23). Par le ministère du prêtre, qui agit en la personne du Christ, l'Église donne l'absolution et réconcilie le pécheur avec Dieu et avec ses frères."
     },
     {
      "icone": "priere",
-     "titre": "Un acte personnel",
-     "texte": "Le chrétien accueille le don de Dieu : il regrette le mal fait, avoue son péché et décide de changer de vie, avec la grâce de Dieu."
+     "titre": "Un acte personnel du pénitent",
+     "texte": "Le pénitent répond à la grâce par la contrition, c'est-à-dire le regret sincère de ses péchés. Il les avoue au prêtre lors de la confession, puis accomplit la pénitence reçue, la satisfaction, avec le ferme propos de ne plus pécher."
     }
    ]
   },
@@ -83,27 +87,27 @@
    "items": [
     {
      "titre": "Se préparer",
-     "texte": "Prendre un temps de prière et faire son examen de conscience (voir plus bas)."
+     "texte": "Demander la lumière de l'Esprit Saint, puis faire un examen de conscience honnête à la lumière des commandements de Dieu et de l'Église (voir plus bas)."
     },
     {
      "titre": "Commencer",
-     "texte": "« Bénissez-moi, mon Père, parce que j'ai péché. » Dire depuis quand on ne s'est pas confessé."
+     "texte": "Entrer dans le confessionnal, faire le signe de la croix et dire : « Bénissez-moi, mon Père, parce que j'ai péché. » Indiquer depuis quand on ne s'est pas confessé."
     },
     {
      "titre": "Avouer ses péchés",
-     "texte": "Simplement et sans détour ; pour les péchés graves, préciser leur nombre."
+     "texte": "Les confesser simplement, avec humilité et sans excuses en précisant leur nature et leur nombre."
     },
     {
      "titre": "Écouter",
-     "texte": "Le prêtre donne un conseil et une pénitence."
+     "texte": "Accueillir les conseils du prêtre et la pénitence qu'il donne pour réparer le mal commis."
     },
     {
-     "titre": "Recevoir le pardon",
-     "texte": "Réciter l'acte de contrition pendant que le prêtre donne l'absolution."
+     "titre": "Recevoir l'absolution",
+     "texte": "Réciter l'acte de contrition. Le prêtre, au nom du Christ, donne l'absolution : les péchés sont pardonnés."
     },
     {
      "titre": "Faire sa pénitence",
-     "texte": "Accomplir la pénitence reçue et rendre grâce à Dieu."
+     "texte": "Faire la pénitence reçue sans tarder, rendre grâce à Dieu pour sa miséricorde et prendre la ferme résolution de ne plus pécher."
     }
    ]
   },
@@ -115,7 +119,7 @@
       {
        "type": "encadre",
        "couleur": "blanc",
-       "html": "<h3>Pour terminer l'aveu</h3><p><em>« Je m'accuse de ces péchés et de tous ceux dont je ne me souviens pas. J'en demande pardon à Dieu, et à vous, mon Père, pénitence et absolution. »</em></p>"
+       "html": "<h3>Pour terminer l'aveu de ses péchés</h3><p><em>« Je m'accuse de ces péchés et de tous ceux dont je ne me souviens pas. J'en demande pardon à Dieu, et à vous, mon Père, pénitence et absolution. »</em></p>"
       }
      ]
     },
@@ -123,7 +127,7 @@
      "blocs": [
       {
        "type": "encadre",
-       "couleur": "blanc",
+       "couleur": "bordeaux",
        "html": "<h3>Acte de contrition</h3><p><em>« Mon Dieu, j'ai un très grand regret de vous avoir offensé, parce que vous êtes infiniment bon, infiniment aimable, et que le péché vous déplaît. Je prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. »</em></p>"
       }
      ]
@@ -138,7 +142,7 @@
   },
   {
    "type": "texte",
-   "html": "<p><em>Cet examen de conscience est une aide proposée pour affiner sa conscience. Il doit être vécu à la lumière de la Miséricorde qui assure le pardon avec certitude quand on présente sa misère avec humilité. \"Plus grande est la misère, plus grand est le droit à la miséricorde\", dit Jésus à sainte Faustine</em></p>"
+   "html": "<p><em>Cet examen de conscience est une aide proposée pour affiner sa conscience. Il doit être vécu à la lumière de la Miséricorde qui assure le pardon avec certitude quand on présente sa misère avec humilité. </em></p><blockquote><p><em><span class=\"c-bordeaux\">\"Plus grande est la misère, plus grand est le droit à la miséricorde\", dit Jésus à sainte Faustine</span></em></p></blockquote><p></p>"
   },
   {
    "type": "faq",
@@ -186,7 +190,7 @@
     },
     {
      "q": "Maîtrise de son tempérament : les sept tendances",
-     "r": "<p>Il faut soumettre à la raison et à la loi de Dieu les passions déréglées par le péché originel et nos propres péchés. On distingue sept tendances qui nous inclinent au mal :</p><ul><li>l’orgueil : amour désordonné de soi-même qui engendre l’ambition, la présomption, la vaine gloire, les attitudes hautaines, les vanités mondaines.</li><li>l’avarice : attachement désordonné aux richesses qui engendre l’injustice, l’endurcissement du cœur, le défaut de générosité pour faire l’aumône, l’aveuglement de l’esprit.</li><li>la luxure : vice contraire à la chasteté, voir 6e et 9e commandements.</li><li>l’envie : nous attriste à la vue des qualités ou des succès d’autrui ; engendre la calomnie, la jalousie, les discordes, les actions portant tort à autrui.</li><li>la gourmandise : excès dans le manger et le boire (alcoolisme) qui met en danger notre santé et nous fait perdre la possession de nous-mêmes.</li><li>la colère : fait perdre le contrôle de soi-même et porte aux injures, querelles, coups...</li><li>la paresse : incline à fuir l’effort dans le travail, l’accomplissement des devoirs.</li></ul>"
+     "r": "<p>Il faut soumettre à la raison et à la loi de Dieu les passions déréglées par le péché originel et nos propres péchés. On distingue sept tendances qui nous inclinent au mal :</p><ul><li><p>l’orgueil : amour désordonné de soi-même qui engendre l’ambition, la présomption, la vaine gloire, les attitudes hautaines, les vanités mondaines.</p></li><li><p>l’avarice : attachement désordonné aux richesses qui engendre l’injustice, l’endurcissement du cœur, le défaut de générosité pour faire l’aumône, l’aveuglement de l’esprit.</p></li><li><p>la luxure : vice contraire à la chasteté, voir 6e et 9e commandements.</p></li><li><p>l’envie : nous attriste à la vue des qualités ou des succès d’autrui ; engendre la calomnie, la jalousie, les discordes, les actions portant tort à autrui.</p></li><li><p>la gourmandise : excès dans le manger et le boire (alcoolisme) qui met en danger notre santé et nous fait perdre la possession de nous-mêmes.</p></li><li><p>la colère : fait perdre le contrôle de soi-même et porte aux injures, querelles, coups...</p></li><li><p>la paresse : incline à fuir l’effort dans le travail, l’accomplissement des devoirs.</p></li></ul>"
     }
    ]
   },
@@ -201,5 +205,6 @@
  ],
  "ancien": [
   "/confession"
- ]
+ ],
+ "descriptionAuto": "Les prochaines confessions Le dimanche , un prêtre confesse pendant la messe de 10 h 30, s'il est disponible. En dehors de ces horaires , vous pouvez…"
 }

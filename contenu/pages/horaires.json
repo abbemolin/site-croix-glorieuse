@@ -10,10 +10,12 @@
    "type": "formulaire",
    "formulaire": "lettre",
    "titre": "Tous les horaires chaque dimanche",
-   "intro": "Inscrivez-vous à la lettre du dimanche : les horaires de la semaine, les annonces et les rendez-vous à venir."
+   "intro": "Inscrivez-vous à la lettre du dimanche : les horaires de la semaine, les annonces et les rendez-vous à venir.",
+   "replie": true
   }
  ],
  "ancien": [
   "/horaires"
- ]
+ ],
+ "descriptionAuto": ""
 }
