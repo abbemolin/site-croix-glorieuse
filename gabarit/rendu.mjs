@@ -135,6 +135,15 @@ export function bloc(b, ctx) {
       return `<div class="b-chiffres n${Math.min((b.items || []).length, 4)}">${(b.items || []).map((x) => `<div><b>${inl(x.valeur)}</b><span>${inl(x.texte)}</span></div>`).join('')}</div>`;
     case 'etapes':
       return `<div class="b-etapes"><ol class="n${Math.min((b.items || []).length, 6)}">${(b.items || []).map((x, n) => `<li><span class="et-n">${inl((b.prefixe || 'Étape') + ' ' + (n + 1))}</span><strong>${inl(x.titre)}</strong>${x.texte ? `<span class="et-t">${inl(x.texte)}</span>` : ''}</li>`).join('')}</ol>${b.note ? `<p class="et-note">${inl(b.note)}</p>` : ''}</div>`;
+    case 'programme': {
+      // Frise de rencontres datées : la prochaine est mise en avant et les passées grisées (par site.js, à l'ouverture de la page).
+      const it = (b.items || []).filter((x) => x && (x.date || x.titre)).slice().sort((a, c) => String(a.date || '').localeCompare(String(c.date || '')));
+      if (!it.length) return '';
+      const MOIS = ['janv.', 'févr.', 'mars', 'avril', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+      const jour = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ''); return m ? `<span class="pg-j">${+m[3]}</span><span class="pg-m">${MOIS[+m[2] - 1]} ${m[1]}</span>` : ''; };
+      const pts = (x) => (Array.isArray(x.points) ? x.points : String(x.points || '').split('\n')).map((t) => t.trim()).filter(Boolean);
+      return `<div class="b-prog" data-programme${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><button type="button" class="pg-fl pg-g" aria-label="Rencontres précédentes" hidden>‹</button><ol class="pg-rail">${it.map((x, n) => `<li class="pg-c" data-date="${attr(x.date || '')}"><span class="pg-point" aria-hidden="true"></span><div class="pg-date">${jour(x.date)}</div><div class="pg-carte"><span class="pg-n">${inl((b.prefixe || 'Rencontre') + ' ' + (n + 1))}</span><span class="pg-badge" hidden>Prochaine rencontre</span><strong>${inl(x.titre || '')}</strong>${pts(x).length ? `<ul>${pts(x).map((t) => `<li>${inl(t)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol><button type="button" class="pg-fl pg-d" aria-label="Rencontres suivantes" hidden>›</button>${b.note ? `<p class="pg-note">${inl(b.note)}</p>` : ''}</div>`;
+    }
     case 'pictos':
       return `<div class="b-pictos n${Math.min((b.items || []).length, 4)}">${(b.items || []).map((x) => `<div class="pc"><span class="pc-ic">${icone(x.icone || 'croix', 22)}</span>${x.titre ? `<h3>${inl(x.titre)}</h3>` : ''}${x.texte ? `<p>${inl(x.texte)}</p>` : ''}</div>`).join('')}</div>`;
     case 'citation':

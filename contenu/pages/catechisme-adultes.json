@@ -1,38 +1,234 @@
 {
  "titre": "Catéchisme élémentaire pour les adultes",
  "rubrique": "former",
- "description": "",
+ "description": "Dix rencontres d’une heure, le mercredi à 20 h, pour connaître les fondements de la foi catholique. Enseignées par l’abbé Florent Molin, curé. Gratuit, ouvert à tous.",
  "blocs": [
   {
-   "type": "prochaines",
-   "titre": "Prochaines dates",
-   "motifs": [
-    "catechisme elementaire"
-   ],
-   "recherche": "catéchisme élémentaire"
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "Se former · Pour les adultes",
+   "titre": "Catéchisme élémentaire pour les adultes",
+   "citation": "Soyez toujours prêts à rendre raison de l’espérance qui est en vous.",
+   "reference": "1 Pierre 3, 15",
+   "texte": "Dix rencontres d’une heure, un mercredi par mois, pour connaître les fondements de la foi catholique et savoir en rendre compte.",
    "boutons": [
     {
-     "texte": "Je m'inscris",
-     "lien": "/catechisme-adultes/#Inscriptioncea"
+     "texte": "Je m’inscris",
+     "lien": "#Inscriptioncea"
+    },
+    {
+     "texte": "Voir le programme",
+     "lien": "#programme"
+    }
+   ],
+   "image": "/images/catechisme-adultes-1.webp",
+   "alt": "Catéchisme élémentaire pour les adultes à la paroisse La Croix glorieuse"
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "10",
+     "texte": "rencontres dans l’année"
+    },
+    {
+     "valeur": "1 h",
+     "texte": "le mercredi à 20 h"
+    },
+    {
+     "valeur": "Gratuit",
+     "texte": "pour tous"
+    },
+    {
+     "valeur": "Ouvert",
+     "texte": "à tous, à tout moment de l’année"
     }
    ]
   },
   {
-   "type": "image",
-   "src": "/images/catechisme-adultes-1.webp",
-   "alt": ""
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Connaître sa foi pour en vivre",
+   "ancre": "pourquoi"
   },
   {
-   "type": "texte",
-   "html": "<h3>Dans un monde en perte de repères, il est essentiel de disposer de bonnes connaissances de notre foi et des bonnes réponses aux questions que la société nous amène à soulever concernant :</h3><ul><li>les dogmes de l’Eglise catholique</li><li>les sacrements</li><li>la morale catholique et ses vertus théologales et cardinales</li><li>les Ecritures Saintes</li></ul><h3>9 rencontres le mercredi à 20h au presbytère Saint Louis - 2, quai Charles Frey</h3><h3><br></h3><h3>Dates pour l'année 2026-2027</h3><p>❖ 16 septembre 2026</p><p>La foi en la Révélation : pourquoi croire ?</p><p>- la Révélation de Dieu (Bible et Tradition)</p><p>- l’acte de foi</p><p>- les attributs de Dieu</p><p>❖ 14 octobre 2026</p><p>La création et le péché originel : d’où vient le mal dans le cœur de l’homme et le monde ?</p><p>- le but de la création : le bonheur de l’homme. L’homme à l’image de Dieu.</p><p>- le sens du péché originel et ses conséquences (Marie Immaculée Conception).</p><p>- Qu’est-ce que le péché personnel ? Véniel et mortel…</p><p>❖ 11 novembre 2026</p><p>L’Incarnation : qui est Jésus ?</p><p>- la préparation dans l’Ancien Testament</p><p>- Dieu se fait homme</p><p>❖ 16 décembre 2026</p><p>La Rédemption : pourquoi Jésus est-il mort ?</p><p>- le sens de la mort du Christ</p><p>- la question de la souffrance de l’homme</p><p>❖ 13 janvier 2027</p><p>La Résurrection et l’Ascension</p><p>- pourquoi est-ce central dans notre foi ?</p><p>- l’Ascension et la glorification du Fils</p><p>❖ 17 février 2027</p><p>La vie dans l’Esprit-Saint : quel est le rôle de l’Esprit-Saint ?</p><p>- la Personne de l’Esprit Saint et le mystère de la Trinité (la Pentecôte)</p><p>❖ 17 mars 2027</p><p>Le mystère de l’Eglise et de l’appartenance à l’Eglise</p><p>L’Eglise, prolongement du Christ</p><p>L’Eglise est voulue par le Christ comme source de sainteté.</p><p>L’Eglise est une, sainte, catholique et apostolique</p><p>L’appartenance à l’Eglise</p><p>❖ 14 avril 2027</p><p>Le don des sacrements</p><p>La grâce passe par les sacrements</p><p>Le Baptême</p><p>Le signe et les effets du sacrement</p><p>La nécessité du baptême</p><p>❖ 12 mai 2027</p><p>La vie éternelle : vers où allons-nous ?</p><p>Le ciel, l’enfer et le purgatoire</p><p>Le jugement particulier et le jugement général</p><p>❖ 16 juin 2027</p><p>Le Sacrifice eucharistique, soleil des sacrements : pourquoi la Messe est-elle si importante ?</p><h3>Que se passe-t-il à la Messe ?</h3>"
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Dans un monde qui a perdu ses repères, connaître sa foi n’est pas un luxe.</strong> Les questions de nos proches, de nos collègues, de nos enfants appellent des réponses justes et claires.</p><p>Le catéchisme élémentaire reprend, dans l’ordre, l’essentiel de ce que croit et vit l’Église : ce que Dieu a révélé, qui est le Christ, ce que sont les sacrements, comment vivre en chrétien. Un enseignement simple et sûr, pour affermir sa foi, la vivre et savoir en rendre compte.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "image",
+       "src": "/images/catechisme-adultes-2.webp",
+       "alt": "Une rencontre du catéchisme pour adultes"
+      }
+     ]
+    }
+   ]
   },
   {
-   "type": "image",
-   "src": "/images/catechisme-adultes-2.webp",
-   "alt": ""
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Les dogmes",
+     "texte": "Ce que l’Église croit et enseigne : la Révélation, le Christ, la Trinité, la vie éternelle."
+    },
+    {
+     "icone": "eau",
+     "titre": "Les sacrements",
+     "texte": "Les signes par lesquels le Christ nous donne sa grâce, du Baptême à l’Eucharistie."
+    },
+    {
+     "icone": "coeur",
+     "titre": "La morale",
+     "texte": "Vivre en chrétien : les vertus théologales et cardinales, le péché et la grâce."
+    },
+    {
+     "icone": "livre",
+     "titre": "Les Écritures",
+     "texte": "Lire la Bible avec l’Église, de l’Ancien Testament à l’Évangile."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · En pratique",
+   "texte": "Une heure, un mercredi par mois",
+   "ancre": "pratique"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "textes",
+     "titre": "Qui enseigne ?",
+     "texte": "L’abbé Florent Molin, curé de la paroisse La Croix glorieuse."
+    },
+    {
+     "icone": "horloge",
+     "titre": "Quand ?",
+     "texte": "Le mercredi de 20 h à 21 h, une fois par mois, de septembre à juin."
+    },
+    {
+     "icone": "lieu",
+     "titre": "Où ?",
+     "texte": "Au presbytère Saint-Louis, 2 quai Charles Frey, à Strasbourg."
+    },
+    {
+     "icone": "maison",
+     "titre": "Pour qui ?",
+     "texte": "Ouvert à tous et gratuit. On peut nous rejoindre en cours d’année."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Programme 2026-2027",
+   "texte": "Dix rencontres, de la Révélation à l’Eucharistie",
+   "ancre": "programme"
+  },
+  {
+   "type": "programme",
+   "prefixe": "Rencontre",
+   "items": [
+    {
+     "date": "2026-09-16",
+     "titre": "La foi en la Révélation : pourquoi croire ?",
+     "points": [
+      "La Révélation de Dieu (Bible et Tradition)",
+      "L’acte de foi",
+      "Les attributs de Dieu"
+     ]
+    },
+    {
+     "date": "2026-10-14",
+     "titre": "La création et le péché originel : d’où vient le mal ?",
+     "points": [
+      "Le but de la création : le bonheur de l’homme, créé à l’image de Dieu",
+      "Le sens du péché originel et ses conséquences (Marie, Immaculée Conception)",
+      "Qu’est-ce que le péché personnel ? Véniel et mortel"
+     ]
+    },
+    {
+     "date": "2026-11-11",
+     "titre": "L’Incarnation : qui est Jésus ?",
+     "points": [
+      "La préparation dans l’Ancien Testament",
+      "Dieu se fait homme"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "titre": "La Rédemption : pourquoi Jésus est-il mort ?",
+     "points": [
+      "Le sens de la mort du Christ",
+      "La question de la souffrance de l’homme"
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "titre": "La Résurrection et l’Ascension",
+     "points": [
+      "Pourquoi la Résurrection est-elle centrale dans notre foi ?",
+      "L’Ascension et la glorification du Fils"
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "titre": "La vie dans l’Esprit Saint",
+     "points": [
+      "La Personne de l’Esprit Saint et le mystère de la Trinité (la Pentecôte)"
+     ]
+    },
+    {
+     "date": "2027-03-17",
+     "titre": "Le mystère de l’Église",
+     "points": [
+      "L’Église, prolongement du Christ et source de sainteté",
+      "Une, sainte, catholique et apostolique",
+      "L’appartenance à l’Église"
+     ]
+    },
+    {
+     "date": "2027-04-14",
+     "titre": "Le don des sacrements",
+     "points": [
+      "La grâce passe par les sacrements",
+      "Le Baptême : signe, effets et nécessité"
+     ]
+    },
+    {
+     "date": "2027-05-12",
+     "titre": "La vie éternelle : vers où allons-nous ?",
+     "points": [
+      "Le ciel, l’enfer et le purgatoire",
+      "Le jugement particulier et le jugement général"
+     ]
+    },
+    {
+     "date": "2027-06-16",
+     "titre": "Le Sacrifice eucharistique, soleil des sacrements",
+     "points": [
+      "Pourquoi la messe est-elle si importante ?",
+      "Que se passe-t-il à la messe ?"
+     ]
+    }
+   ],
+   "note": "On peut rejoindre le catéchisme à tout moment de l’année."
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "S’inscrire",
+   "titre": "Rejoignez-nous, même en cours d’année",
+   "texte": "L’inscription est gratuite. Laissez votre adresse e-mail ci-dessous : vous recevrez les informations et les dates des rencontres."
   },
   {
    "type": "formulaire",

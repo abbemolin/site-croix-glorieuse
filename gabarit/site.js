@@ -35,6 +35,21 @@
   document.addEventListener('click', (e) => { if (!e.target.closest('.t-choix')) fermerChoix(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fermerChoix(); });
 
+  /* ---------- frise de rencontres (bloc « programme ») ---------- */
+  $$('[data-programme]').forEach((z) => {
+    const auj = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    const rail = $('.pg-rail', z), g = $('.pg-g', z), d = $('.pg-d', z), cartes = $$('.pg-c', z);
+    const proch = cartes.find((c) => c.dataset.date && c.dataset.date >= auj);
+    cartes.forEach((c) => { if (c.dataset.date && c.dataset.date < auj) c.classList.add('passee'); });
+    if (proch) { proch.classList.add('prochaine'); $('.pg-badge', proch).hidden = false; }
+    const cible = proch || (cartes.length && cartes.every((c) => c.classList.contains('passee')) ? cartes[cartes.length - 1] : null);
+    if (cible) rail.scrollLeft = Math.max(0, cible.offsetLeft - rail.offsetLeft - (cible.previousElementSibling ? cible.offsetWidth * 0.35 : 0));
+    const maj = () => { g.hidden = rail.scrollLeft < 8; d.hidden = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8; };
+    g.addEventListener('click', () => rail.scrollBy({ left: -rail.clientWidth * 0.8, behavior: 'smooth' }));
+    d.addEventListener('click', () => rail.scrollBy({ left: rail.clientWidth * 0.8, behavior: 'smooth' }));
+    rail.addEventListener('scroll', () => requestAnimationFrame(maj), { passive: true }); addEventListener('resize', maj); maj();
+  });
+
   /* ---------- bandeau d'avis et fenêtre d'accueil (selon leurs dates) ---------- */
   const dansLesDates = (el) => { const n = Date.now(), d = el.dataset.debut, f = el.dataset.fin; return (!d || new Date(d) <= n) && (!f || new Date(f) > n); };
   const bd = $('[data-bandeau]'); if (bd && bd.textContent.trim() && dansLesDates(bd)) bd.hidden = false;
