@@ -188,8 +188,8 @@ export const seriesVisibles = (ctx) => ((ctx.sons || {}).series || []).filter((s
 
 // ---------- page /audios/ : derniers épisodes parus, puis une carte par série ----------
 export function pageAudios(ctx) {
-  const series = seriesVisibles(ctx);
-  ctx.titrePage = 'Audios';
+  const series = seriesVisibles(ctx), P = (ctx.sons || {}).page || {};
+  ctx.titrePage = P.titre || 'Audios';
   const derniers = series.flatMap((s) => episodesVisibles(s).map((e) => ({ s, e }))).filter((x) => x.e.date)
     .sort((a, b) => String(b.e.date).localeCompare(String(a.e.date)) || b.e.n - a.e.n).slice(0, 5);
   const IC = '<svg class="au-ic-j" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="au-ic-p" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
@@ -201,8 +201,8 @@ export function pageAudios(ctx) {
     const n = episodesVisibles(s).length;
     return lien(adresseSerie(s), `${s.image ? image(s.image, '', { cls: 'au-s-img' }) : '<span class="au-s-img au-s-vide" aria-hidden="true">✠</span>'}<span class="au-s-corps"><span class="au-sur">${n} épisode${n > 1 ? 's' : ''}</span><strong>${inl(s.titre)}</strong>${s.description ? `<span class="au-s-desc">${inl(s.description)}</span>` : ''}</span>`, 'au-serie');
   }).join('')}</div>` : '<p class="ev-info">Les premiers enregistrements arrivent bientôt.</p>';
-  const corps = `<div class="conteneur etroit">${filAriane(ctx.site, 'paroisse', 'Audios')}<h1>Audios</h1><p class="chapeau">Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.</p>${blocDerniers}${cartes}</div>`;
-  return gabarit({ site: ctx.site, titre: 'Audios', description: 'Podcasts, contes et enseignements de la paroisse La Croix glorieuse à écouter en ligne.', chemin: ctx.chemin, corps, actif: 'paroisse' });
+  const corps = `<div class="conteneur etroit">${filAriane(ctx.site, 'paroisse', P.titre || 'Audios')}<h1>${inl(P.titre || 'Audios')}</h1><p class="chapeau">${inl(P.chapeau || 'Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.')}</p>${P.derniers === false ? '' : blocDerniers}${cartes}</div>`;
+  return gabarit({ site: ctx.site, titre: P.titre || 'Audios', description: P.chapeau || 'Podcasts, contes et enseignements de la paroisse La Croix glorieuse à écouter en ligne.', chemin: ctx.chemin, corps, actif: 'paroisse' });
 }
 
 // ---------- page d'une série : /audios/<série>/ ----------
