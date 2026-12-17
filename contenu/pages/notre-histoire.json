@@ -1,11 +1,175 @@
 {
  "titre": "Notre histoire",
  "rubrique": "paroisse",
- "description": "",
+ "description": "L’histoire de la paroisse personnelle La Croix glorieuse, de 1989 à aujourd’hui : la messe selon le missel traditionnel à Strasbourg et à Colmar, en union avec le Pape et l’Archevêque.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "La paroisse · Nous connaître",
+   "titre": "Notre histoire",
+   "citation": "Jésus-Christ est le même hier et aujourd’hui, et il le sera éternellement.",
+   "reference": "Hébreux 13, 8",
+   "texte": "Depuis plus de trente-cinq ans, la paroisse personnelle La Croix glorieuse offre aux fidèles de l’archidiocèse de Strasbourg la messe selon le missel traditionnel, en union avec le Pape et l’Archevêque de Strasbourg.",
+   "boutons": [
+    {
+     "texte": "Les grandes dates",
+     "lien": "#dates"
+    },
+    {
+     "texte": "Nos prêtres",
+     "lien": "#pretres"
+    }
+   ],
+   "image": "/images/messe/hero.webp",
+   "alt": "Messe à l’église Saint-Louis-en-ville, Strasbourg"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Les grandes dates",
+   "texte": "De 1988 à aujourd’hui",
+   "ancre": "dates"
+  },
+  {
+   "type": "programme",
+   "historique": true,
+   "prefixe": "",
+   "items": [
+    {
+     "date": "1988-07-02",
+     "titre": "Ecclesia Dei",
+     "points": "Saint Jean-Paul II demande que soient respectés partout ceux qui se sentent liés à la tradition liturgique latine, par une application large et généreuse des directives sur le missel de 1962."
+    },
+    {
+     "date": "1989-04-16",
+     "titre": "Naissance de la communauté",
+     "points": "Mgr Charles-Amarin Brand suscite la communauté des fidèles attachés au missel de 1962 dans le diocèse de Strasbourg."
+    },
+    {
+     "date": "2006-10-12",
+     "titre": "Érection de la paroisse personnelle",
+     "points": "Mgr Joseph Doré érige la paroisse personnelle La Croix glorieuse."
+    },
+    {
+     "date": "2007-07-07",
+     "titre": "Summorum Pontificum",
+     "points": "Le motu proprio de Benoît XVI appelle à un enrichissement réciproque des deux formes du rite romain."
+    },
+    {
+     "date": "2012-09-01",
+     "titre": "À Saint-Louis-en-ville",
+     "points": "Mgr Jean-Pierre Grallet domicilie la paroisse à l’église Saint-Louis-en-ville, à Strasbourg."
+    },
+    {
+     "date": "2021-09",
+     "titre": "Les Missionnaires de la Miséricorde Divine",
+     "points": "Après trois décennies confiées aux abbés Christian Gouyaud et Alexander Leonhardt, Mgr Luc Ravel confie la paroisse aux abbés Florent Molin et Montfort Gillet."
+    },
+    {
+     "date": "2026-11-01",
+     "titre": "Une première messe",
+     "points": "L’abbé Guillaume Le Gall, ordonné prêtre la veille, célèbre sa première messe à Saint-Louis-en-ville."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Une paroisse personnelle",
+   "texte": "Une paroisse définie par le rite",
+   "ancre": "paroisse-personnelle"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Une paroisse territoriale rassemble les fidèles d’un quartier ou d’une commune. Une paroisse <strong>personnelle</strong> est déterminée par le rite, la langue, la nationalité des fidèles d’un territoire, ou pour tout autre motif (Code de droit canonique, canon 518).</p><p>La Croix glorieuse a été érigée pour permettre aux fidèles catholiques de l’archidiocèse de Strasbourg qui le souhaitent de participer à la messe selon le missel de 1962 et à toute la vie paroissiale qui s’y rattache.</p><p>Ses prêtres adhèrent pleinement au Magistère de l’Église, lu selon « une herméneutique de la réforme dans la continuité » (Benoît XVI), et reconnaissent la valeur et la sainteté de la messe célébrée selon le missel actuel.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Messe selon le missel traditionnel en union avec le Pape et l’Archevêque de Strasbourg.",
+       "auteur": "La Croix glorieuse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Nos prêtres",
+   "texte": "Les Missionnaires de la Miséricorde Divine",
+   "ancre": "pretres"
+  },
+  {
    "type": "texte",
-   "html": "<p>La paroisse personnelle La Croix glorieuse est la réponse du diocèse de Strasbourg au motu proprio Ecclesia Dei (02/07/88) de saint Jean-Paul II, reconnaissant « non seulement la légitimité mais aussi la richesse que représente pour l'Eglise la diversité des charismes et des traditions de spiritualité et d'apostolat. Cette diversité constitue aussi la beauté de l'unité dans la variété : telle est la symphonie que sous l'action de l'Esprit -Saint, l'Eglise terrestre fait monter vers le ciel ». Saint Jean-Paul II demandait que, « partout », l’on respectât « les dispositions intérieures de tous ceux qui se sentent liés à la tradition liturgique latine, et cela par une application large et généreuse des directives données en leur temps par le Siège apostolique pour l'usage du missel romain selon l'édition typique de 1962 ». La paroisse personnelle La Croix glorieuse s’inscrit aussi dans la dynamique du motu proprio Summorum Pontificum (07/07/07) de Benoît XVI, relevant que ce missel « n’a jamais été juridiquement abrogé, et que par conséquent, en principe, il est toujours resté autorisé ». Dans la Lettre aux évêques, accompagnant ce motu proprio, Benoît XVI en appelait à un « enrichissement réciproque » des deux formes du rite romain et estimait, en transformant un indult en plein droit, « parvenir à une réconciliation interne au sein de l’Église ».</p><br><p>Suscitée le 16 avril 1989 par Mgr Brand, érigée en paroisse personnelle le 12 octobre 2006 par Mgr Doré, domiciliée à Saint-Louis-en-ville à Strasbourg depuis le 1er septembre 2012 par Mgr Grallet et à Saint-Joseph à Colmar depuis le par Mgr Ravel, cette paroisse a eu pendant trois décennies comme pasteurs les abbés Christian Gouyaud et Alexander Leonhardt avant que Mgr Ravel en confie la charge pastorale, pour la rentrée 2021, aux abbé Florent Molin et Montfort Gillet de la Société des Missionnaires de la Miséricorde Divine.</p><br><p>Si un paroisse « territoriale » comprend les fidèles d’une circonscription territoriale donnée, une paroisse « personnelle est déterminée « par le rite, la langue, la nationalité des fidèles d’un territoire, et encore pour tout autre motif » (can. 518). La paroisse personnelle La Croix glorieuse, en l’occurrence, a été érigée pour offrir aux fidèles catholiques de l’archidiocèse de Strasbourg qui le souhaitent de pouvoir bénéficier de l’exercice de la forme dite « extraordinaire » du rite romain et des activités pastorales qui se greffent à cette célébration.</p><br><p>Les particularités de cette réalisation au sein de la mouvance dite « traditionnelle » tiennent dans la pleine adhésion des prêtres desservants au Magistère actuel interprété selon « une herméneutique de la réforme dans la continuité de l'unique sujet-Eglise » (Benoît XVI) - et non en rupture avec la Tradition de l'Eglise -, dans la célébration de la forme extraordinaire qui prend en compte les principes essentiels de la constitution de Vatican II sur la liturgie et aussi dans la non-exclusion - en principe et en pratique - de la célébration du nouveau rite dont ils reconnaissent la valeur et la sainteté.</p><br><p>La messe dominicale en forme extraordinaire est célébrée à partir de la rentrée 2021-2022 à 9h, 10h30 et 19h à Saint-Louis en-ville à Strasbourg et à 10h30 à Saint-Joseph à Colmar.</p>"
+   "html": "<p>Depuis la rentrée 2021, la paroisse est confiée à la <strong>Société des Missionnaires de la Miséricorde Divine</strong>. Elle a eu auparavant pour pasteurs, pendant trois décennies, les abbés Christian Gouyaud et Alexander Leonhardt.</p>"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Abbé Florent Molin",
+     "texte": "Curé de la paroisse, Missionnaire de la Miséricorde Divine."
+    },
+    {
+     "icone": "croix",
+     "titre": "Abbé Montfort Gillet",
+     "texte": "Missionnaire de la Miséricorde Divine."
+    },
+    {
+     "icone": "croix",
+     "titre": "Abbé Guillaume Le Gall",
+     "texte": "Missionnaire de la Miséricorde Divine, ordonné prêtre le 31 octobre 2026."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Nos deux églises",
+   "texte": "À Strasbourg et à Colmar",
+   "ancre": "eglises"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "lieu",
+     "titre": "Saint-Louis-en-ville",
+     "texte": "11 rue Saint-Louis, Strasbourg. L’église de la paroisse depuis 2012."
+    },
+    {
+     "icone": "lieu",
+     "titre": "Saint-Joseph",
+     "texte": "À Colmar, où la paroisse célèbre aussi la messe."
+    }
+   ]
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Venir à la messe",
+   "titre": "Vous êtes les bienvenus",
+   "texte": "Tous les horaires des messes, à Strasbourg et à Colmar, sont dans l’agenda de la paroisse.",
+   "choix": [
+    {
+     "titre": "Horaires et agenda",
+     "texte": "Messes, confessions, adorations et activités.",
+     "bouton": "Voir les horaires",
+     "lien": "/horaires/"
+    },
+    {
+     "titre": "Première visite ?",
+     "texte": "Découvrir la messe selon le missel traditionnel et se faire connaître.",
+     "bouton": "Bienvenue",
+     "lien": "/premiere-visite/"
+    }
+   ]
   }
  ],
  "ancien": [

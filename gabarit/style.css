@@ -816,6 +816,7 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 .pg-n{display:block;font:800 .7rem var(--texte);letter-spacing:.1em;text-transform:uppercase;color:var(--or-f)}
 .pg-carte strong{display:block;font:600 1.28rem/1.2 var(--titre);color:var(--bordeaux);margin:.35em 0 .45em}
 .pg-carte ul{margin:0;padding:0 0 0 1.05em;font-size:.88rem;line-height:1.45;color:var(--gris-f)}
+.pg-p{margin:0;font-size:.88rem;line-height:1.45;color:var(--gris-f)}
 .pg-carte li+li{margin-top:.25em}
 .pg-carte li::marker{color:var(--or-f)}
 .pg-badge{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:999px;background:var(--bordeaux);color:#fff;font:700 .7rem var(--texte);letter-spacing:.06em;text-transform:uppercase}
@@ -825,6 +826,7 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 .pg-c.passee .pg-point{background:var(--ligne-f);border-color:var(--ligne-f)}
 .pg-fl{position:absolute;top:-64px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid var(--ligne-f);background:#fff;color:var(--bordeaux);font:600 1.6rem/1 var(--titre);cursor:pointer;box-shadow:var(--ombre);display:grid;place-items:center}
 .pg-g{right:52px}.pg-d{right:0}
+.pg-hist .pg-j{font-size:2.3rem}.pg-hist .pg-m{text-transform:none;letter-spacing:0;font-size:.82rem}
 .pg-note{margin:6px 0 0;font-size:.92rem;color:var(--gris)}
 @media (hover:none),(max-width:700px){.pg-fl{display:none}}
 .b-etapes{margin:1.4em 0}

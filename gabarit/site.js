@@ -39,10 +39,11 @@
   $$('[data-programme]').forEach((z) => {
     const auj = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
     const rail = $('.pg-rail', z), g = $('.pg-g', z), d = $('.pg-d', z), cartes = $$('.pg-c', z);
-    const proch = cartes.find((c) => c.dataset.date && c.dataset.date >= auj);
-    cartes.forEach((c) => { if (c.dataset.date && c.dataset.date < auj) c.classList.add('passee'); });
+    const hist = z.dataset.programme === 'histoire';
+    const proch = hist ? null : cartes.find((c) => c.dataset.date && c.dataset.date >= auj);
+    if (!hist) cartes.forEach((c) => { if (c.dataset.date && c.dataset.date < auj) c.classList.add('passee'); });
     if (proch) { proch.classList.add('prochaine'); $('.pg-badge', proch).hidden = false; }
-    const cible = proch || (cartes.length && cartes.every((c) => c.classList.contains('passee')) ? cartes[cartes.length - 1] : null);
+    const cible = proch || (!hist && cartes.length && cartes.every((c) => c.classList.contains('passee')) ? cartes[cartes.length - 1] : null);
     if (cible) rail.scrollLeft = Math.max(0, cible.offsetLeft - rail.offsetLeft - (cible.previousElementSibling ? cible.offsetWidth * 0.35 : 0));
     const maj = () => { g.hidden = rail.scrollLeft < 8; d.hidden = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8; };
     g.addEventListener('click', () => rail.scrollBy({ left: -rail.clientWidth * 0.8, behavior: 'smooth' }));
