@@ -90,6 +90,17 @@ for (const [slug, p] of Object.entries(SIMPLES)) {
   index.push({ t: p.titre, u: `/${slug}/`, r: rubTitre(p.rubrique), x: resume(texteBrut(p.corps), 170), c: texteBrut(p.corps) });
 }
 
+// ---------- audios : /audios/ et une page par série ----------
+if (!pages.audios) {
+  rendre('/audios/', () => R.pageAudios(ctx));
+  index.push({ t: 'Audios', u: '/audios/', r: rubTitre('paroisse'), x: 'Podcasts, contes et enseignements de la paroisse à écouter.', c: 'audios podcasts contes ecouter ' + R.seriesVisibles(ctx).map((x) => x.titre).join(' ') });
+  for (const x of R.seriesVisibles(ctx)) {
+    rendre(R.adresseSerie(x), () => R.pageSerieAudio(x, ctx));
+    const t = [x.description].concat(R.episodesVisibles(x).map((e) => e.titre + ' ' + (e.description || ''))).filter(Boolean).join(' ');
+    index.push({ t: x.titre, u: R.adresseSerie(x), r: 'Audios', x: resume(x.description || t, 170), c: x.titre + ' ' + t });
+  }
+}
+
 // ---------- rubriques ----------
 for (const r of site.menu) if (!pages[r.lien.replace(/\//g, '')]) rendre(r.lien, () => R.pageRubrique(r, ctx));
 

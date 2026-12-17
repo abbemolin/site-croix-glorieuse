@@ -238,6 +238,8 @@
     $$('[data-sons]').forEach((bloc) => {
       if (bloc.dataset.lie) return; bloc.dataset.lie = '1';
       bloc.addEventListener('click', (e) => {
+        const part = e.target.closest('.au-partager');
+        if (part) { partager(part); return; }
         const b = e.target.closest('[data-i]');
         if (b) { lancer(pistesDe(bloc), +b.dataset.i); return; }
         const plus = e.target.closest('.au-plus');
@@ -246,6 +248,29 @@
     });
     majBlocs();
   }
+
+  // ---------- partage d'un épisode, lien direct vers un épisode (#e-…) ----------
+  async function partager(b) {
+    const url = b.dataset.url, titre = b.dataset.titre;
+    if (navigator.share) { try { await navigator.share({ title: titre, text: titre + ' — La Croix glorieuse', url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { /* presse-papiers refusé */ }
+    if (!ok) { window.prompt('Lien de l\'épisode à copier :', url); return; }
+    const bulle = document.createElement('span'); bulle.className = 'au-copie'; bulle.setAttribute('role', 'status'); bulle.textContent = 'Lien copié';
+    b.after(bulle); setTimeout(() => bulle.remove(), 2200);
+  }
+  function viserEpisode() {
+    const m = location.hash.match(/^#e-([\w-]+)$/); if (!m) return;
+    const li = document.getElementById('e-' + m[1]); if (!li) return;
+    li.hidden = false; li.classList.add('au-vise');
+    setTimeout(() => li.scrollIntoView({ block: 'center' }), 50);
+    // l'épisode partagé est prêt dans le lecteur (le navigateur demande un clic pour lancer le son)
+    if (!piste()) {
+      const bloc = li.closest('[data-sons]'), b = li.querySelector('[data-i]');
+      if (bloc && b) { file = pistesDe(bloc); charger(+b.dataset.i, { jouer: false }); }
+    }
+  }
+  W_ADD('hashchange', viserEpisode);
 
   // ---------- navigation sans coupure ----------
   let pageCourante = location.pathname + location.search, dejaDoux = false;
@@ -319,7 +344,7 @@
     if (h) h.scrollIntoView(); else scrollTo(0, y || 0);
     const main = $('#contenu');
     if (main && pousser) { main.setAttribute('tabindex', '-1'); main.focus({ preventScroll: true }); }
-    lierBlocs();
+    lierBlocs(); viserEpisode();
   }
 
   // ---------- démarrage ----------
@@ -331,7 +356,7 @@
       charger(g.n, { jouer: false, depuis: g.t });
       if (g.lit) son.play().catch(() => majEtat());   // souvent refusé par le navigateur : le lecteur attend un clic
     }
-    lierBlocs();
+    lierBlocs(); viserEpisode();
     W_ADD('resize', () => { if (!barre.hidden) document.documentElement.style.setProperty('--h-lecteur', barre.offsetHeight + 'px'); });
   };
   if (document.readyState === 'loading') D_ADD('DOMContentLoaded', demarrer); else demarrer();

@@ -180,6 +180,40 @@ export function episodesVisibles(serie, maintenant = new Date()) {
   const l = (serie.episodes || []).map((e, n) => ({ ...e, n: n + 1 })).filter((e) => e.src && !e.masque && (!e.date || e.date <= auj));
   return serie.ordre === 'recent' ? l.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || b.n - a.n) : l;
 }
+export const adresseSerie = (serie) => `/audios/${serie.id}/`;
+export const adresseEpisode = (serie, e) => adresseSerie(serie) + '#e-' + e.id;
+const urlAbs = (ctx, img) => (img ? (/^https?:/.test(img) ? img : (ctx.site.url || '') + img) : '');
+/** Séries qui ont au moins un épisode visible. */
+export const seriesVisibles = (ctx) => ((ctx.sons || {}).series || []).filter((s) => episodesVisibles(s).length);
+
+// ---------- page /audios/ : derniers épisodes parus, puis une carte par série ----------
+export function pageAudios(ctx) {
+  const series = seriesVisibles(ctx);
+  ctx.titrePage = 'Audios';
+  const derniers = series.flatMap((s) => episodesVisibles(s).map((e) => ({ s, e }))).filter((x) => x.e.date)
+    .sort((a, b) => String(b.e.date).localeCompare(String(a.e.date)) || b.e.n - a.e.n).slice(0, 5);
+  const IC = '<svg class="au-ic-j" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="au-ic-p" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
+  const pistes = derniers.map(({ s, e }) => ({ id: e.id, t: e.titre, s: s.titre, src: e.src, d: Math.round(+e.duree || 0), img: urlAbs(ctx, s.image) }));
+  const blocDerniers = derniers.length ? `<section class="b-audio au-derniers" data-sons="${attr(JSON.stringify({ pistes }))}" aria-labelledby="t-derniers">
+<h2 id="t-derniers" class="au-h">Derniers épisodes parus</h2>
+<ol class="au-liste">${derniers.map(({ s, e }, i) => `<li class="au-ep"><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${IC}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${lien(adresseSerie(s), inl(s.titre))} · ${esc([dureeCourte(e.duree), dateLongue(e.date)].filter(Boolean).join(' · '))}</span><span class="au-prog" aria-hidden="true"><i></i></span></div><button type="button" class="au-partager" data-url="${attr((ctx.site.url || '') + adresseEpisode(s, e))}" data-titre="${attr(e.titre)}" aria-label="Partager « ${attr(e.titre)} »" title="Partager"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></li>`).join('')}</ol></section>` : '';
+  const cartes = series.length ? `<h2 class="au-h">Les séries</h2><div class="au-series">${series.map((s) => {
+    const n = episodesVisibles(s).length;
+    return lien(adresseSerie(s), `${s.image ? image(s.image, '', { cls: 'au-s-img' }) : '<span class="au-s-img au-s-vide" aria-hidden="true">✠</span>'}<span class="au-s-corps"><span class="au-sur">${n} épisode${n > 1 ? 's' : ''}</span><strong>${inl(s.titre)}</strong>${s.description ? `<span class="au-s-desc">${inl(s.description)}</span>` : ''}</span>`, 'au-serie');
+  }).join('')}</div>` : '<p class="ev-info">Les premiers enregistrements arrivent bientôt.</p>';
+  const corps = `<div class="conteneur etroit">${filAriane(ctx.site, 'paroisse', 'Audios')}<h1>Audios</h1><p class="chapeau">Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.</p>${blocDerniers}${cartes}</div>`;
+  return gabarit({ site: ctx.site, titre: 'Audios', description: 'Podcasts, contes et enseignements de la paroisse La Croix glorieuse à écouter en ligne.', chemin: ctx.chemin, corps, actif: 'paroisse' });
+}
+
+// ---------- page d'une série : /audios/<série>/ ----------
+export function pageSerieAudio(serie, ctx) {
+  ctx.titrePage = serie.titre;
+  const r = ctx.site.menu.find((m) => m.id === 'paroisse');
+  const ariane = `<nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a>${r ? ` › ${lien(r.lien, inl(r.titre))}` : ''} › <a href="/audios/">Audios</a> › <span aria-current="page">${inl(serie.titre)}</span></nav>`;
+  const corps = `<div class="conteneur etroit">${ariane}<h1>${inl(serie.titre)}</h1>${audio({ type: 'audio', serie: serie.id, titre: '', nombre: 1000 }, ctx)}<p><a class="btn" href="/audios/">Toutes les séries</a></p></div>`;
+  return gabarit({ site: ctx.site, titre: serie.titre, description: serie.description || `${serie.titre} : épisodes à écouter — ${ctx.site.nom}`, chemin: ctx.chemin, corps, actif: 'paroisse', image: serie.image });
+}
+
 function audio(b, ctx) {
   const serie = ((ctx.sons || {}).series || []).find((x) => x.id === b.serie);
   if (!serie) return '';
@@ -187,19 +221,21 @@ function audio(b, ctx) {
   const liste = b.episode ? tous.filter((e) => e.id === b.episode) : tous;
   if (!liste.length) return '';
   const img = b.image || serie.image || '';
-  const piste = (e) => ({ id: e.id, t: e.titre, s: serie.titre, src: e.src, d: Math.round(+e.duree || 0), img: img ? (/^https?:/.test(img) ? img : (ctx.site.url || '') + img) : '' });
+  const piste = (e) => ({ id: e.id, t: e.titre, s: serie.titre, src: e.src, d: Math.round(+e.duree || 0), img: urlAbs(ctx, img) });
   const donnees = attr(JSON.stringify({ serie: serie.id, pistes: liste.map(piste) }));
   const meta = (e) => [num && !b.episode ? 'Épisode ' + e.n : '', dureeCourte(e.duree), e.date && !num ? dateLongue(e.date) : ''].filter(Boolean).join(' · ');
   const ic = '<svg class="au-ic-j" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="au-ic-p" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
+  const IC_PART = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>';
+  const partager = (e) => `<button type="button" class="au-partager" data-url="${attr((ctx.site.url || '') + adresseEpisode(serie, e))}" data-titre="${attr(e.titre)}" aria-label="Partager « ${attr(e.titre)} »" title="Partager">${IC_PART}</button>`;
   const secours = `<noscript>${liste.map((e) => `<p><a href="${attr(e.src)}">${inl(e.titre)}</a></p>`).join('')}</noscript>`;
   if (liste.length === 1) {
     const e = liste[0];
-    return `<div class="b-audio au-seul" data-sons="${donnees}"><button type="button" class="au-jouer au-grand" data-i="0" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button>${img ? image(img, '', { cls: 'au-img' }) : ''}<div class="au-ep-t"><span class="au-sur">${inl(serie.titre)}</span><strong>${inl(b.titre || e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div>${secours}</div>`;
+    return `<div class="b-audio au-seul" id="e-${attr(e.id)}" data-sons="${donnees}"><button type="button" class="au-jouer au-grand" data-i="0" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button>${img ? image(img, '', { cls: 'au-img' }) : ''}<div class="au-ep-t"><span class="au-sur">${inl(serie.titre)}</span><strong>${inl(b.titre || e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div>${partager(e)}${secours}</div>`;
   }
   const max = Math.max(1, +b.nombre || 10), Tag = b.titre === '' ? '' : 'h2';
   return `<section class="b-audio" data-sons="${donnees}" aria-label="${attr(b.titre || serie.titre)}">
 <div class="au-tete">${img ? image(img, '', { cls: 'au-img' }) : ''}<div class="au-info"><span class="au-sur">${num ? 'Série' : 'Podcast'} · ${liste.length} épisode${liste.length > 1 ? 's' : ''}</span>${Tag ? `<h2 class="au-titre">${inl(b.titre || serie.titre)}</h2>` : ''}${serie.description ? `<p class="au-desc">${inl(serie.description)}</p>` : ''}<button type="button" class="btn btn-plein au-lancer" data-i="0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span>${num ? 'Écouter depuis le début' : 'Écouter le dernier épisode'}</span></button></div></div>
-<ol class="au-liste">${liste.map((e, i) => `<li class="au-ep"${i >= max ? ' hidden' : ''}><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div></li>`).join('')}</ol>
+<ol class="au-liste">${liste.map((e, i) => `<li class="au-ep" id="e-${attr(e.id)}"${i >= max ? ' hidden' : ''}><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div>${partager(e)}</li>`).join('')}</ol>
 ${liste.length > max ? `<button type="button" class="btn au-plus">${liste.length - max === 1 ? 'Afficher l\'autre épisode' : `Afficher les ${liste.length - max} autres épisodes`}</button>` : ''}${secours}
 </section>`;
 }
