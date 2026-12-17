@@ -35,7 +35,17 @@
    "icone": "eau",
    "titre": "Demander un baptême",
    "texte": "Enfant ou adulte · formulaire en ligne",
-   "lien": "/bapteme/"
+   "lien": "/bapteme/",
+   "choix": [
+    {
+     "texte": "Enfant",
+     "lien": "/bapteme/"
+    },
+    {
+     "texte": "Adulte",
+     "lien": "/bapteme-adulte/"
+    }
+   ]
   },
   {
    "icone": "textes",

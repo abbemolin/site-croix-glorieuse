@@ -511,6 +511,15 @@ export function sectionsAccueil(A) {
   const B = { ...ACCUEIL_DEFAUT.blocs, ...(A.blocs || {}) }, z = (k) => (B[k] && B[k].length ? [{ type: 'blocs', blocs: B[k] }] : []);
   return [...z('haut'), { type: 'actions' }, { type: 'annonces' }, ...z('apresActions'), { type: 'avenir' }, { type: 'visite' }, ...z('apresVisite'), { type: 'actualites' }, ...z('apresActualites'), { type: 'lettre' }];
 }
+/** Carte d'action. Avec 2 ou 3 « choix » (texte + lien), la carte ne mène nulle part elle-même :
+ *  au survol (ordinateur) ou au toucher (téléphone), le sous-titre laisse place aux choix. */
+export const choixAction = (a) => (Array.isArray(a.choix) ? a.choix : []).filter((c) => c && c.texte && c.lien).slice(0, 3);
+function carteAction(a, cle) {
+  const ic = `<span class="t-ic">${icone(a.icone || 'croix', 24)}</span>`, fl = icone('fleche', 20, 'class="t-fl"'), ch = choixAction(a);
+  if (ch.length < 2) return lien(a.lien, `${ic}<span class="t-txt"><strong>${inl(a.titre)}</strong><span>${inl(a.texte || '')}</span></span>${fl}`, 'tache');
+  const idc = 'tc-' + cle;
+  return `<div class="tache t-choix">${ic}<span class="t-txt"><strong>${inl(a.titre)}</strong><span class="t-pile"><span class="t-sous">${inl(a.texte || '')}</span><span class="t-opts" id="${idc}">${ch.map((c) => lien(c.lien, `${inl(c.texte)} ${icone('fleche', 14)}`, 't-opt')).join('')}</span></span></span>${fl}<button type="button" class="t-ouvrir" aria-expanded="false" aria-controls="${idc}"><span class="vh">${inl(a.titre)} : afficher les choix</span></button></div>`;
+}
 const titreLigne = (id, titre, lienUrl, lienTexte) => `<div class="titre-ligne">${titre ? `<h2 id="${id}">${inl(titre)}</h2>` : '<span></span>'}${lienTexte ? lien(lienUrl, inl(lienTexte)) : ''}</div>`;
 function sectionAccueil(x, A, ctx, n) {
   const { site } = ctx, d = SECTIONS_ACCUEIL[x.type] || {}, S = { ...d, ...x }, id = 't-' + x.type + (n ? '-' + n : '');
@@ -519,7 +528,7 @@ function sectionAccueil(x, A, ctx, n) {
       const actions = x.actions || A.actions || [];
       return `<section class="conteneur bloc-accueil"${S.titre ? ` aria-labelledby="${id}"` : ''}>
 ${S.titre ? `<h2 id="${id}">${inl(S.titre)}</h2>` : ''}
-<div class="taches">${actions.map((a) => lien(a.lien, `<span class="t-ic">${icone(a.icone || 'croix', 24)}</span><span class="t-txt"><strong>${inl(a.titre)}</strong><span>${inl(a.texte || '')}</span></span>${icone('fleche', 20, 'class="t-fl"')}`, 'tache')).join('')}</div>
+<div class="taches">${actions.map((a, i) => carteAction(a, id + '-' + i)).join('')}</div>
 </section>`;
     }
     case 'annonces':

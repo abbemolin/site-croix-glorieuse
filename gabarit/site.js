@@ -26,6 +26,15 @@
   addEventListener('resize', () => { if (bureau() && menu.classList.contains('ouvert')) basculer(false); });
   document.documentElement.style.setProperty('--haut-entete', entete.offsetHeight + 'px');
 
+  /* ---------- cartes d'action à plusieurs choix (ex. baptême enfant / adulte) ---------- */
+  const fermerChoix = (sauf) => $$('.t-choix.ouvert').forEach((c) => { if (c !== sauf) { c.classList.remove('ouvert'); $('.t-ouvrir', c).setAttribute('aria-expanded', 'false'); } });
+  $$('.t-choix').forEach((c) => {
+    const b = $('.t-ouvrir', c);
+    b.addEventListener('click', () => { const o = !c.classList.contains('ouvert'); fermerChoix(c); c.classList.toggle('ouvert', o); b.setAttribute('aria-expanded', o); });
+  });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.t-choix')) fermerChoix(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fermerChoix(); });
+
   /* ---------- bandeau d'avis et fenêtre d'accueil (selon leurs dates) ---------- */
   const dansLesDates = (el) => { const n = Date.now(), d = el.dataset.debut, f = el.dataset.fin; return (!d || new Date(d) <= n) && (!f || new Date(f) > n); };
   const bd = $('[data-bandeau]'); if (bd && bd.textContent.trim() && dansLesDates(bd)) bd.hidden = false;
