@@ -1,37 +1,249 @@
 {
- "titre": "Misericordiae",
+ "titre": "Misericordiæ",
  "rubrique": "former",
- "description": "",
+ "description": "Misericordiæ, mouvement de laïcs missionnaires en lien avec les Missionnaires de la Miséricorde : chaque semaine, en équipe, louange, adoration, formation, lectio divina et évangélisation.",
  "blocs": [
   {
-   "type": "prochaines",
-   "titre": "Prochaines dates",
-   "motifs": [
-    "misericordia\\b"
+   "type": "entete",
+   "surtitre": "Se former · Mouvement missionnaire",
+   "titre": "Misericordiæ",
+   "citation": "Ce n’est pas vous qui m’avez choisi, mais c’est moi qui vous ai choisis et vous ai établis pour que vous alliez et portiez du fruit.",
+   "reference": "Jean 15, 16",
+   "texte": "Un mouvement de laïcs qui placent au cœur de leur vie l’Eucharistie, l’évangélisation et la dévotion à la Miséricorde divine. Une soif commune : devenir saints et annoncer l’amour du Christ.",
+   "boutons": [
+    {
+     "texte": "Nous rejoindre",
+     "lien": "https://misericordiae.fr/contact/"
+    },
+    {
+     "texte": "Comment ça marche ?",
+     "lien": "#semaine"
+    }
    ],
-   "recherche": "Misericordiae"
+   "image": "/images/misericordiae-1.webp",
+   "alt": "Misericordiæ à la paroisse La Croix glorieuse"
   },
   {
-   "type": "image",
-   "src": "/images/misericordiae-1.webp",
-   "alt": ""
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "1",
+     "texte": "rencontre par semaine"
+    },
+    {
+     "valeur": "10 à 15",
+     "texte": "personnes par équipe"
+    },
+    {
+     "valeur": "11",
+     "texte": "villes en France"
+    },
+    {
+     "valeur": "1 an",
+     "texte": "d’engagement, renouvelable"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Qui sommes-nous",
+   "texte": "Des amis en chemin vers la sainteté",
+   "ancre": "qui"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Misericordiæ est un mouvement catholique de missionnaires engagés</strong>, en lien avec les Missionnaires de la Miséricorde. Il est ouvert à tous ceux qui veulent annoncer le Christ, et accueille aussi les catéchumènes et toute personne qui s’intéresse à la foi chrétienne.</p><p>Ses membres s’entraident sur le chemin de la sainteté par une vie fraternelle forte, au sein de petites équipes. Chaque équipe a un responsable, un adjoint et un noyau d’engagés qui la rendent vraiment accueillante, donc missionnaire.</p>"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "L’Eucharistie",
+     "texte": "Faire de l’adoration eucharistique le soleil de sa vie, et vivre des sacrements."
+    },
+    {
+     "icone": "gens",
+     "titre": "L’évangélisation",
+     "texte": "Annoncer l’amour du Christ à ses proches et à ceux que l’on rencontre dans la rue."
+    },
+    {
+     "icone": "coeur",
+     "titre": "La Miséricorde divine",
+     "texte": "Une dizaine de la miséricorde chaque jour, en communion avec tout le mouvement."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Chaque semaine",
+   "texte": "Une soirée en équipe",
+   "ancre": "semaine"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Temps",
+   "items": [
+    {
+     "titre": "Louange",
+     "texte": "pour commencer la soirée dans la prière"
+    },
+    {
+     "titre": "Activité",
+     "texte": "qui change d’une semaine à l’autre"
+    },
+    {
+     "titre": "Dîner",
+     "texte": "en équipe, et action de grâce"
+    }
+   ]
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "priere",
+     "titre": "Adoration",
+     "texte": "Un prêtre expose le Saint-Sacrement ; ceux qui ont le don de la musique animent les chants."
+    },
+    {
+     "icone": "textes",
+     "titre": "Formation",
+     "texte": "Un thème par an, approfondi en une dizaine d’enseignements donnés par un prêtre ou un laïc."
+    },
+    {
+     "icone": "livre",
+     "titre": "Lectio divina",
+     "texte": "Méditer ensemble des passages de la Bible liés au thème de l’année."
+    },
+    {
+     "icone": "main",
+     "titre": "Mission",
+     "texte": "Après un temps d’exhortation, on part deux par deux annoncer l’Évangile dans la rue, puis on relit ensemble."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · L’engagement",
+   "texte": "Se mettre résolument à la suite du Seigneur",
+   "ancre": "engagement"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Misericordiæ est un mouvement missionnaire : <strong>tous sont les bienvenus à la rencontre de la semaine</strong>. C’est aussi un mouvement d’engagés, et l’engagement est proposé au bout d’un an.</p><p>Il dure un an et pousse à la régularité dans la prière, les sacrements et la vie d’équipe. Il est pris au cours d’une veillée de prière, en présence d’un Missionnaire de la Miséricorde et de l’aîné de l’équipe, si possible pendant le camp Spes ou à la rentrée. Le nouvel engagé ne choisit pas son équipe : il l’accueille comme un don de la Providence.</p><p><strong>Il ne faut pas attendre d’être sûr de pouvoir le tenir : il suffit de vouloir y tendre</strong>, petit à petit. Celui qui veut le tenir mais en est ponctuellement empêché par son devoir d’état reste le bienvenu.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "chiffre",
+       "valeur": "1 an",
+       "texte": "de prière quotidienne, d’adoration chaque semaine et de confession chaque mois, en équipe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "questions": [
+    {
+     "q": "Lire le texte de l’engagement",
+     "r": "<p><em>Moi, N., je prends solennellement l’engagement devant Dieu :</em></p><ul><li>de prier chaque jour au moins dix minutes et de réciter tous les jours une dizaine de la miséricorde en communion avec mes frères et sœurs de Misericordiæ ;</li><li>de me rendre à une adoration eucharistique chaque semaine ;</li><li>de me confesser une fois par mois, de solliciter l’accompagnement spirituel régulier d’un prêtre ;</li><li>de participer activement et régulièrement aux activités de Misericordiæ, notamment à la réunion hebdomadaire ;</li><li>de vivre dans la chasteté selon mon état de vie.</li></ul><p><em>Connaissant ma faiblesse, j’invoque Votre infinie Miséricorde pour vivre cet engagement pour un an au sein de Misericordiæ. Aidez-moi à être fidèle, aidez-moi à faire de l’adoration eucharistique le soleil de ma vie, aidez-moi à être un apôtre de la Miséricorde pour les pécheurs, ceux qui ne Vous connaissent pas et particulièrement pour les musulmans. Amen.</em></p>"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Les temps forts",
+   "texte": "Au-delà de l’équipe",
+   "ancre": "temps-forts"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "etoile",
+     "titre": "Week-end Miséricorde et Mission",
+     "texte": "Formation, prière et mission d’évangélisation, chaque année dans plusieurs villes, dont Strasbourg."
+    },
+    {
+     "icone": "gens",
+     "titre": "Week-end des engagés",
+     "texte": "Le rassemblement annuel de tous les engagés du mouvement."
+    },
+    {
+     "icone": "lieu",
+     "titre": "Camp Spes",
+     "texte": "Le camp d’été des étudiants et jeunes professionnels."
+    },
+    {
+     "icone": "maison",
+     "titre": "Camp Caritas",
+     "texte": "Le camp d’été des célibataires de plus de 25 ans et des familles."
+    }
+   ]
   },
   {
    "type": "boutons",
    "boutons": [
     {
-     "texte": "Contactez le responsable (Aleksander)",
-     "lien": "tel:0768719978"
+     "texte": "Dates et inscriptions sur misericordiae.fr",
+     "lien": "https://misericordiae.fr/"
     }
    ]
   },
   {
-   "type": "texte",
-   "html": "<h3><strong>Misericordia, au service de la sainteté</strong></h3><p>Misericordia est un mouvement national (Angers, Lyon, Marseille, Paris, Strasbourg et Toulon) ouvert à tous, en lien avec les Missionnaires de la Miséricorde, dont le but est l'entraide sur le chemin de la sainteté par une vie fraternelle forte au sein de petites équipes.</p><p>Chaque semaine, après un temps de prière, sont proposés alternativement une formation profonde, une lectio divina, un temps de mission, un temps de louange et d’adoration. Les équipes sont portées par un noyau dont les membres s'engagent à une vie intérieure exigeante.</p><h3><strong>Misericordia, un mouvement missionnaire qui pousse à s'engager</strong></h3><p>Les activités de Misericordia consistent en une réunion hebdomadaire en équipe, un week-end trimestriel pour les engagés et le camp Spes.<br>Misericordia est un mouvement missionnaire, tous sont donc les bienvenus à la réunion hebdomadaire.</p><p>Cependant Miséricordia se veut aussi un mouvement d'engagés – ce sont d'ailleurs les engagés qui permettent à l'équipe d'être vraiment accueillante, donc missionnaire – aussi, l'engagement est demandé au bout d'un an.</p><p>Les membres de Misericordia cherchent en outre à accomplir régulièrement une œuvre de miséricorde spirituelle ou matérielle, en particulier une évangélisation (même toute simple).</p><p>L'engagement dure un an et son but est de pousser à la régularité dans la prière, dans les sacrements et dans les rencontres au sein de son groupe Misericordia.</p><p>Il est pris au cours d'une veillée de prière en présence d'un Missionnaire de la Miséricorde et de l'aîné de l'équipe, si possible pendant le camp Spes ou à la rentrée, en présence de tous les engagés.</p><p>Le nouvel engagé ne choisit pas l'équipe dans laquelle il sera envoyé : il accueille comme un don de la Providence l'équipe qui lui sera attribuée. \"Ce n'est pas vous qui m'avez choisi, mais c'est moi qui vous ai choisis et vous ai établis pour que vous alliez et portiez du fruit et que votre fruit demeure, afin que tout ce que vous demanderez au Père en mon nom, il vous le donne\". (Jn 15, 16)</p><h3><strong>L'esprit de l'engagement</strong></h3><p>Le but de l'engagement est de nous mettre résolument à la suite du Seigneur, par des efforts concrets qui rythment notre vie quotidienne et soudent la fraternité. Pour prendre l'engagement, il ne faut pas attendre d'avoir vérifié qu'on était capable de le tenir, il faut seulement vouloir le tenir, désirer y tendre, petit à petit.</p><p>La crainte d'être empêché de tenir son engagement à cause de son devoir d'état (recherche d'emploi, horaires irréguliers, etc.) ne doit pas nous freiner dans notre désir de nous engager. Celui qui veut tenir l'engagement mais ne le peut (ponctuellement) pour des raisons supérieures indépendantes de sa volonté est le bienvenu à Miséricordia !</p><h3>Les dates à retenir :</h3><ul><li>Rencontre hebdomadaire le mardi à Saint Louis après la messe (19h15)</li><li>Week-end Miséricorde et Mission à Strasbourg les 24 et 25 février 2024</li><li>Week-end engagés (lieu non encore défini)</li><li><a href=\"https://misericordedivine.fr/activites/camp-spes/\">Camp Spes du 17 au 26 août</a> (version courte du 21 au 26) à Toulon.</li></ul>"
+   "type": "intertitre",
+   "surtitre": "5 · Témoignages",
+   "texte": "Ils en parlent",
+   "ancre": "temoignages"
   },
   {
-   "type": "texte",
-   "html": "<ul><li><p>Texte de l'engagement</p><p>Moi, N., je prends solennellement l’engagement devant Dieu :</p><br><p>- de prier chaque jour au moins dix minutes et de réciter tous les jours une dizaine de la miséricorde en communion avec mes frères et sœurs de Misericordia,</p><br><p>- de me rendre à une adoration eucharistique chaque semaine,</p><br><p>- de me confesser une fois par mois, de solliciter l’accompagnement spirituel régulier d’un prêtre,</p><br><p>- de participer activement et régulièrement aux activités de Misericordia, notamment à la réunion hebdomadaire,</p><br><p>- de vivre dans la chasteté selon mon état de vie.</p><br><p>Connaissant ma faiblesse, j'invoque Votre infinie Miséricorde pour vivre cet engagement pour un an au sein de Misericordia. Aidez-moi à être fidèle, aidez-moi à faire de l'adoration eucharistique le soleil de ma vie, aidez-moi à être un apôtre de la Miséricorde pour les pécheurs, ceux qui ne Vous connaissent pas et particulièrement pour les musulmans.</p><br><p>Amen.</p></li><li><p>Témoignage de Camille</p><p>Si j’ai choisi de rester une deuxième année au sein de Miséricordia c’est parce que nous y nourrissons un désir de sainteté avec d’autres jeunes, parfois même sans nous en rendre compte. Et cela est source de joie ! A chaque rencontre, le Seigneur nous invite à grandir dans son Amour au contact de nos frères et sœurs. Misericodia c’est encore un flambeau qui éclaire notre quotidien. Il nous rappelle que nous ne sommes pas seuls à vouloir vivre de la Foi mais aussi, que nous sommes appelés à partager la joie d’être chrétien et à faire croitre cette fraternité en Christ.</p><br><br></li><li><p>Témoignage de Benoit</p><p>Le vendredi 22 février au soir, j'ai rejoint Marseille avec plus d'une centaine de jeunes pour participer au week-end Miséricorde et Mission. Je savais que j'y retrouverais, comme l'année dernière, des temps de formation et d'action, parachevant mon année d'engagé au sein du mouvement Misericordia, organisateur avec la communauté des missionnaires de ce week-end.</p><br><p>Les enseignements quotidiens portaient sur les fins dernières. Ces formations m'ont permis d'approfondir ce point essentiel de notre foi, de trouver des réponses à des questions que moi-même ou d'autres se posaient. Par exemple, grâce à l'enseignement sur l'enfer j'ai pu comprendre la compatibilité entre la Miséricorde et l'existence de ce lieu de damnation, bien qu'elle puisse sembler paradoxale de prime abord.</p><br><p>Lors de la mission évangélisation du samedi après-midi sur le vieux port de Marseille, j'ai fait une belle rencontre. Celle d'une musulmane qui a été particulièrement touchée par la Vierge Marie. Après un temps de discussions, elle est partie. Mais avant de s'en aller, elle s'est confiée à nos prières. Même s'il n'est pas toujours facile d'aborder les gens dans la rue, c'est toujours une joie pour moi de témoigner ainsi du Christ. On sent bien alors que c'est en allant vers les autres et en leur donnant, que l'on reçoit.</p><br><p>À ces deux piliers essentiels, s'ajoute évidemment la messe quotidienne, le meilleur témoignage que l'on puisse rendre à Dieu. Nous avons aussi eu une soirée de louange et d'adoration. J'aime particulièrement cette dernière. Elle aide à la simplicité du coeur.</p></li></ul>"
+   "type": "citation",
+   "texte": "Nous y nourrissons un désir de sainteté avec d’autres jeunes, parfois même sans nous en rendre compte. Et cela est source de joie ! À chaque rencontre, le Seigneur nous invite à grandir dans son amour au contact de nos frères et sœurs.",
+   "auteur": "Camille, engagée pour une deuxième année"
+  },
+  {
+   "type": "citation",
+   "texte": "Même s’il n’est pas toujours facile d’aborder les gens dans la rue, c’est toujours une joie de témoigner ainsi du Christ. C’est en allant vers les autres et en leur donnant que l’on reçoit.",
+   "auteur": "Benoît, après le week-end Miséricorde et Mission"
+  },
+  {
+   "type": "prochaines",
+   "titre": "Prochaines dates à Strasbourg",
+   "motifs": [
+    "misericordia"
+   ],
+   "recherche": "Misericordiae"
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Venez voir, tout simplement",
+   "texte": "Tous sont les bienvenus à la rencontre de la semaine, sans engagement préalable.",
+   "choix": [
+    {
+     "titre": "Rejoindre une équipe",
+     "texte": "Écrivez au mouvement : on vous mettra en lien avec l’équipe de Strasbourg.",
+     "bouton": "Nous contacter",
+     "lien": "https://misericordiae.fr/contact/"
+    },
+    {
+     "titre": "Découvrir le mouvement",
+     "texte": "Ressources, événements et camps d’été sur le site national.",
+     "bouton": "misericordiae.fr",
+     "lien": "https://misericordiae.fr/"
+    }
+   ]
   }
  ],
  "ancien": [
