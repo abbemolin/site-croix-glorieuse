@@ -131,6 +131,7 @@ copier('statique', 'statique');
 fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/liturgie.js'), path.join(SORTIE, 'statique/liturgie.js'));
+fs.copyFileSync(path.join(RACINE, 'gabarit/quarante.js'), path.join(SORTIE, 'statique/quarante.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/rendu.mjs'), path.join(SORTIE, 'statique/rendu.mjs'));
 
 // ---------- paquet de contenu pour l'éditeur (tuile « Site » du secrétariat) ----------

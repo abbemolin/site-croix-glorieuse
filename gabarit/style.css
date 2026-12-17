@@ -864,3 +864,48 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
   .tx-corps.tx-office .v>.la{hyphens:none;-webkit-hyphens:none}
 }
 .h-seul .h-int{grid-template-columns:minmax(0,760px)}
+
+/* ===== Les 40 Heures : inscriptions à l'adoration ===== */
+.b-quarante{margin:2em 0}
+.qh-carte{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:24px 26px;box-shadow:var(--ombre);margin:0 0 24px}
+.qh-carte h2,.qh-form h2{margin:0 0 .25em;font-size:clamp(1.6rem,1.4rem + .9vw,2.05rem)}
+.qh-carte p:last-child{margin-bottom:0}
+.qh-complet{background:var(--sable);border-color:var(--ligne-f);outline:0}
+.qh-carte ul,.qh-choisies{list-style:none;margin:0 0 1em;padding:0}
+.qh-carte li,.qh-choisies li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:.55em 0;border-top:1px solid var(--ligne);font-weight:600}
+.qh-carte li:first-child,.qh-choisies li:first-child{border-top:0}
+.qh-carte li>span:first-child::first-letter,.qh-choisies li>span::first-letter{text-transform:uppercase}
+.qh-nom{color:var(--gris-f)}
+.qh-sur{display:flex;gap:8px;flex-wrap:wrap}
+.qh-note{font-size:.9rem;color:var(--gris)}
+.qh-ps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1em}
+.qh-p,.qh-plus{min-height:44px;padding:.4em 1em;border-radius:999px;border:1.5px solid var(--bordeaux);background:#fff;color:var(--bordeaux);font:700 .93rem/1.2 var(--texte);cursor:pointer}
+.qh-p::first-letter{text-transform:uppercase}
+.qh-p:hover{background:var(--bordeaux);color:#fff}
+.qh-plus{border-color:transparent;background:none;text-decoration:underline;text-underline-offset:.2em}
+.qh-lien{min-height:44px;padding:0;border:0;background:none;color:var(--bordeaux);font:600 .93rem/1.3 var(--texte);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.qh-mesure{margin-top:1.2em}
+.qh-mesure p{margin:.45em 0 0;font-size:.92rem;color:var(--gris-f)}
+.qh-barre{height:8px;border-radius:99px;background:var(--ligne);overflow:hidden}
+.qh-barre i{display:block;height:100%;border-radius:99px;background:var(--bordeaux)}
+.qh-t{margin:1.4em 0 0}
+.qh-jour h3{margin:1.1em 0 .6em}
+.qh-jour h3::first-letter{text-transform:uppercase}
+.qh-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:10px}
+.qh-h{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:70px;padding:12px 14px;border:1.5px solid var(--ligne-f);border-radius:12px;background:#fff;color:var(--encre);font:400 .86rem/1.35 var(--texte);text-align:left;cursor:pointer}
+.qh-h b{font-size:1.03rem}
+.qh-h:not(:disabled):hover{border-color:var(--bordeaux)}
+.qh-vide{border-color:var(--bordeaux)}
+.qh-vide span{color:var(--bordeaux);font-weight:700}
+.qh-pleine{background:var(--doux);border-color:transparent}
+.qh-nuit b::after{content:'☾';margin-left:.45em;color:var(--or-f);font-weight:400}
+.qh-h[aria-pressed=true]{background:var(--bordeaux);border-color:var(--bordeaux);color:#fff}
+.qh-h[aria-pressed=true] span,.qh-h[aria-pressed=true] b::after{color:var(--or)}
+.qh-h:disabled{cursor:default;background:none;border-style:dashed;border-color:var(--ligne-f);color:var(--gris)}
+.qh-h:disabled span{color:inherit;font-weight:400}
+.qh-conseil{grid-column:1/-1;background:var(--sable);border-radius:14px;padding:18px 20px}
+.qh-conseil p{margin-bottom:.8em}.qh-conseil .qh-ps{margin-bottom:.3em}
+.qh-form{margin-bottom:24px}
+.qh-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px}
+.qh-bas{position:sticky;bottom:14px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:10px 12px 10px 22px;border-radius:999px;background:var(--bordeaux-f);color:#fff;font-weight:700;box-shadow:0 10px 30px rgba(36,28,30,.28)}
+@media (max-width:480px){.qh-carte,.qh-form{padding:20px 18px}.qh-g{grid-template-columns:1fr 1fr;gap:8px}.qh-h{padding:11px 12px}}
