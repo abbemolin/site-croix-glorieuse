@@ -1,0 +1,26 @@
+{
+ "titre": "Chapelets",
+ "rubrique": "prier",
+ "description": "",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": "<p>Tous les jeudis de 19h10 à 19h30, le chapelet pour la Vie est prié à l'église Saint Louis.</p><p>Tous les dimanches à 15h, le chapelet de la Miséricorde et le rosaire sont priés à l’église Saint-Louis.</p>"
+  },
+  {
+   "type": "prochaines",
+   "titre": "Prochaines dates",
+   "motifs": [
+    "rosaire",
+    "chapelet"
+   ],
+   "recherche": "chapelet"
+  }
+ ],
+ "ancien": [
+  "/chapelet",
+  "/rosaires",
+  "/chapelet-et-liturgie"
+ ],
+ "descriptionAuto": "Rosaires Tous les jeudis de 19h10 à 19h30, le chapelet pour la Vie est prié à l'église Saint Louis. Tous les dimanches à 15h, le chapelet de la Miséricorde…"
+}

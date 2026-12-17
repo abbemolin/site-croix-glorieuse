@@ -6,12 +6,13 @@
  "blocs": [
   {
    "type": "texte",
-   "html": "<blockquote><p>« Vous n’avez pas pu veiller une heure avec moi ? » (Mt 26, 40)</p></blockquote><p>Née à Milan au XVI<sup>e</sup> siècle, la prière des 40 Heures honore le temps que le Corps du Seigneur passa au tombeau. L’Église l’a placée volontiers juste avant le Carême, pour consoler le Cœur de Jésus et réparer les péchés des jours de carnaval.</p><p>Du dimanche soir au mardi soir, le Saint Sacrement est exposé à l’église Saint-Louis, de jour comme de nuit. Pour que Notre Seigneur ne reste jamais seul, nous cherchons deux adorateurs pour chaque heure. Choisissez la vôtre !</p>"
+   "html": "<blockquote><p>« Vous n’avez pas pu veiller une heure avec moi ? » (Mt 26, 40)</p></blockquote><p>Née à Milan au XVI<sup>e</sup> siècle, la prière des 40 Heures honore le temps que le Corps du Seigneur passa au tombeau. L’Église l’a placée volontiers juste avant le Mercredi des Cendres pour se préparer à rentrer dans le Carême.</p><p>Du dimanche soir au mardi soir, le Saint Sacrement est exposé à l’église Saint-Louis, de jour comme de nuit. Pour que Jésus ne reste jamais seul, nous cherchons au moins deux adorateurs pour chaque heure. Choisissez la vôtre !</p>"
   },
   {
    "type": "formulaire",
    "formulaire": "quarante_heures",
    "ancre": "heures"
   }
- ]
+ ],
+ "descriptionAuto": "« Vous n’avez pas pu veiller une heure avec moi ? » (Mt 26, 40) Née à Milan au XVI e siècle, la prière des 40 Heures honore le temps que le Corps du…"
 }
