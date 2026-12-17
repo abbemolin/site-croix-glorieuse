@@ -1,11 +1,81 @@
 {
  "titre": "Groupe saint Louis",
  "rubrique": "former",
- "description": "",
+ "description": "Le groupe saint Louis réunit les étudiants et jeunes professionnels de la paroisse deux mardis par mois, de 19 h 30 à 21 h 30 au presbytère : formation, adoration et confession.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Se former · Étudiants et jeunes pros",
+   "titre": "Groupe saint Louis",
+   "citation": "Venez à l’écart dans un lieu désert, et reposez-vous un peu.",
+   "reference": "Marc 6, 31",
+   "texte": "Deux mardis soir par mois, les étudiants et jeunes professionnels de la paroisse se retrouvent au presbytère pour se former, adorer et recevoir le pardon de Dieu.",
+   "boutons": [
+    {
+     "texte": "Rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/EOZiGW5lynS5l0lIIPQ9gK"
+    },
+    {
+     "texte": "Comment ça se passe ?",
+     "lien": "#soirees"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "2",
+     "texte": "mardis par mois"
+    },
+    {
+     "valeur": "19 h 30",
+     "texte": "jusqu’à 21 h 30"
+    },
+    {
+     "valeur": "Presbytère",
+     "texte": "2 quai Charles Frey"
+    },
+    {
+     "valeur": "Les abbés",
+     "texte": "de la paroisse animent"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Les soirées",
+   "texte": "Se former, puis adorer",
+   "ancre": "soirees"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "livre",
+     "titre": "Une soirée de formation",
+     "texte": "Un enseignement et un échange, sur un thème en lien avec celui de Misericordiæ pour l’année."
+    },
+    {
+     "icone": "priere",
+     "titre": "Une soirée d’adoration",
+     "texte": "Devant le Saint-Sacrement exposé, avec la possibilité de se confesser."
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Le groupe saint Louis est animé par les abbés de la paroisse</strong>, en lien avec Misericordiæ. Il est ouvert à tous les étudiants et jeunes professionnels qui veulent approfondir leur foi, prier et se faire des amis dans l’Église. Les informations passent par le groupe WhatsApp.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Agenda",
+   "texte": "Les prochaines soirées",
+   "ancre": "dates"
+  },
+  {
    "type": "prochaines",
-   "titre": "Prochaines dates",
+   "titre": "",
    "motifs": [
     "etudiants",
     "jeunes pro"
@@ -13,14 +83,48 @@
    "recherche": "étudiants"
   },
   {
-   "type": "texte",
-   "html": "<p><strong><strong>Les étudiants et jeunes professionnels de la paroisse se retrouvent 2 fois par mois le mardi de 19h30 à 21h30 pour une soirée de formation et une soirée d'adoration et de confession.</strong> </strong></p>"
+   "type": "intertitre",
+   "surtitre": "3 · Aller plus loin",
+   "texte": "D’autres propositions pour les jeunes",
+   "ancre": "plus-loin"
   },
   {
-   "type": "boutons",
-   "boutons": [
+   "type": "colonnes",
+   "colonnes": [
     {
-     "texte": "Pour rejoindre le groupe",
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Misericordiæ",
+       "texte": "Un mouvement missionnaire : chaque semaine en équipe, louange, adoration, formation et évangélisation.",
+       "bouton": "Découvrir Misericordiæ",
+       "lien": "/misericordiae/"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Cor Unum",
+       "texte": "Des fraternités de 8 à 10 fidèles qui se retrouvent une fois par mois pour prier, se former et servir.",
+       "bouton": "Découvrir Cor Unum",
+       "lien": "/cor-unum/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Venez un mardi soir",
+   "texte": "Les dates et les informations des soirées passent par le groupe WhatsApp.",
+   "choix": [
+    {
+     "titre": "Rejoindre le groupe",
+     "texte": "Le groupe WhatsApp des étudiants et jeunes professionnels.",
+     "bouton": "Rejoindre sur WhatsApp",
      "lien": "https://chat.whatsapp.com/EOZiGW5lynS5l0lIIPQ9gK"
     }
    ]
