@@ -43,7 +43,7 @@
     if (e.termine) return '<div class="qh-carte"><h2>Les 40 Heures sont terminées</h2><p>Merci à tous ceux qui ont veillé auprès du Saint Sacrement.</p></div>';
     if (!e.ouvert) return `<div class="qh-carte"><h2>Les inscriptions ouvriront bientôt</h2><p>Les 40 Heures auront lieu du ${h(jour(e.debut))} à ${nomH(num(e.debut))} au ${h(jour(e.fin))} à ${nomH(num(e.fin))}.</p></div>`;
     const [vides, seules] = besoin(), mesure = `<div class="qh-mesure"><div class="qh-barre" role="img" aria-label="${ok} heures assurées sur ${ouvertes.length}"><i style="width:${ouvertes.length ? Math.round(ok / ouvertes.length * 100) : 0}%"></i></div><p>${ok} heure${s(ok)} sur ${ouvertes.length} ${ok > 1 ? 'ont' : 'a'} ses deux adorateurs</p></div>`.replace('ont ses', 'ont leurs');
-    if (!vides.length && !seules.length && !choix.size) return `<div class="qh-carte qh-complet"><h2>Toutes les heures sont assurées</h2><p>Deo gratias ! Vous pouvez encore venir : choisissez l'heure qui vous convient, ou poussez simplement la porte de l'église. Plus nous sommes nombreux, plus Notre Seigneur est adoré.</p></div>`;
+    if (!vides.length && !seules.length && !choix.size) return `<div class="qh-carte qh-complet"><h2>Toutes les heures sont assurées</h2><p>Deo gratias ! Vous pouvez encore venir : choisissez l'heure qui vous convient. Plus nous sommes nombreux, plus Notre Seigneur est adoré.</p></div>`;
     const l = vides.length ? vides : seules, vus = toutVoir ? l : l.slice(0, 8);
     return `<div class="qh-carte">${l.length ? `<h2>On a besoin de vous</h2><p>${vides.length ? `${vides.length} heure${s(vides.length)} n'${vides.length > 1 ? 'ont' : 'a'} encore personne :` : `Il manque un adorateur à ${seules.length > 1 ? 'ces heures' : 'cette heure'} :`}</p><div class="qh-ps">${vus.map(pastille).join('')}${l.length > vus.length ? `<button type="button" class="qh-plus" data-a="tout">et ${l.length - vus.length} autre${s(l.length - vus.length)}</button>` : ''}</div>` : '<h2>Merci !</h2><p>Avec votre choix, toutes les heures seront pourvues.</p>'}${mesure}</div>`;
   }
@@ -82,12 +82,12 @@
       ${message ? `<p class="fs-msg fs-ko" role="alert">${h(message)}</p>` : ''}<p class="qh-actions"><button type="button" class="btn btn-plein fs-envoyer" data-a="envoyer"${occupe ? ' disabled' : ''}>${occupe ? 'Inscription…' : l.length > 1 ? `M'inscrire à ces ${l.length} heures` : 'M\'inscrire à cette heure'}</button><button type="button" class="btn" data-a="autre">Choisir une autre heure</button></p>${e.moi ? '' : '<p class="fs-note">Votre nom n\'est pas affiché sur le site. Vos coordonnées servent seulement aux 40 Heures et sont effacées un mois après.</p>'}</div>`;
   }
   function remerciement() {
-    return `<div class="qh-carte qh-complet" id="qh-merci" tabindex="-1"><h2>Merci, votre inscription est enregistrée</h2><ul>${merci.heures.slice().sort().map((x) => `<li><span>${h(long(x))}</span></li>`).join('')}</ul><p>${h(e.lieu)}. ${h(e.porte)}</p><p>${merci.mail ? 'Un mail de confirmation vient de vous être envoyé, avec un lien pour changer d\'heure si besoin.' : merci.mail === false ? 'Le mail de confirmation n\'a pas pu partir : notez bien votre heure.' : `Notez bien votre heure. Pour en changer, appelez le secrétariat : ${TEL}.`}</p></div>`;
+    return `<div class="qh-carte qh-complet" id="qh-merci" tabindex="-1"><h2>Merci, votre inscription est enregistrée</h2><ul>${merci.heures.slice().sort().map((x) => `<li><span>${h(long(x))}</span></li>`).join('')}</ul><p>${h(e.lieu)}</p><p>${merci.mail ? 'Un mail de confirmation vient de vous être envoyé, avec un lien pour changer d\'heure si besoin.' : merci.mail === false ? 'Le mail de confirmation n\'a pas pu partir : notez bien votre heure.' : `Notez bien votre heure. Pour en changer, appelez le secrétariat : ${TEL}.`}</p></div>`;
   }
   function rendre() {
     const actif = document.activeElement && racine.contains(document.activeElement) ? document.activeElement.dataset.h : '';
     racine.innerHTML = (message && vue !== 'form' ? `<p class="fs-msg fs-ko" role="alert">${h(message)}</p>` : '') + (merci ? remerciement() : '') + mesHeures() +
-      (vue === 'form' ? inscription() : tete() + (e.termine ? '' : grille() + (e.porte ? `<p class="qh-porte">${h(e.porte)}</p>` : ''))) +
+      (vue === 'form' ? inscription() : tete() + (e.termine ? '' : grille())) +
       (choix.size && vue !== 'form' ? `<div class="qh-bas"><span>${choix.size} heure${s(choix.size)} choisie${s(choix.size)}</span><button type="button" class="btn btn-or" data-a="suite">Continuer</button></div>` : '');
     if (actif && vue !== 'form') { const b = racine.querySelector(`.qh-h[data-h="${actif}"]`); if (b) b.focus({ preventScroll: true }); }
   }

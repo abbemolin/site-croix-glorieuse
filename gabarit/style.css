@@ -905,7 +905,6 @@ article .a-meta{display:flex;gap:8px;align-items:center;margin-top:12px}
 .qh-h:disabled span{color:inherit;font-weight:400}
 .qh-conseil{grid-column:1/-1;background:var(--sable);border-radius:14px;padding:18px 20px}
 .qh-conseil p{margin-bottom:.8em}.qh-conseil .qh-ps{margin-bottom:.3em}
-.qh-porte{margin:1.6em 0 0;color:var(--gris-f)}
 .qh-form{margin-bottom:24px}
 .qh-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px}
 .qh-bas{position:sticky;bottom:14px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding:10px 12px 10px 22px;border-radius:999px;background:var(--bordeaux-f);color:#fff;font-weight:700;box-shadow:0 10px 30px rgba(36,28,30,.28)}
