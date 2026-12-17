@@ -51,27 +51,8 @@
    "ancre": "pourquoi"
   },
   {
-   "type": "colonnes",
-   "proportions": "large-etroit",
-   "colonnes": [
-    {
-     "blocs": [
-      {
-       "type": "texte",
-       "html": "<p><strong>Dans un monde qui a perdu ses repères, connaître sa foi n’est pas un luxe.</strong> Les questions de nos proches, de nos collègues, de nos enfants appellent des réponses justes et claires.</p><p>Le catéchisme élémentaire reprend, dans l’ordre, l’essentiel de ce que croit et vit l’Église : ce que Dieu a révélé, qui est le Christ, ce que sont les sacrements, comment vivre en chrétien. Un enseignement simple et sûr, pour affermir sa foi, la vivre et savoir en rendre compte.</p>"
-      }
-     ]
-    },
-    {
-     "blocs": [
-      {
-       "type": "image",
-       "src": "/images/catechisme-adultes-2.webp",
-       "alt": "Une rencontre du catéchisme pour adultes"
-      }
-     ]
-    }
-   ]
+   "type": "texte",
+   "html": "<p><strong>Dans un monde qui a perdu ses repères, connaître sa foi n’est pas un luxe.</strong> Les questions de nos proches, de nos collègues, de nos enfants appellent des réponses justes et claires.</p><p>Le catéchisme élémentaire reprend, dans l’ordre, l’essentiel de ce que croit et vit l’Église : ce que Dieu a révélé, qui est le Christ, ce que sont les sacrements, comment vivre en chrétien. Un enseignement simple et sûr, pour affermir sa foi, la vivre et savoir en rendre compte.</p>"
   },
   {
    "type": "pictos",
