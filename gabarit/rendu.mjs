@@ -233,6 +233,7 @@ export const FORMULAIRES = {
     titre: 'Inscrire un jeune à la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   cor_unum: { nom: 'Cor Unum', genre: 'demande', icone: 'coeur', cor: true,
     titre: 'S\'inscrire à Cor Unum', intro: 'Laissez-nous vos coordonnées : nous vous proposerons une fraternité.' },
+  quarante_heures: { nom: 'Les 40 Heures', genre: 'quarante', icone: 'croix', titre: '', intro: '' },
   confirmand: { nom: 'Confirmation (adultes)', genre: 'demande', icone: 'croix',
     titre: 'Demander la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
 };
@@ -320,6 +321,7 @@ function formulaire(b, ctx) {
   const f = FORMULAIRES[cle];
   if (!f) return '';
   let h = '';
+  if (f.genre === 'quarante') return `<div class="b-quarante"${b.ancre ? ` id="${attr(b.ancre)}"` : ''} data-quarante data-url="${attr((ctx.site.secretariat || {}).script || '')}"><p class="ev-info">Chargement des heures d'adoration…</p></div>`;
   if (f.genre === 'brevo') h = formulaireBrevo(f, { ...b, formulaire: cle }, ctx.site);
   else if (f.genre === 'contact') h = formulaireContact(f, b, ctx.site);
   else if (f.genre === 'question') h = formulaireQuestion(f, b, ctx.site);
@@ -380,6 +382,7 @@ ${og ? `<meta property="og:image" content="${attr(site.url + og)}">` : ''}
 <link rel="stylesheet" href="/statique/style.css?v=${site.version || 1}">
 <script src="/statique/site.js?v=${site.version || 1}" defer></script>
 ${/data-(aujourdhui|agenda|textes-jour|prochaines)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
+${/data-quarante/.test(corps) ? `<script src="/statique/quarante.js?v=${site.version || 1}" defer></script>` : ''}
 ${scripts}
 </head>
 <body class="${classe}">
