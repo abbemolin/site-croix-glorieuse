@@ -160,6 +160,8 @@ export function bloc(b, ctx) {
       const q = b.recherche || (b.motifs || [])[0] || '';
       return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}">${b.titre === '' ? '' : `<h2>${inl(b.titre || 'Prochaines dates')}</h2>`}${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
     }
+    case 'audio':
+      return audio(b, ctx);
     case 'agenda':
       return '<div class="b-agenda" data-agenda><p class="ev-info">Chargement de l\'agenda…</p></div><noscript><p>L\'agenda a besoin de JavaScript.</p></noscript>';
     case 'articles':
@@ -169,6 +171,38 @@ export function bloc(b, ctx) {
   }
 }
 export const blocs = (liste, ctx) => (liste || []).map((b) => bloc(b, ctx)).join('\n');
+
+// ---------- sons (podcasts, contes) : bloc « Audio » ; lu par le lecteur du site (statique/lecteur.js) ----------
+export const dureeCourte = (s) => { s = Math.round(+s || 0); if (!s) return ''; const m = Math.round(s / 60); return m < 1 ? s + ' s' : m < 60 ? m + ' min' : Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''); };
+/** Épisodes visibles d'une série, dans l'ordre de la série (numérotés : du premier au dernier ; sinon le plus récent d'abord). */
+export function episodesVisibles(serie, maintenant = new Date()) {
+  const auj = new Date(maintenant.getTime() - maintenant.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const l = (serie.episodes || []).map((e, n) => ({ ...e, n: n + 1 })).filter((e) => e.src && !e.masque && (!e.date || e.date <= auj));
+  return serie.ordre === 'recent' ? l.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || b.n - a.n) : l;
+}
+function audio(b, ctx) {
+  const serie = ((ctx.sons || {}).series || []).find((x) => x.id === b.serie);
+  if (!serie) return '';
+  const tous = episodesVisibles(serie), num = serie.ordre !== 'recent';
+  const liste = b.episode ? tous.filter((e) => e.id === b.episode) : tous;
+  if (!liste.length) return '';
+  const img = b.image || serie.image || '';
+  const piste = (e) => ({ id: e.id, t: e.titre, s: serie.titre, src: e.src, d: Math.round(+e.duree || 0), img: img ? (/^https?:/.test(img) ? img : (ctx.site.url || '') + img) : '' });
+  const donnees = attr(JSON.stringify({ serie: serie.id, pistes: liste.map(piste) }));
+  const meta = (e) => [num && !b.episode ? 'Épisode ' + e.n : '', dureeCourte(e.duree), e.date && !num ? dateLongue(e.date) : ''].filter(Boolean).join(' · ');
+  const ic = '<svg class="au-ic-j" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="au-ic-p" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
+  const secours = `<noscript>${liste.map((e) => `<p><a href="${attr(e.src)}">${inl(e.titre)}</a></p>`).join('')}</noscript>`;
+  if (liste.length === 1) {
+    const e = liste[0];
+    return `<div class="b-audio au-seul" data-sons="${donnees}"><button type="button" class="au-jouer au-grand" data-i="0" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button>${img ? image(img, '', { cls: 'au-img' }) : ''}<div class="au-ep-t"><span class="au-sur">${inl(serie.titre)}</span><strong>${inl(b.titre || e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div>${secours}</div>`;
+  }
+  const max = Math.max(1, +b.nombre || 10), Tag = b.titre === '' ? '' : 'h2';
+  return `<section class="b-audio" data-sons="${donnees}" aria-label="${attr(b.titre || serie.titre)}">
+<div class="au-tete">${img ? image(img, '', { cls: 'au-img' }) : ''}<div class="au-info"><span class="au-sur">${num ? 'Série' : 'Podcast'} · ${liste.length} épisode${liste.length > 1 ? 's' : ''}</span>${Tag ? `<h2 class="au-titre">${inl(b.titre || serie.titre)}</h2>` : ''}${serie.description ? `<p class="au-desc">${inl(serie.description)}</p>` : ''}<button type="button" class="btn btn-plein au-lancer" data-i="0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span>${num ? 'Écouter depuis le début' : 'Écouter le dernier épisode'}</span></button></div></div>
+<ol class="au-liste">${liste.map((e, i) => `<li class="au-ep"${i >= max ? ' hidden' : ''}><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${ic}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${esc(meta(e))}</span>${e.description ? `<p>${inl(e.description)}</p>` : ''}<span class="au-prog" aria-hidden="true"><i></i></span></div></li>`).join('')}</ol>
+${liste.length > max ? `<button type="button" class="btn au-plus">${liste.length - max === 1 ? 'Afficher l\'autre épisode' : `Afficher les ${liste.length - max} autres épisodes`}</button>` : ''}${secours}
+</section>`;
+}
 
 // ---------- bandeau d'avis (toutes les pages) ----------
 function bandeau(site) {
@@ -389,6 +423,7 @@ ${og ? `<meta property="og:image" content="${attr(site.url + og)}">` : ''}
 <link rel="preload" href="/statique/polices/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/statique/polices/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/statique/style.css?v=${site.version || 1}">
+<script src="/statique/lecteur.js?v=${site.version || 1}" defer></script>
 <script src="/statique/site.js?v=${site.version || 1}" defer></script>
 ${/data-(aujourdhui|agenda|textes-jour|prochaines)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
 ${/data-quarante/.test(corps) ? `<script src="/statique/quarante.js?v=${site.version || 1}" defer></script>` : ''}

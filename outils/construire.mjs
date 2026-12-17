@@ -29,6 +29,7 @@ const dims = lire('contenu/images.json');
 const accueil = existe('contenu/accueil.json') ? lire('contenu/accueil.json') : {};
 const photos = existe('contenu/phototheque.json') ? lire('contenu/phototheque.json') : {};
 const reutilisables = Object.fromEntries(dossierJson('contenu/blocs'));
+const sons = existe('contenu/sons.json') ? lire('contenu/sons.json') : { series: [] };
 const toutesPages = Object.fromEntries(dossierJson('contenu/pages'));
 const pages = Object.fromEntries(Object.entries(toutesPages).filter(([, p]) => visible(p)));
 const tousArticles = dossierJson('contenu/articles').map(([slug, a]) => ({ slug, ...a }));
@@ -54,10 +55,11 @@ const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type ==
   : b.type === 'faq' ? [b.titre].concat((b.questions || []).map((x) => x.q + ' ' + texteBrut(x.r))).join(' ')
   : b.type === 'contact' ? (b.personnes || []).map((p) => [p.nom, p.role].join(' ')).join(' ')
   : b.type === 'intertitre' ? b.texte || '' : b.type === 'fichier' ? b.titre || ''
+  : b.type === 'audio' ? (() => { const x = sons.series.find((y) => y.id === b.serie); return x ? [b.titre, x.titre, x.description].concat(R.episodesVisibles(x).filter((e) => !b.episode || e.id === b.episode).map((e) => e.titre + ' ' + (e.description || ''))).filter(Boolean).join(' ') : ''; })()
   : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
 const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 
-const ctx = { site, dims, pages, articles, accueil, photos, reutilisables };
+const ctx = { site, dims, pages, articles, accueil, photos, reutilisables, sons };
 R.preparer(ctx);
 const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
 const plan = [];
@@ -130,6 +132,7 @@ copier('images', 'images');
 copier('statique', 'statique');
 fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));
+fs.copyFileSync(path.join(RACINE, 'gabarit/lecteur.js'), path.join(SORTIE, 'statique/lecteur.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/liturgie.js'), path.join(SORTIE, 'statique/liturgie.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/quarante.js'), path.join(SORTIE, 'statique/quarante.js'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/rendu.mjs'), path.join(SORTIE, 'statique/rendu.mjs'));
@@ -139,7 +142,7 @@ const corbeille = Object.fromEntries(dossierJson('contenu/corbeille'));
 const paquet = {
   publie_le: MAINTENANT.toISOString(),
   site: lire('contenu/site.json'), accueil, images: dims, phototheque: photos,
-  pages: toutesPages, articles: Object.fromEntries(tousArticles.map(({ slug, ...a }) => [slug, a])), blocs: reutilisables, corbeille,
+  pages: toutesPages, articles: Object.fromEntries(tousArticles.map(({ slug, ...a }) => [slug, a])), blocs: reutilisables, corbeille, sons,
 };
 fs.mkdirSync(path.join(SORTIE, '_contenu'), { recursive: true });
 fs.writeFileSync(path.join(SORTIE, '_contenu/tout.json'), JSON.stringify(paquet));
