@@ -1,53 +1,182 @@
 {
  "titre": "Écoles",
  "rubrique": "former",
- "description": "",
+ "description": "Le cours Herrade de Landsberg et le collège Saints Louis et Zélie Martin, écoles catholiques indépendantes de Strasbourg soutenues par la paroisse ; le projet Ganzau de l’Institut Alsatia.",
  "blocs": [
   {
-   "type": "texte",
-   "html": "<h3>Une bonne école doit être catholique, c'est-à-dire universelle. On doit y apprendre non seulement à lire, écrire et compter, mais aussi à prier, à jouer intelligemment et avec tous, à se pardonner, à obéir et à se donner.</h3><h3>C'est la raison pour laquelle la paroisse La Croix glorieuse et la Société des missionnaires de la Miséricorde Divine soutiennent fortement le cours Herrade de Landsberg et le projet d'ouverture du collège Saints Louis et Zélie Martin en septembre 2024 à Strasbourg.</h3><h3>Abbé Molin, aumônier du cours Herrade de Landsberg</h3>"
-  },
-  {
-   "type": "image",
-   "src": "/images/ecoles-1.webp",
-   "alt": ""
-  },
-  {
-   "type": "texte",
-   "html": "<h2>Cours Herrade de Landsberg</h2>"
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>Le Cours Herrade de Landsberg est une école catholique primaire indépendante, hors-contrat, </strong>née de l’initiative d’enseignants et de parents désireux de transmettre aux enfants un enseignement complet intégrant la personnalité et l’intelligence.</p>"
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "Se former · Écoles catholiques",
+   "titre": "Nos écoles",
+   "citation": "Laissez ces petits enfants, et ne les empêchez pas de venir à moi.",
+   "reference": "Matthieu 19, 14",
+   "texte": "La paroisse La Croix glorieuse et la Société des Missionnaires de la Miséricorde Divine soutiennent deux écoles catholiques indépendantes à Strasbourg, réunies dans l’Institut Alsatia.",
    "boutons": [
     {
-     "texte": "En savoir plus...",
-     "lien": "https://www.coursherrade.fr/"
+     "texte": "Soutenir le projet Ganzau",
+     "lien": "#ganzau"
+    },
+    {
+     "texte": "Découvrir les écoles",
+     "lien": "#ecoles"
     }
    ]
   },
   {
-   "type": "image",
-   "src": "/images/ecoles-2.webp",
-   "alt": ""
+   "type": "citation",
+   "texte": "Une bonne école doit être catholique, c’est-à-dire universelle. On doit y apprendre non seulement à lire, écrire et compter, mais aussi à prier, à jouer intelligemment et avec tous, à se pardonner, à obéir et à se donner.",
+   "auteur": "Abbé Florent Molin, curé de la paroisse et aumônier du cours Herrade de Landsberg"
   },
   {
-   "type": "texte",
-   "html": "<h2>Collège Saints Louis et Zélie Martin</h2>"
+   "type": "intertitre",
+   "surtitre": "1 · Projet Ganzau",
+   "texte": "Un seul site pour nos deux écoles",
+   "ancre": "ganzau"
   },
   {
-   "type": "texte",
-   "html": "<p><strong>Un collège indépendant, hors-contrat, a ouvert à la rentrée 2024. Ce projet est né d'un désir de continuité d'enseignement pour nos enfants, dans l'esprit du cours Herrade de Landsberg. <br></strong></p><p>Le collège, fort de son identité catholique, a à cœur de faire grandir les élèves en s'attachant à développer chez eux la foi, la persévérance dans le travail et le respect de ce qui nous rend pleinement humains, le tout dans une ambiance de bienveillante charité.</p><p>La transmission du savoir est faite dans un environnement sans écran par un corps enseignant qualifié afin de répondre à une exigence de qualité en termes d'enseignement.</p>"
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Nos écoles sont à l’étroit.</strong> Les bâtiments actuels sont saturés et ne permettent plus d’accueillir de nouvelles familles. L’Institut Alsatia veut réunir le cours Herrade de Landsberg et le collège Saints Louis et Zélie Martin sur un même site : un bâtiment de 4 000 m², avec 2 000 m² d’extérieur, dans un cadre arboré à Strasbourg, accessible en tram, à vélo et en voiture. Une chapelle y est prévue.</p><p>L’achat et les gros travaux, environ 3,7 millions d’euros, sont financés pour l’essentiel par le fonds Edupierre, qui loue les locaux à l’école à un tarif préférentiel. <strong>Il reste 500 000 € à réunir</strong> : 100 000 € pour l’installation et la mise aux normes, et 400 000 € pour l’entrée de l’Institut au capital de la société qui porte le bâtiment.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "chiffre",
+       "valeur": "500 000 €",
+       "texte": "à réunir pour l’installation de nos écoles à la Ganzau, à la rentrée 2027."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "Sept. 2027",
+     "texte": "emménagement prévu"
+    },
+    {
+     "valeur": "4 000 m²",
+     "texte": "de bâtiment, et une chapelle"
+    },
+    {
+     "valeur": "120",
+     "texte": "élèves aujourd’hui"
+    },
+    {
+     "valeur": "220",
+     "texte": "élèves visés d’ici 2032"
+    }
+   ]
   },
   {
    "type": "boutons",
    "boutons": [
     {
-     "texte": "En savoir plus",
-     "lien": "http://college-lzm.fr"
+     "texte": "Faire un don au projet",
+     "lien": "https://www.helloasso.com/associations/institut-alsatia/formulaires/2"
+    },
+    {
+     "texte": "Tout savoir sur le projet Ganzau",
+     "lien": "https://institut-alsatia.fr/projet-immo-ganzau/"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Nos écoles",
+   "texte": "Du primaire au collège",
+   "ancre": "ecoles"
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<figure class=\"f-img f-centre f-demi\"><img src=\"/images/ecoles-1.webp\" alt=\"Logo du cours Herrade de Landsberg\"></figure><h3>Cours Herrade de Landsberg</h3><p><strong>École primaire catholique indépendante, hors contrat.</strong> Née de l’initiative d’enseignants et de parents, elle veut transmettre aux enfants un enseignement complet, qui forme à la fois l’intelligence et la personnalité.</p><p>L’abbé Florent Molin en est l’aumônier.</p>"
+      },
+      {
+       "type": "boutons",
+       "boutons": [
+        {
+         "texte": "Visiter le site de l’école",
+         "lien": "https://www.coursherrade.fr/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<figure class=\"f-img f-centre f-demi\"><img src=\"/images/ecoles-2.webp\" alt=\"Logo du collège Saints Louis et Zélie Martin\"></figure><h3>Collège Saints Louis et Zélie Martin</h3><p><strong>Premier collège catholique indépendant de Strasbourg, ouvert à la rentrée 2024</strong>, dans la continuité du cours Herrade de Landsberg.</p><p>Il fait grandir les élèves dans la foi, la persévérance dans le travail et le respect de ce qui nous rend pleinement humains, dans une ambiance de charité bienveillante. Enseignement sans écrans, en petits effectifs, par des professeurs qualifiés.</p>"
+      },
+      {
+       "type": "boutons",
+       "boutons": [
+        {
+         "texte": "Visiter le site du collège",
+         "lien": "https://www.college-lzm.fr/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Une identité catholique",
+     "texte": "Apprendre à prier, à se pardonner, à obéir et à se donner, autant qu’à lire, écrire et compter."
+    },
+    {
+     "icone": "livre",
+     "titre": "Un enseignement exigeant",
+     "texte": "Des professeurs qualifiés, des petites classes et un environnement sans écrans."
+    },
+    {
+     "icone": "gens",
+     "titre": "Une continuité",
+     "texte": "Du primaire au collège, un même esprit, bientôt sur un même site."
+    }
+   ]
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Soutenir nos écoles",
+   "titre": "Aidez-nous à ouvrir la Ganzau en 2027",
+   "texte": "Chaque don rapproche le jour où nos écoles pourront accueillir toutes les familles qui le demandent.",
+   "choix": [
+    {
+     "titre": "Faire un don",
+     "texte": "Pour le projet Ganzau de l’Institut Alsatia, en ligne sur HelloAsso.",
+     "bouton": "Je donne",
+     "lien": "https://www.helloasso.com/associations/institut-alsatia/formulaires/2"
+    },
+    {
+     "titre": "Inscrire un enfant au primaire",
+     "texte": "Inscriptions et informations pratiques du cours Herrade de Landsberg.",
+     "bouton": "Cours Herrade",
+     "lien": "https://www.coursherrade.fr/"
+    },
+    {
+     "titre": "Inscrire un enfant au collège",
+     "texte": "Inscriptions et informations du collège Saints Louis et Zélie Martin.",
+     "bouton": "Collège LZM",
+     "lien": "https://www.college-lzm.fr/"
     }
    ]
   }
