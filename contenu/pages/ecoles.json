@@ -6,7 +6,7 @@
   {
    "type": "entete",
    "surtitre": "Se former · Écoles catholiques",
-   "titre": "Nos écoles",
+   "titre": "Ecoles libres à Strasbourg",
    "citation": "Laissez ces petits enfants, et ne les empêchez pas de venir à moi.",
    "reference": "Matthieu 19, 14",
    "texte": "La paroisse La Croix glorieuse et la Société des Missionnaires de la Miséricorde Divine soutiennent deux écoles catholiques indépendantes à Strasbourg, réunies dans l’Institut Alsatia.",
@@ -29,7 +29,7 @@
   {
    "type": "intertitre",
    "surtitre": "1 · Projet Ganzau",
-   "texte": "Un seul site pour nos deux écoles",
+   "texte": "Un seul site pour les deux écoles",
    "ancre": "ganzau"
   },
   {
@@ -183,5 +183,6 @@
  ],
  "ancien": [
   "/ecoles"
- ]
+ ],
+ "descriptionAuto": "Un seul site pour nos deux écoles Nos écoles sont à l’étroit. Les bâtiments actuels sont saturés et ne permettent plus d’accueillir de nouvelles familles.…"
 }
