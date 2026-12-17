@@ -1,8 +1,174 @@
 {
  "titre": "Groupe sainte Attale",
  "rubrique": "former",
- "description": "",
+ "description": "Le groupe sainte Attale réunit les femmes de la paroisse un vendredi par mois : chapelet à 8 h 40 à Saint-Louis, puis formation de 9 h à 10 h avec l’abbé Florent Molin.",
  "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Pour les femmes",
+   "titre": "Groupe sainte Attale",
+   "citation": "Marie, s’étant assise aux pieds du Seigneur, écoutait sa parole.",
+   "reference": "Luc 10, 39",
+   "texte": "Un vendredi matin par mois, les femmes de la paroisse se retrouvent pour prier le chapelet puis se former à l’école de l’Écriture sainte.",
+   "boutons": [
+    {
+     "texte": "Rejoindre le groupe",
+     "lien": "https://chat.whatsapp.com/Kji9DwYN5Ve56wTLMkSibs"
+    },
+    {
+     "texte": "Voir le programme",
+     "lien": "#programme"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "10",
+     "texte": "vendredis dans l’année"
+    },
+    {
+     "valeur": "8 h 40",
+     "texte": "chapelet à l’église Saint-Louis"
+    },
+    {
+     "valeur": "9 h",
+     "texte": "formation jusqu’à 10 h"
+    },
+    {
+     "valeur": "Toutes",
+     "texte": "les femmes de la paroisse"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Le groupe",
+   "texte": "Prier et se former entre femmes",
+   "ancre": "groupe"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>Le groupe sainte Attale réunit les femmes de la paroisse une fois par mois, le vendredi matin.</strong> La matinée commence par le chapelet à l’église, puis se poursuit au presbytère par une formation catéchétique fondée sur l’Écriture sainte et la spiritualité.</p><p>Chaque année, un fil conducteur : en 2026-2027, <strong>la vie publique du Christ</strong>, du baptême au Jourdain jusqu’aux miracles autour du lac de Tibériade.</p>"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "priere",
+     "titre": "Prier",
+     "texte": "Le chapelet à 8 h 40, à l’église Saint-Louis."
+    },
+    {
+     "icone": "livre",
+     "titre": "Se former",
+     "texte": "De 9 h à 10 h au presbytère, 2 quai Charles Frey."
+    },
+    {
+     "icone": "textes",
+     "titre": "Qui enseigne ?",
+     "texte": "L’abbé Florent Molin, curé de la paroisse La Croix glorieuse."
+    },
+    {
+     "icone": "gens",
+     "titre": "Pour qui ?",
+     "texte": "Toutes les femmes de la paroisse sont les bienvenues."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Programme 2026-2027",
+   "texte": "La vie publique du Christ",
+   "ancre": "programme"
+  },
+  {
+   "type": "programme",
+   "prefixe": "Séance",
+   "items": [
+    {
+     "date": "2026-09-25",
+     "titre": "Jean le Précurseur et le Baptême de Jésus",
+     "points": ""
+    },
+    {
+     "date": "2026-10-16",
+     "titre": "La tentation, les premiers disciples, les Noces de Cana",
+     "points": ""
+    },
+    {
+     "date": "2026-11-20",
+     "titre": "La première Pâque à Jérusalem : le Temple, Nicodème, la Samaritaine",
+     "points": ""
+    },
+    {
+     "date": "2026-12-11",
+     "titre": "Premiers miracles en Galilée",
+     "points": ""
+    },
+    {
+     "date": "2027-01-08",
+     "titre": "Le choix des Apôtres",
+     "points": ""
+    },
+    {
+     "date": "2027-02-12",
+     "titre": "Le Sermon sur la montagne : les Béatitudes",
+     "points": ""
+    },
+    {
+     "date": "2027-03-12",
+     "titre": "Jésus confirme sa doctrine par des actes",
+     "points": ""
+    },
+    {
+     "date": "2027-04-09",
+     "titre": "Les paraboles du Royaume",
+     "points": ""
+    },
+    {
+     "date": "2027-05-21",
+     "titre": "Nouveaux miracles autour du lac",
+     "points": ""
+    },
+    {
+     "date": "2027-06-18",
+     "titre": "Dernière rencontre de l’année",
+     "points": ""
+    }
+   ],
+   "note": "Chapelet à 8 h 40 à l’église Saint-Louis, formation de 9 h à 10 h au presbytère."
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Notre patronne",
+   "texte": "Sainte Attale, première abbesse de Saint-Étienne",
+   "ancre": "sainte-attale"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Fille d’Adalbert, duc d’Alsace, et nièce de sainte Odile, <strong>Attale</strong> reçoit le voile à l’abbaye de Hohenbourg, au mont Sainte-Odile. Vers 718, elle devient la première abbesse du monastère que son père fonde à Saint-Étienne, à Strasbourg. Elle meurt vers 741, et de nombreux miracles attestent bientôt sa sainteté.</p><p>Son culte est attesté dès le X<sup>e</sup> siècle dans le diocèse de Strasbourg. L’église Saint-Étienne conserve encore sa main, dans un précieux reliquaire.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "chiffre",
+       "valeur": "v. 718",
+       "texte": "Attale devient la première abbesse de Saint-Étienne, à Strasbourg."
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "prochaines",
    "titre": "Prochaines dates",
@@ -12,34 +178,18 @@
    "recherche": "sainte Attale"
   },
   {
-   "type": "boutons",
-   "boutons": [
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Vous êtes la bienvenue",
+   "texte": "Les informations et les rappels des rencontres passent par le groupe WhatsApp.",
+   "choix": [
     {
-     "texte": "Rejoindre le groupe",
+     "titre": "Rejoindre le groupe",
+     "texte": "Le groupe WhatsApp du groupe sainte Attale.",
+     "bouton": "Rejoindre sur WhatsApp",
      "lien": "https://chat.whatsapp.com/Kji9DwYN5Ve56wTLMkSibs"
     }
    ]
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>Le groupe sainte Attale réunit une fois par mois le vendredi de 9h à 10h les femmes de la paroisse pour une formation catéchétique basée sur l'écriture sainte et la spiritualité.</strong></p><br><p><strong>Chapelet à l'église Saint Louis à 8h40</strong></p><p><strong>Formation au presbytère de 9h à 10h</strong></p>"
-  },
-  {
-   "type": "texte",
-   "html": "<p>Dates des rencontres 2026-2027 :</p><p>25 septembre</p><p>16 octobre</p><p>20 novembre</p><p>11 décembre</p><p>8 janvier</p><p>12 février</p><p>12 mars</p><p>9 avril</p><p>21 mai</p><p>18 juin</p>"
-  },
-  {
-   "type": "boutons",
-   "boutons": [
-    {
-     "texte": "Rejoindre le groupe",
-     "lien": "https://chat.whatsapp.com/Kji9DwYN5Ve56wTLMkSibs"
-    }
-   ]
-  },
-  {
-   "type": "texte",
-   "html": "<ul><li><p>Sainte Attale</p><p>Abbesse (★ v. 690 † v. 741).</p><br><p>Fille d’Adalbert, duc d’Alsace, et de Gerlinde. Elle prit le voile à l’abbaye de Hohenbourg, dirigée par sa tante sainte Odile ©, et, vers 718, devint la première abbesse du couvent que son père venait de fonder sur le site de Saint-Étienne à Strasbourg. Après sa mort, de nombreux miracles la firent classer au rang des saints. Ces détails fournis par la Vita, rédigée par Conrad Mendevin (1270-80), se trouvent confirmés par des témoignages du culte, attestés dès le Xe s. dans le diocèse de Strasbourg, où il est resté confiné (fête 5.12). L’église Saint-Étienne conserve comme relique sa main, sertie dans un reliquaire précieux (XIIe et XVe s.), ainsi qu’une tenture du XVe s., qui relate la donation de l’abbaye et la recherche des reliques.</p><p>Louis Schlaefli (1982)</p><br><p>Sources :</p><p>Sitzmann, Dictionnaire de biographie des hommes célèbres de l’Alsace, I, p. 62 ; M. Barth, « Die Legende u. Verehrung der hl. Attala, der ersten Aebtissin von St. Stephan in Strassburg », Archiv für elsässische Kirchengeschichte, II, 1927, p. 89-206 ; X. Ohresser, Sainte Attale, Strasbourg, 1955, - Iconographie : ibid.</p></li></ul>"
   }
  ],
  "ancien": [
