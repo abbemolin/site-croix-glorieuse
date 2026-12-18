@@ -1,17 +1,137 @@
 {
  "titre": "Fleurs",
  "rubrique": "engager",
- "description": "",
+ "description": "L’équipe des fleurs de la paroisse La Croix glorieuse fleurit l’église Saint-Louis chaque samedi matin pour le dimanche. Rotation des bénévoles par WhatsApp ; on apprend avec les autres.",
  "blocs": [
   {
-   "type": "texte",
-   "html": "<p>Chaque dimanche, vous avez la joie de découvrir notre église fleurie ! Cela se fait par les bons soins de l’une et l'autre d’entre nous...</p><p><em>Des personnes libres de leurs temps seraient les bienvenues. C’est aussi l’occasion d’acquérir cet art.</em></p>"
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "S’engager · Servir la liturgie",
+   "titre": "Fleurs",
+   "citation": "Observez les lis des champs, comme ils croissent : ils ne travaillent ni ne filent ; et cependant, je vous le dis, Salomon même, dans toute sa gloire, n’a pas été vêtu comme l’un d’eux.",
+   "reference": "Matthieu 6, 28-29",
+   "texte": "Chaque dimanche, l’église Saint-Louis vous accueille fleurie. Ce sont des bénévoles de la paroisse qui y veillent, chaque samedi matin : rejoignez-les, on apprend avec les autres.",
    "boutons": [
     {
-     "texte": "Rejoindre le groupe",
+     "texte": "Rejoindre l’équipe",
+     "lien": "https://chat.whatsapp.com/DkLGDUxglM08o2hz8IRJHC"
+    },
+    {
+     "texte": "Comment ça marche ?",
+     "lien": "#organisation"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "Samedi",
+     "texte": "matin, pour le dimanche"
+    },
+    {
+     "valeur": "À tour de rôle",
+     "texte": "rotation des bénévoles"
+    },
+    {
+     "valeur": "WhatsApp",
+     "texte": "pour s’inscrire à son tour"
+    },
+    {
+     "valeur": "Débutants",
+     "texte": "bienvenus : on apprend avec les autres"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Fleurir la maison de Dieu",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Les fleurs de l’église ne sont pas un simple ornement.</strong> Elles honorent la présence du Seigneur au tabernacle, préparent les cœurs à la messe du dimanche et font de l’église un lieu accueillant pour tous ceux qui y entrent.</p><p>Elles suivent aussi le rythme de l’année liturgique : sobres pendant l’Avent, absentes pendant le Carême, éclatantes à Noël et à Pâques. Fleurir l’église, c’est offrir à Dieu un peu de la beauté de sa création, et un service discret au service de toute la paroisse.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Seigneur, j’aime la beauté de ta maison, et le lieu où réside ta gloire.",
+       "auteur": "Psaume 25 (26), 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Ce que nous faisons",
+   "texte": "Composer, entretenir, célébrer",
+   "ancre": "ce-que-nous-faisons"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "coeur",
+     "titre": "Composer",
+     "texte": "Préparer les bouquets de l’autel et de l’église pour la messe du dimanche."
+    },
+    {
+     "icone": "main",
+     "titre": "Entretenir",
+     "texte": "Renouveler l’eau et retirer les fleurs fanées, pour que les bouquets restent beaux."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Célébrer",
+     "texte": "Accompagner les temps forts de l’année liturgique, selon les couleurs et l’esprit de chaque temps."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Nous rejoindre",
+   "texte": "Le samedi matin, à tour de rôle",
+   "ancre": "organisation"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Étape",
+   "items": [
+    {
+     "titre": "Rejoindre le groupe",
+     "texte": "le groupe WhatsApp de l’équipe des fleurs"
+    },
+    {
+     "titre": "Choisir son samedi",
+     "texte": "chacun s’inscrit à son tour, selon ses disponibilités"
+    },
+    {
+     "titre": "Fleurir l’église",
+     "texte": "le samedi matin, pour la messe du dimanche"
+    }
+   ],
+   "note": "Pas besoin de savoir composer un bouquet : on apprend avec les autres."
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Offrez un samedi matin à la paroisse",
+   "texte": "Toute l’organisation passe par le groupe WhatsApp de l’équipe.",
+   "choix": [
+    {
+     "titre": "Rejoindre l’équipe des fleurs",
+     "texte": "Le groupe WhatsApp pour s’inscrire à son tour.",
+     "bouton": "Rejoindre sur WhatsApp",
      "lien": "https://chat.whatsapp.com/DkLGDUxglM08o2hz8IRJHC"
     }
    ]
