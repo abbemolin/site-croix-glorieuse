@@ -1,20 +1,127 @@
 {
  "titre": "Nettoyage de l'église",
  "rubrique": "engager",
- "description": "",
+ "description": "Le nettoyage de l’église Saint-Louis-en-ville : un samedi matin par mois, de 9 h 30 à 11 h environ, à 8 ou 10 bénévoles. Dates dans l’agenda ; inscription auprès du secrétariat.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "S’engager · Servir la liturgie",
+   "titre": "Nettoyage de l’église",
+   "citation": "Le zèle de ta maison me dévore.",
+   "reference": "Jean 2, 17",
+   "texte": "Notre église est belle grâce à des petites mains au grand cœur. Un samedi matin par mois, venez prendre soin de la maison de Dieu, qui est aussi notre bien commun : un bien pour tous et par tous.",
+   "boutons": [
+    {
+     "texte": "Je m’inscris",
+     "lien": "#inscription"
+    },
+    {
+     "texte": "Prochaines dates",
+     "lien": "#dates"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "1 samedi",
+     "texte": "par mois"
+    },
+    {
+     "valeur": "9 h 30",
+     "texte": "jusqu’à 11 h environ"
+    },
+    {
+     "valeur": "8 à 10",
+     "texte": "bénévoles, c’est l’idéal"
+    },
+    {
+     "valeur": "Tous",
+     "texte": "les bonnes volontés sont bienvenues"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Prendre soin de la maison de Dieu",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>L’église est la maison de Dieu et la maison de la communauté.</strong> Chaque jour, des fidèles y prient, s’y confessent et y reçoivent les sacrements. Son entretien ne se fait pas tout seul : il repose sur la générosité de quelques-uns au service de tous.</p><p>Une matinée de nettoyage, c’est un service concret, simple et fraternel, qui fait de l’église un lieu digne du Seigneur et accueillant pour tous ceux qui y entrent.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Seigneur, j’aime la beauté de ta maison, et le lieu où réside ta gloire.",
+       "auteur": "Psaume 25 (26), 8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "maison",
+     "titre": "Dépoussiérer",
+     "texte": "Les bancs, les statues et les rebords."
+    },
+    {
+     "icone": "main",
+     "titre": "Laver",
+     "texte": "Les sols de l’église."
+    },
+    {
+     "icone": "coeur",
+     "titre": "Ranger",
+     "texte": "Remettre l’église en ordre pour le dimanche."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Agenda",
+   "texte": "Les prochaines matinées",
+   "ancre": "dates"
+  },
+  {
+   "type": "prochaines",
+   "titre": "",
+   "motifs": [
+    "nettoyage"
+   ],
+   "recherche": "nettoyage",
+   "note": "De 9 h 30 à 11 h environ, à l’église Saint-Louis-en-ville, 11 rue Saint-Louis."
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · S’inscrire",
+   "texte": "Pour bien s’organiser",
+   "ancre": "inscription"
+  },
+  {
    "type": "texte",
-   "html": "<p>Notre église est belle grâce à des petites mains au grand cœur ! C’est aussi un bien commun, c’est-à-dire un bien pour tous et par tous !</p><p><strong>Toutes les bonnes volontés sont bienvenues tous les premiers samedis du mois</strong> (de 9h30 à 11h environ).</p><p>Comme il est bon d’être entre 8 et 10 personnes, merci de vous inscrire :</p>"
+   "html": "<p>L’idéal est d’être entre 8 et 10 personnes. <strong>Merci de vous inscrire</strong> pour que nous sachions combien nous serons : indiquez dans votre message la date à laquelle vous venez.</p>"
   },
   {
    "type": "formulaire",
-   "champs": [
-    "Nom :",
-    "Email:",
-    "Téléphone:"
-   ],
-   "a_revoir": true
+   "formulaire": "contact",
+   "objet": "Nettoyage de l’église",
+   "titre": "Je viens au nettoyage de l’église",
+   "intro": "Laissez-nous vos coordonnées et la date choisie : le secrétariat vous confirmera votre venue."
   }
  ],
  "ancien": [
