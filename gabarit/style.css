@@ -1124,3 +1124,15 @@ body.avec-lecteur{padding-bottom:var(--h-lecteur,72px)}
 .au-tete-court .au-lancer{margin:0}
 .au-credit{margin:1.2em 0;font-size:.82rem;color:var(--gris)}
 @media (max-width:640px){.au-ami-tete{flex-direction:column;align-items:flex-start;gap:14px}.au-ami-img{width:132px;height:132px}}
+
+/* lecteur Spotify chargé au clic (podcasts amis sans flux public) */
+.au-embed{margin:1.4em 0;border-radius:var(--r);overflow:hidden;background:linear-gradient(135deg,var(--doux),var(--sable));border:1px solid var(--ligne);box-shadow:var(--ombre)}
+.au-embed-ouvert{background:none;border:0;box-shadow:none;border-radius:12px}
+.au-embed iframe{display:block;border:0;border-radius:12px}
+.au-embed-voile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:30px 22px}
+.au-embed-voile svg{color:var(--bordeaux)}
+.au-embed-voile strong{font:600 1.5rem/1.2 var(--titre);color:var(--bordeaux)}
+.au-embed-voile>span{color:var(--gris-f)}
+.au-embed-ok{margin-top:6px}
+.au-embed-retenir{display:flex;align-items:center;gap:6px;font-size:.85rem;color:var(--gris-f);cursor:pointer}
+.au-embed-voile small{font-size:.78rem;color:var(--gris)}

@@ -263,10 +263,17 @@ function pageAmi(a, ctx) {
   const img = a.image ? (/^https?:/.test(a.image) ? `<img src="${attr(a.image)}" alt="" class="au-ami-img">` : image(a.image, '', { cls: 'au-ami-img', lazy: false })) : '';
   const tete = `<header class="au-ami-tete">${img}<div><span class="au-sur">Podcast ami</span><h1>${inl(a.titre)}</h1>${a.auteurs ? `<p class="au-ami-aut">par ${esc(a.auteurs)}</p>` : ''}${boutonsPlateformes(a)}</div></header>`;
   const desc = a.description ? `<div class="au-ami-desc">${paragraphes(a.description)}</div>` : '';
+  // sans flux public : lecteur Spotify, chargé seulement au clic (pas de cookie Spotify avant)
+  const sp = String((a.liens || {}).spotify || '').match(/open\.spotify\.com\/(show|episode)\/([A-Za-z0-9]+)/);
   const eps = a.episodes.length ? audio({ type: 'audio', serie: a.id, titre: '', nombre: 10, sansTete: true }, ctx)
-    : '';
+    : sp ? `<div class="au-embed" data-embed="https://open.spotify.com/embed/${sp[1]}/${sp[2]}?utm_source=generator" data-titre="${attr(a.titre)}">
+<div class="au-embed-voile"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M9.5 7.8v8.4l7-4.2z" fill="#fff"/></svg>
+<strong>Écouter « ${esc(a.titre)} » ici</strong><span>Tous les épisodes, dans le lecteur de Spotify, sans compte.</span>
+<button type="button" class="btn btn-plein au-embed-ok">Afficher le lecteur</button>
+<label class="au-embed-retenir"><input type="checkbox"> Toujours afficher les lecteurs Spotify sur ce site</label>
+<small>En l'affichant, vous acceptez que Spotify dépose ses propres cookies.</small></div></div>` : '';
   const credit = a.episodes.length ? `<p class="au-credit">Épisodes repris du flux public du podcast « ${esc(a.titre)} »${a.auteurs ? ', de ' + esc(a.auteurs) : ''}. Tous droits réservés à leurs auteurs.</p>` : '';
-  const corps = `<div class="conteneur etroit">${ariane}${tete}${desc}${eps}${credit}<p><a class="btn" href="/audios/">Tous les audios</a></p></div>`;
+  const corps = `<div class="conteneur etroit">${ariane}${tete}${a.episodes.length ? desc + eps : eps + desc}${credit}<p><a class="btn" href="/audios/">Tous les audios</a></p></div>`;
   return gabarit({ site: ctx.site, titre: a.titre, description: (a.description || '').slice(0, 160) || `${a.titre} : podcast ami de la paroisse`, chemin: ctx.chemin, corps, actif: 'paroisse', image: /^https?:/.test(a.image || '') ? '' : a.image });
 }
 
