@@ -1,29 +1,142 @@
 {
  "titre": "Maraudes",
  "rubrique": "engager",
- "description": "",
+ "description": "Les maraudes de la paroisse La Croix glorieuse : rendez-vous à 19 h 30 au presbytère, prière, puis rencontre des personnes à la rue dans Strasbourg. Ouvert à tous ; dons à déposer au presbytère ou à l’église.",
  "blocs": [
   {
-   "type": "prochaines",
-   "titre": "Prochaines maraudes",
-   "motifs": [
-    "^maraude"
-   ],
-   "recherche": "maraude",
-   "note": "Rendez-vous à 19h30 au presbytère, 2 quai Charles Frey."
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "S’engager · Servir les autres",
+   "titre": "Maraudes",
+   "citation": "J’avais faim, et vous m’avez donné à manger ; j’avais soif, et vous m’avez donné à boire ; j’étais nu, et vous m’avez habillé.",
+   "reference": "Matthieu 25, 35-36",
+   "texte": "Le soir, la paroisse part à la rencontre des personnes qui vivent dans la rue, pour leur porter de quoi manger, se couvrir, et un peu de chaleur humaine. Être au service du Christ dans les plus pauvres.",
    "boutons": [
     {
      "texte": "Rejoindre la maraude",
      "lien": "https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw"
+    },
+    {
+     "texte": "Faire un don",
+     "lien": "#dons"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "19 h 30",
+     "texte": "rendez-vous au presbytère"
+    },
+    {
+     "valeur": "21 h",
+     "texte": "retour et prière finale"
+    },
+    {
+     "valeur": "Tous",
+     "texte": "les bienvenus, mineurs accompagnés"
+    },
+    {
+     "valeur": "3",
+     "texte": "sortes de dons : nourriture, vêtements, hygiène"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Une soirée de maraude",
+   "texte": "Prier, partir, rencontrer",
+   "ancre": "soiree"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Temps",
+   "items": [
+    {
+     "titre": "Rendez-vous",
+     "texte": "à 19 h 30 au presbytère, 2 quai Charles Frey"
+    },
+    {
+     "titre": "Prière",
+     "texte": "pour confier la soirée et ceux que l’on va rencontrer"
+    },
+    {
+     "titre": "Répartition",
+     "texte": "des équipes et de ce que l’on emporte"
+    },
+    {
+     "titre": "Dans les rues",
+     "texte": "à la rencontre des personnes à la rue"
+    },
+    {
+     "titre": "Retour et prière finale",
+     "texte": "vers 21 h, au presbytère"
     }
    ]
   },
   {
    "type": "texte",
-   "html": "<h3>Etre au service du Christ</h3><h3><br></h3><p><em>Alors le Roi dira à ceux qui seront à sa droite : “Venez, les bénis de mon Père, recevez en héritage le Royaume préparé pour vous depuis la fondation du monde. Car j’avais faim, et vous m’avez donné à manger ; j’avais soif, et vous m’avez donné à boire ; j’étais un étranger, et vous m’avez accueilli ; j’étais nu, et vous m’avez habillé ; j’étais malade, et vous m’avez visité ; j’étais en prison, et vous êtes venus jusqu’à moi !”</em></p><p>Mt 25, 34-36</p><h3>Comment participer aux maraudes ?</h3><h3><br></h3><p>- en <a href=\"https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw\">rejoignant le groupe</a> pour avoir toutes les informations pratiques;</p><p>- en déposant à l'église vos dons :</p><p><strong>1. Intendance</strong></p><p>- boites de conserve sans nécessité de réchauffer (thon, sardines, maïs, sucré comme des salades de fruits)</p><p>- plats individuels déjà prêts</p><p>- barres céréales</p><p>- gâteaux salés et sucrés</p><p><strong>2. Vêtements</strong></p><p>- couvertures</p><p>- gros pulls</p><p>- bonnets</p><p>- gants</p><p><strong>3. Produits de première nécessité</strong></p><p>- brosse à dent</p><p>- dentifrice</p><p>- savon</p><h3><br></h3>"
+   "html": "<p><strong>Les maraudes sont organisées par la paroisse et ouvertes à tous.</strong> Les mineurs doivent être accompagnés d’un adulte. Toutes les informations pratiques passent par le groupe WhatsApp de la maraude.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Agenda",
+   "texte": "Les prochaines maraudes",
+   "ancre": "dates"
+  },
+  {
+   "type": "prochaines",
+   "titre": "",
+   "motifs": [
+    "^maraude"
+   ],
+   "recherche": "maraude",
+   "note": "Rendez-vous à 19 h 30 au presbytère, 2 quai Charles Frey."
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Donner",
+   "texte": "Ce dont nous avons besoin",
+   "ancre": "dons"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "coeur",
+     "titre": "Nourriture",
+     "texte": "Conserves qui se mangent sans réchauffer (thon, sardines, maïs, salades de fruits), plats individuels déjà prêts, barres de céréales, gâteaux salés et sucrés."
+    },
+    {
+     "icone": "maison",
+     "titre": "Vêtements",
+     "texte": "Couvertures, gros pulls, bonnets, gants."
+    },
+    {
+     "icone": "main",
+     "titre": "Hygiène",
+     "texte": "Brosses à dents, dentifrice, savon."
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Où déposer vos dons ?</strong> Au presbytère, 2 quai Charles Frey, ou à l’église Saint-Louis-en-ville, 11 rue Saint-Louis.</p>"
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Venez marauder avec nous",
+   "texte": "Les dates et les informations pratiques passent par le groupe WhatsApp.",
+   "choix": [
+    {
+     "titre": "Rejoindre la maraude",
+     "texte": "Le groupe WhatsApp des maraudes de la paroisse.",
+     "bouton": "Rejoindre sur WhatsApp",
+     "lien": "https://chat.whatsapp.com/J34h4TUU6L7KCGcyyoadnw"
+    }
+   ]
   }
  ],
  "ancien": [
