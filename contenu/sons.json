@@ -1688,5 +1688,19 @@
  ],
  "page": {
   "chapeau": "Podcasts et contes"
- }
+ },
+ "amis": [
+  {
+   "id": "souffle",
+   "titre": "Souffle",
+   "auteurs": "Alfred, Clotilde et Emeline",
+   "description": "Quel souffle mystérieux pousse quelqu’un à changer de chemin, à bouleverser sa vie, à se laisser conduire là où il n’aurait jamais pensé aller, au nom de Jésus-Christ ?\nDans chaque épisode, nous rencontrons une personne qui raconte son parcours de foi : sa rencontre avec Dieu, sa découverte de Jésus, ses doutes, ses combats et ce qui l’a conduit vers l’Église catholique.\nNous vous invitons à entendre ces histoires de conversion, ces témoignages chrétiens, ces chemins spirituels uniques. Entendre ce qui les anime, ce qui les transforme. Entendre leur respiration intérieure. Entendre leur souffle.",
+   "image": "/images/podcast-souffle.webp",
+   "flux": "",
+   "liens": {
+    "spotify": "https://open.spotify.com/show/033DY3yaexfX1HhTVlzORj"
+   },
+   "nombre": 30
+  }
+ ]
 }

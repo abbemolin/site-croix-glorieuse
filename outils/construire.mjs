@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as R from '../gabarit/rendu.mjs';
+import { chargerAmis } from './flux.mjs';
 
 const RACINE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SORTIE = path.join(RACINE, '_site');
@@ -30,6 +31,8 @@ const accueil = existe('contenu/accueil.json') ? lire('contenu/accueil.json') : 
 const photos = existe('contenu/phototheque.json') ? lire('contenu/phototheque.json') : {};
 const reutilisables = Object.fromEntries(dossierJson('contenu/blocs'));
 const sons = existe('contenu/sons.json') ? lire('contenu/sons.json') : { series: [] };
+// podcasts amis : épisodes lus dans leur flux public (sans bloquer la construction si un flux ne répond pas)
+sons.amisCharges = (sons.amis || []).length ? await chargerAmis(sons.amis) : [];
 const toutesPages = Object.fromEntries(dossierJson('contenu/pages'));
 const pages = Object.fromEntries(Object.entries(toutesPages).filter(([, p]) => visible(p)));
 const tousArticles = dossierJson('contenu/articles').map(([slug, a]) => ({ slug, ...a }));
@@ -94,10 +97,10 @@ for (const [slug, p] of Object.entries(SIMPLES)) {
 if (!pages.audios) {
   rendre('/audios/', () => R.pageAudios(ctx));
   index.push({ t: 'Audios', u: '/audios/', r: rubTitre('paroisse'), x: 'Podcasts, contes et enseignements de la paroisse à écouter.', c: 'audios podcasts contes ecouter ' + R.seriesVisibles(ctx).map((x) => x.titre).join(' ') });
-  for (const x of R.seriesVisibles(ctx)) {
+  for (const x of [...R.seriesVisibles(ctx), ...R.amisCharges(ctx)]) {
     rendre(R.adresseSerie(x), () => R.pageSerieAudio(x, ctx));
-    const t = [x.description].concat(R.episodesVisibles(x).map((e) => e.titre + ' ' + (e.description || ''))).filter(Boolean).join(' ');
-    index.push({ t: x.titre, u: R.adresseSerie(x), r: 'Audios', x: resume(x.description || t, 170), c: x.titre + ' ' + t });
+    const t = [x.description, x.auteurs].concat((x.ami ? x.episodes : R.episodesVisibles(x)).map((e) => e.titre + ' ' + (e.description || ''))).filter(Boolean).join(' ');
+    index.push({ t: x.titre, u: R.adresseSerie(x), r: x.ami ? 'Audios · podcast ami' : 'Audios', x: resume(x.description || t, 170), c: x.titre + ' ' + t });
   }
 }
 
