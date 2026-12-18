@@ -1,31 +1,163 @@
 {
  "titre": "Couture — ouvroir liturgique",
  "rubrique": "engager",
- "description": "",
+ "description": "L’atelier de couture liturgique de la paroisse : restauration et création d’ornements, chaque mardi de 14 h à 16 h et un mercredi soir par mois au presbytère. Tous niveaux, débutants bienvenus.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "S’engager · Servir la liturgie",
+   "titre": "Couture — ouvroir liturgique",
+   "citation": "Seigneur, j’aime la beauté de ta maison, et le lieu où réside ta gloire.",
+   "reference": "Psaume 25 (26), 8",
+   "texte": "Restaurer et créer les ornements de nos messes : l’atelier de couture liturgique de la paroisse vous accueille, que vous sachiez coudre ou non.",
+   "boutons": [
+    {
+     "texte": "Prochaines dates",
+     "lien": "#dates"
+    },
+    {
+     "texte": "Donner des tissus",
+     "lien": "#dons"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "Mardi",
+     "texte": "de 14 h à 16 h, hors vacances scolaires"
+    },
+    {
+     "valeur": "Mercredi soir",
+     "texte": "ouvroir, une fois par mois"
+    },
+    {
+     "valeur": "Presbytère",
+     "texte": "2 quai Charles Frey"
+    },
+    {
+     "valeur": "Tous niveaux",
+     "texte": "débutants bienvenus"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Rien n’est trop beau pour le Seigneur",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Les ornements liturgiques ne sont pas un décor.</strong> Chasubles, étoles, voiles de calice, nappes d’autel : ils servent au culte rendu à Dieu, et leur beauté dit quelque chose du mystère célébré. Par leurs couleurs, ils accompagnent aussi les fidèles dans le temps liturgique.</p><p>Les entretenir, les restaurer et en créer de nouveaux, c’est offrir son temps et le travail de ses mains pour que la messe soit célébrée avec dignité. Un service humble et caché, vécu dans une ambiance fraternelle.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur.",
+       "auteur": "Colossiens 3, 23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Ce que nous faisons",
+   "texte": "Restaurer, créer, entretenir",
+   "ancre": "atelier"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "main",
+     "titre": "Restaurer",
+     "texte": "Redonner vie aux ornements anciens de la paroisse : reprises, broderies, doublures, galons."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Créer",
+     "texte": "Confectionner de nouveaux ornements pour la liturgie."
+    },
+    {
+     "icone": "croix",
+     "titre": "Entretenir",
+     "texte": "Prendre soin du linge d’autel et des ornements utilisés chaque semaine."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Nous rejoindre",
+   "texte": "Deux rendez-vous au presbytère",
+   "ancre": "dates"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "horloge",
+     "titre": "L’atelier du mardi",
+     "texte": "Chaque mardi de 14 h à 16 h, sauf pendant les vacances scolaires."
+    },
+    {
+     "icone": "horloge",
+     "titre": "L’ouvroir du mercredi soir",
+     "texte": "Un mercredi soir par mois : les dates sont dans l’agenda ci-dessous."
+    }
+   ]
+  },
+  {
    "type": "texte",
-   "html": "<h3>La paroisse propose un atelier de couture liturgique pour la restauration et la création d'ornements.</h3><p>Tous les mardis de 14h à 16h, sauf pendant les vacances scolaires</p><p></p>"
+   "html": "<p><strong>Pas besoin d’inscription ni de savoir coudre :</strong> venez directement au presbytère, 2 quai Charles Frey. Tous les niveaux sont les bienvenus, même les débutants.</p>"
   },
   {
    "type": "prochaines",
-   "titre": "Prochaines dates",
+   "titre": "Prochains ouvroirs",
    "motifs": [
-    "Ouvroir"
+    "ouvroir",
+    "couture"
    ],
-   "recherche": "O"
+   "recherche": "ouvroir"
   },
   {
-   "type": "appel",
-   "titre": "Rejoindre le groupe",
-   "texte": "",
-   "bouton": "",
-   "lien": "",
-   "icone": "coeur"
+   "type": "intertitre",
+   "surtitre": "4 · Donner",
+   "texte": "Tissus, galons et fils",
+   "ancre": "dons"
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Vous avez des tissus, des galons, des fils ou des fournitures de couture dont vous ne vous servez plus ?</strong> Ils peuvent servir à l’atelier. Déposez-les au presbytère, 2 quai Charles Frey.</p>"
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Venir",
+   "titre": "Venez coudre pour la liturgie",
+   "texte": "Un mardi après-midi ou un mercredi soir : il suffit de pousser la porte du presbytère.",
+   "choix": [
+    {
+     "titre": "Les prochaines dates",
+     "texte": "Les ouvroirs du mercredi soir sont dans l’agenda de la paroisse.",
+     "bouton": "Voir l’agenda",
+     "lien": "/horaires/?q=ouvroir"
+    }
+   ]
   }
  ],
  "ancien": [
   "/couture---ouvroir-liturgique"
- ],
- "descriptionAuto": "La paroisse propose un atelier de couture liturgique pour la restauration et la création d'ornements. Tous les mardis de 14h à 16h, sauf pendant les…"
+ ]
 }
