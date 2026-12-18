@@ -272,6 +272,26 @@
   }
   W_ADD('hashchange', viserEpisode);
 
+  // ---------- lecteur Spotify des podcasts amis sans flux : chargé seulement au clic ----------
+  function ouvrirEmbed(b, retenir) {
+    if (retenir) { try { localStorage.setItem('spotify-ok', '1'); } catch (e) { /* rien */ } }
+    const f = document.createElement('iframe');
+    f.src = b.dataset.embed; f.title = 'Lecteur Spotify : ' + (b.dataset.titre || 'podcast');
+    f.width = '100%'; f.height = '352'; f.loading = 'lazy'; f.setAttribute('frameborder', '0');
+    f.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+    b.replaceChildren(f); b.classList.add('au-embed-ouvert');
+    if (piste() && !son.paused) son.pause();   // pas deux sons en même temps
+  }
+  function lierEmbeds() {
+    let ok = false; try { ok = localStorage.getItem('spotify-ok') === '1'; } catch (e) { /* rien */ }
+    $$('.au-embed').forEach((b) => {
+      if (b.dataset.lie) return; b.dataset.lie = '1';
+      if (ok) { ouvrirEmbed(b, false); return; }
+      const bt = $('.au-embed-ok', b);
+      if (bt) bt.addEventListener('click', () => ouvrirEmbed(b, !!($('.au-embed-retenir input', b) || {}).checked));
+    });
+  }
+
   // ---------- navigation sans coupure ----------
   let pageCourante = location.pathname + location.search, dejaDoux = false;
   const FICHIER = /\.(?!html?$)[a-z0-9]{2,5}$/i;
@@ -344,7 +364,7 @@
     if (h) h.scrollIntoView(); else scrollTo(0, y || 0);
     const main = $('#contenu');
     if (main && pousser) { main.setAttribute('tabindex', '-1'); main.focus({ preventScroll: true }); }
-    lierBlocs(); viserEpisode();
+    lierBlocs(); viserEpisode(); lierEmbeds();
   }
 
   // ---------- démarrage ----------
@@ -356,7 +376,7 @@
       charger(g.n, { jouer: false, depuis: g.t });
       if (g.lit) son.play().catch(() => majEtat());   // souvent refusé par le navigateur : le lecteur attend un clic
     }
-    lierBlocs(); viserEpisode();
+    lierBlocs(); viserEpisode(); lierEmbeds();
     W_ADD('resize', () => { if (!barre.hidden) document.documentElement.style.setProperty('--h-lecteur', barre.offsetHeight + 'px'); });
   };
   if (document.readyState === 'loading') D_ADD('DOMContentLoaded', demarrer); else demarrer();
