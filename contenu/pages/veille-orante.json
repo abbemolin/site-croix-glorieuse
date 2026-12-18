@@ -16,8 +16,8 @@
      "lien": "#contact"
     },
     {
-     "texte": "En quoi ça consiste ?",
-     "lien": "#role"
+     "texte": "Horaires d’ouverture",
+     "lien": "#horaires"
     }
    ]
   },
@@ -52,7 +52,36 @@
   },
   {
    "type": "intertitre",
-   "surtitre": "2 · Le rôle du veilleur",
+   "surtitre": "2 · Quand l’église est ouverte",
+   "texte": "Des horaires grâce aux bénévoles",
+   "ancre": "horaires"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>L’église Saint-Louis-en-ville est ouverte pour <strong>toutes les messes, les laudes, les vêpres, l’adoration et le chapelet</strong>. En plus de ces offices, les veilleurs assurent son ouverture aux heures suivantes :</p><table><thead><tr><th>Jour</th><th>Ouverture assurée par les veilleurs</th></tr></thead><tbody><tr><td><strong>Lundi</strong></td><td>10 h – 11 h · 16 h – 18 h 30</td></tr><tr><td><strong>Mardi</strong></td><td>8 h 30 – 11 h 15</td></tr><tr><td><strong>Mercredi</strong></td><td>8 h – 9 h 30</td></tr><tr><td><strong>Jeudi</strong></td><td>8 h – 12 h · 15 h 30 – 18 h</td></tr><tr><td><strong>Vendredi</strong></td><td>8 h – 9 h 30</td></tr><tr><td><strong>Samedi</strong></td><td>8 h – 9 h 30 · 15 h 30 – 17 h</td></tr></tbody></table>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "chiffre",
+       "valeur": "6 jours",
+       "texte": "d’ouverture en plus des offices, grâce aux veilleurs. Chaque nouveau veilleur permet d’ouvrir plus longtemps."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Le rôle du veilleur",
    "texte": "Accueillir et veiller",
    "ancre": "role"
   },
@@ -78,7 +107,7 @@
   },
   {
    "type": "intertitre",
-   "surtitre": "3 · Devenir veilleur",
+   "surtitre": "4 · Devenir veilleur",
    "texte": "Prendre contact avec le curé",
    "ancre": "contact"
   },
