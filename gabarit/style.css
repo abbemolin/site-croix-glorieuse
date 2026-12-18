@@ -1102,3 +1102,25 @@ body.avec-lecteur{padding-bottom:var(--h-lecteur,72px)}
 .oe-pastille.ouverte{background:#2e8b57;box-shadow:0 0 0 5px rgba(46,139,87,.18)}
 .oe-lien{margin-left:auto;font-weight:600;font-size:.88rem;color:var(--bordeaux);white-space:nowrap}
 @media (max-width:560px){.oe{flex-wrap:wrap}.oe-lien{margin-left:28px}}
+
+/* podcasts amis */
+.au-amis{margin-top:2.4em;padding-top:1.4em;border-top:1px solid var(--ligne)}
+.au-amis .au-h{margin-top:0}
+.au-amis-intro{margin:-.2em 0 1em;color:var(--gris-f)}
+.au-s-aut{font-size:.85rem;color:var(--gris);font-style:italic}
+.au-s-desc{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.au-ami .au-sur{color:var(--bordeaux)}
+.au-ami-tete{display:flex;gap:24px;align-items:center;margin:.4em 0 1.2em}
+.au-ami-img{width:180px;height:180px;flex:none;object-fit:cover;border-radius:14px;box-shadow:0 8px 24px rgba(36,28,30,.2)}
+.au-ami-tete h1{margin:.1em 0 .1em}
+.au-ami-aut{margin:0 0 .8em;color:var(--gris-f);font-style:italic}
+.au-plateformes{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.au-plateformes>span{font:700 .72rem var(--texte);letter-spacing:.08em;text-transform:uppercase;color:var(--gris);margin-right:4px}
+.au-pf{padding:6px 14px;font-size:.88rem}
+.au-ami-desc{color:var(--gris-f);font-size:1.02rem;line-height:1.65}
+.au-ami-desc p{margin:0 0 .7em}
+.au-tete-court{padding:14px 22px;background:var(--ivoire)}
+.au-tete-court .au-info{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.au-tete-court .au-lancer{margin:0}
+.au-credit{margin:1.2em 0;font-size:.82rem;color:var(--gris)}
+@media (max-width:640px){.au-ami-tete{flex-direction:column;align-items:flex-start;gap:14px}.au-ami-img{width:132px;height:132px}}
