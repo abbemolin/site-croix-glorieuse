@@ -24,7 +24,8 @@
   };
   burger.addEventListener('click', () => basculer(!menu.classList.contains('ouvert')));
   addEventListener('resize', () => { if (bureau() && menu.classList.contains('ouvert')) basculer(false); });
-  document.documentElement.style.setProperty('--haut-entete', entete.offsetHeight + 'px');
+  const majHaut = () => document.documentElement.style.setProperty('--haut-entete', entete.offsetHeight + 'px');
+  majHaut(); addEventListener('resize', majHaut);
 
   /* ---------- cartes d'action à plusieurs choix (ex. baptême enfant / adulte) ---------- */
   const fermerChoix = (sauf) => $$('.t-choix.ouvert').forEach((c) => { if (c !== sauf) { c.classList.remove('ouvert'); $('.t-ouvrir', c).setAttribute('aria-expanded', 'false'); } });
