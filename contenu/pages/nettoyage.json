@@ -1,7 +1,7 @@
 {
  "titre": "Nettoyage de l'église",
  "rubrique": "engager",
- "description": "Le nettoyage de l’église Saint-Louis-en-ville : un samedi matin par mois, de 9 h 30 à 11 h environ, à 8 ou 10 bénévoles. Dates dans l’agenda ; inscription auprès du secrétariat.",
+ "description": "Le nettoyage de l’église Saint-Louis-en-ville : le premier samedi du mois, à la fin de la messe de 9 h, jusqu’à 11 h environ. Sans inscription : venez directement.",
  "blocs": [
   {
    "type": "entete",
@@ -9,15 +9,15 @@
    "titre": "Nettoyage de l’église",
    "citation": "Le zèle de ta maison me dévore.",
    "reference": "Jean 2, 17",
-   "texte": "Notre église est belle grâce à des petites mains au grand cœur. Un samedi matin par mois, venez prendre soin de la maison de Dieu, qui est aussi notre bien commun : un bien pour tous et par tous.",
+   "texte": "Notre église est belle grâce à des petites mains au grand cœur. Le premier samedi du mois, après la messe de 9 h, venez prendre soin de la maison de Dieu, qui est aussi notre bien commun : un bien pour tous et par tous.",
    "boutons": [
-    {
-     "texte": "Je m’inscris",
-     "lien": "#inscription"
-    },
     {
      "texte": "Prochaines dates",
      "lien": "#dates"
+    },
+    {
+     "texte": "Comment venir ?",
+     "lien": "#venir"
     }
    ]
   },
@@ -25,20 +25,20 @@
    "type": "chiffres",
    "items": [
     {
-     "valeur": "1 samedi",
-     "texte": "par mois"
+     "valeur": "1er samedi",
+     "texte": "du mois"
     },
     {
-     "valeur": "9 h 30",
-     "texte": "jusqu’à 11 h environ"
+     "valeur": "Après la messe",
+     "texte": "de 9 h, jusqu’à 11 h environ"
     },
     {
-     "valeur": "8 à 10",
-     "texte": "bénévoles, c’est l’idéal"
+     "valeur": "Saint-Louis",
+     "texte": "11 rue Saint-Louis"
     },
     {
      "valeur": "Tous",
-     "texte": "les bonnes volontés sont bienvenues"
+     "texte": "sans inscription"
     }
    ]
   },
@@ -104,24 +104,31 @@
     "nettoyage"
    ],
    "recherche": "nettoyage",
-   "note": "De 9 h 30 à 11 h environ, à l’église Saint-Louis-en-ville, 11 rue Saint-Louis."
+   "note": "À la fin de la messe de 9 h, jusqu’à 11 h environ, à l’église Saint-Louis-en-ville."
   },
   {
    "type": "intertitre",
-   "surtitre": "3 · S’inscrire",
-   "texte": "Pour bien s’organiser",
-   "ancre": "inscription"
+   "surtitre": "3 · Venir",
+   "texte": "Il suffit de venir",
+   "ancre": "venir"
   },
   {
    "type": "texte",
-   "html": "<p>L’idéal est d’être entre 8 et 10 personnes. <strong>Merci de vous inscrire</strong> pour que nous sachions combien nous serons : indiquez dans votre message la date à laquelle vous venez.</p>"
+   "html": "<p><strong>Pas besoin de s’inscrire :</strong> le premier samedi du mois, restez simplement après la messe de 9 h à l’église Saint-Louis-en-ville. Toutes les bonnes volontés sont bienvenues, même pour une demi-heure.</p>"
   },
   {
-   "type": "formulaire",
-   "formulaire": "contact",
-   "objet": "Nettoyage de l’église",
-   "titre": "Je viens au nettoyage de l’église",
-   "intro": "Laissez-nous vos coordonnées et la date choisie : le secrétariat vous confirmera votre venue."
+   "type": "bandeau",
+   "surtitre": "Le premier samedi du mois",
+   "titre": "À la fin de la messe de 9 h",
+   "texte": "Venez nous rejoindre pour le ménage de l’église : un service simple, utile et fraternel.",
+   "choix": [
+    {
+     "titre": "Les prochaines dates",
+     "texte": "Toutes les matinées de nettoyage sont dans l’agenda.",
+     "bouton": "Voir l’agenda",
+     "lien": "/horaires/?q=nettoyage"
+    }
+   ]
   }
  ],
  "ancien": [
