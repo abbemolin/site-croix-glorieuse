@@ -1,126 +1,167 @@
 {
  "titre": "Chemin de Croix",
  "rubrique": "prier",
- "description": "",
+ "description": "Le chemin de croix à la paroisse La Croix glorieuse : les vendredis de Carême à 17h45, et quinze méditations à lire et à écouter.",
+ "ancien": [
+  "/chemin-de-croix"
+ ],
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Prier",
+   "titre": "Chemin de Croix",
+   "texte": "Suivre Jésus sur le chemin du Calvaire : à l’église chaque vendredi de Carême, ou chez soi avec nos méditations à lire et à écouter.",
+   "image": "/images/chemin-de-croix-4.webp",
+   "boutons": [
+    {
+     "texte": "Choisir une méditation",
+     "lien": "#meditations"
+    }
+   ]
+  },
+  {
    "type": "prochaines",
-   "titre": "Prochaines dates",
+   "titre": "Prochains chemins de croix",
    "motifs": [
     "chemin de croix"
    ],
-   "recherche": "chemin de croix"
+   "recherche": "chemin de croix",
+   "note": "Le chemin de croix est médité à l’église tous les vendredis de Carême à 17h45."
+  },
+  {
+   "type": "intertitre",
+   "texte": "Qu’est-ce que le chemin de croix ?",
+   "surtitre": "La dévotion"
   },
   {
    "type": "texte",
-   "html": "<h3>Le chemin de Croix est médité tous les vendredis de Carême à 17h45.</h3>"
+   "html": "<p>Le chemin de croix suit Jésus de la condamnation par Pilate jusqu’au tombeau, en quatorze stations. Né des pèlerinages à Jérusalem, où l’on refaisait à pied la Voie douloureuse, il a été répandu en Occident par les Franciscains, en particulier saint Léonard de Port-Maurice, pour que chacun puisse accomplir ce pèlerinage dans son église.</p><p>À chaque station, on contemple un moment de la Passion, on prie et on passe à la suivante. On peut le faire seul : devant les quatorze croix d’une église, en allant d’une station à l’autre, ou chez soi en lisant ou en écoutant une des méditations ci-dessous.</p><p><strong>Indulgence plénière</strong> : l’Église l’accorde à ceux qui font pieusement le chemin de croix devant des stations régulièrement érigées, en méditant la Passion et en allant d’une station à l’autre, aux conditions habituelles (confession, communion, prière aux intentions du Souverain Pontife, détachement de tout péché). Voir aussi la page <a href=\"/indulgences/\">Indulgences</a>.</p>"
   },
   {
-   "type": "galerie",
-   "images": [
+   "type": "intertitre",
+   "texte": "Méditer le chemin de croix",
+   "surtitre": "Nos méditations",
+   "ancre": "meditations"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/chemin-de-croix-4.webp",
+     "alt": "",
+     "lien": "/chemin-de-croix-medite/",
+     "titre": "Chemin de Croix médité",
+     "texte": "« Ma vie, nul ne la prend, mais c’est moi qui la donne. » Les quatorze stations méditées pas à pas."
+    },
     {
      "src": "/images/chemin-de-croix-1.webp",
      "alt": "",
-     "lien": "/481-cdc-marie-coredemptrice-mediatrice-et-avocate",
-     "titre": "Chemin de Croix avec Marie Corédemptrice, Médiatrice et Avocate"
+     "lien": "/chemin-de-croix-marie-coredemptrice/",
+     "titre": "Avec Marie Corédemptrice, Médiatrice et Avocate",
+     "texte": "Suivre Jésus sur le chemin du Calvaire aux côtés de sa Mère, associée à l’œuvre de la Rédemption."
     },
     {
      "src": "/images/chemin-de-croix-2.webp",
      "alt": "",
-     "lien": "/419-cdc-herrade-de-landsberg",
-     "titre": "Chemin de Croix avec les enfants de l'école Herrade de Landsberg"
+     "lien": "/chemin-de-croix-herrade-de-landsberg/",
+     "titre": "Avec les enfants de l’école Herrade de Landsberg",
+     "texte": "Le chemin de croix prié et lu par les enfants de l’école."
     },
     {
      "src": "/images/chemin-de-croix-3.webp",
      "alt": "",
-     "lien": "/107-cdc-avec-ste-mm",
-     "titre": "Chemin de Croix avec Sainte Marie Madeleine médité par l'abbé Nicolas Tousch"
-    },
-    {
-     "src": "/images/chemin-de-croix-4.webp",
-     "alt": "",
-     "lien": "https://cdn.website-editor.net/s/3339e75fd3364ae2b2270b0884efa142/files/uploaded/CHEMIN%2520DE%2520CROIX%25201%2520A.pdf?Expires=1799258103&Signature=sjvCB8SpquwdWJFXfo5guQlHyF8AsQNnaVWRGfByZJhye1ctr2hvOJznIhxsa0SIykvTcqtpR3FZWTk7TnUKnfumJQU4l8eVD3-xQhRD1hN3MImRxlMCSTihyg1nuItAnuK4Z4W6aazbIMnvuGNQXdxSXusmETCLTk6fJO3VAoeizJIuSKxtRxNsyveE83kFeDVSO3IqBeLV44ZxrgkpuD7GIdBOZ6KrZGD4fx7ConFCOos55C~zLIQVxino999Iry~kfzJ-U5MJpXLRQrlCgANHwdii-itPP43RZcrwxbi~j6d0vhEeGBxFA4UgnrkmmZkWVNKCvHOaHvXVji5MKw__&Key-Pair-Id=K2NXBXLF010TJW",
-     "titre": "Chemin de Croix médité",
-     "texte": "« Ma vie nul ne la prend, mais c’est moi qui la donne ! »"
+     "lien": "/chemin-de-croix-sainte-marie-madeleine/",
+     "titre": "Avec sainte Marie-Madeleine",
+     "texte": "Chemin de croix médité par l’abbé Nicolas Tousch."
     },
     {
      "src": "/images/chemin-de-croix-5.webp",
      "alt": "",
-     "lien": "/chemin-de-croix-des-malades",
+     "lien": "/chemin-de-croix-des-malades/",
      "titre": "Chemin de Croix des malades",
-     "texte": "Jésus s'adrese aux malades dans un coeur à coeur"
+     "texte": "Jésus s’adresse aux malades dans un cœur à cœur."
     },
     {
      "src": "/images/chemin-de-croix-6.webp",
      "alt": "",
-     "lien": "/chemin-de-croix-avec-marie",
-     "titre": "« Marie retenait tous ces événements, les méditant dans son cœur »",
-     "texte": "Colloque intérieur de Marie"
+     "lien": "/chemin-de-croix-avec-marie/",
+     "titre": "« Marie retenait tous ces événements »",
+     "texte": "Colloque intérieur de Marie, qui méditait toutes ces choses dans son cœur."
     },
     {
      "src": "/images/chemin-de-croix-7.webp",
      "alt": "",
-     "lien": "/93-cdc-nd-des-douleurs",
-     "titre": "Chemin de Croix avec Notre Dame des douleurs"
+     "lien": "/chemin-de-croix-notre-dame-des-douleurs/",
+     "titre": "Avec Notre-Dame des Douleurs",
+     "texte": "Les quatorze stations vécues avec la Vierge des Douleurs."
     },
     {
      "src": "/images/chemin-de-croix-8.webp",
      "alt": "",
-     "lien": "/chemin-de-croix-des-pensées-de-jésus",
-     "titre": "Les pensées du Coeur de Jésus",
-     "texte": "Colloque intérieur de Jésus"
+     "lien": "/chemin-de-croix-pensees-du-coeur-de-jesus/",
+     "titre": "Les pensées du Cœur de Jésus",
+     "texte": "Colloque intérieur de Jésus sur le chemin du Calvaire."
     },
     {
      "src": "/images/chemin-de-croix-9.webp",
      "alt": "",
-     "lien": "/chemin-de-croix-avec-saint-joseph",
-     "titre": "Chemin de Croix avec Saint Joseph",
-     "texte": "\"Il n’a pas versé son sang pour le nom du Christ, mais c’est son amour pour Jésus qui a fait de sa vie un long martyre\""
-    },
-    {
-     "src": "/images/chemin-de-croix-10.webp",
-     "alt": "",
-     "lien": "https://cdn.website-editor.net/s/3339e75fd3364ae2b2270b0884efa142/files/uploaded/06%2520CHEMIN%2520DE%2520LUMIERE%2520B.pdf?Expires=1799258103&Signature=EoonQwJswRHEk-hpOXF85aOrtyU7DAsCyX60523jALxT~3gQTwPFA03~OBJh2snCyo2NQj0YCywLyB5IKbmnBM4X18Urjs8qmXKodDAinGBt367rpx6auGzngjqVBlTlGH1CIMg2MQ4l~sjD1ED~VcEyYfxFcXoWBX8prbXytioqagUHBAwwdUJZNuxbRb9ErdttX~aUVZtrey1LcUDWv6g1LlztjHtqy~2todGrmJnFHicXF-nP0Ddkk0JBXwOrEjSDxv7NN2CLhHVklhCF3amG~reh1NMVfWU~vdwv08aUF0Rnzku8kL7w7jOcWEQfmHHBBQdAHeTc8mzB7Pxlqw__&Key-Pair-Id=K2NXBXLF010TJW",
-     "titre": "Chemin de lumière",
-     "texte": "Après Pâques, méditer la Réssurection du Christ"
+     "lien": "/chemin-de-croix-saint-joseph/",
+     "titre": "Avec saint Joseph",
+     "texte": "« Il n’a pas versé son sang pour le nom du Christ, mais c’est son amour pour Jésus qui a fait de sa vie un long martyre. »"
     },
     {
      "src": "/images/chemin-de-croix-11.webp",
      "alt": "",
-     "lien": "/il-sest-livré",
-     "titre": "Il s'est livré",
-     "texte": "Unissons-nous à Marie et suivons Jésus sur son chemin de croix. Avec elle, méditons les paroles de saint Paul « Il m’a aimé et Il s’est livré pour moi » (Galates 2, 20) ..."
+     "lien": "/chemin-de-croix-il-s-est-livre-pour-moi/",
+     "titre": "« Il s’est livré pour moi »",
+     "texte": "Unis à Marie, méditer la parole de saint Paul : « Il m’a aimé et il s’est livré pour moi » (Ga 2, 20)."
     },
     {
      "src": "/images/chemin-de-croix-12.webp",
      "alt": "",
-     "lien": "/cdc-kuder",
-     "titre": "Chemin de Croix méditatif des stations de René Kuder",
-     "texte": "en l'église Sainte Madeleine de Strasbourg"
+     "lien": "/chemin-de-croix-rene-kuder/",
+     "titre": "Les stations de René Kuder",
+     "texte": "Chemin de croix méditatif devant les stations peintes par René Kuder en l’église Sainte-Madeleine de Strasbourg."
     },
     {
      "src": "/images/chemin-de-croix-13.webp",
      "alt": "",
-     "lien": "/135-cdc-dollmann",
-     "titre": "Chemin de Croix avec Monseigneur Vincent Dollmann"
+     "lien": "/chemin-de-croix-mgr-dollmann/",
+     "titre": "Avec Mgr Vincent Dollmann",
+     "texte": "Chemin de croix médité par Mgr Vincent Dollmann."
     },
     {
      "src": "/images/chemin-de-croix-14.webp",
      "alt": "",
-     "lien": "/72-cdc-gouyaud",
-     "titre": "Chemin de croix médité par le chanoine Christian Gouyaud"
+     "lien": "/chemin-de-croix-chanoine-gouyaud/",
+     "titre": "Avec le chanoine Christian Gouyaud",
+     "texte": "Chemin de croix médité par le chanoine Christian Gouyaud."
     },
     {
      "src": "/images/chemin-de-croix-15.webp",
      "alt": "",
-     "lien": "/73-cdc-chretiens-persecutes",
-     "titre": "Chemin de Croix pour les chréiens persécutés",
-     "texte": "médité par le Chanoine Christian Gouyaud"
+     "lien": "/chemin-de-croix-chretiens-persecutes/",
+     "titre": "Pour les chrétiens persécutés",
+     "texte": "À chaque station, une prière pour nos frères qui souffrent pour le nom du Christ."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Après Pâques : le chemin de lumière",
+   "surtitre": "Temps pascal"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/chemin-de-croix-10.webp",
+     "alt": "",
+     "lien": "/chemin-de-lumiere/",
+     "titre": "Chemin de lumière",
+     "texte": "Après Pâques, méditer la Résurrection du Christ en vingt stations."
     }
    ]
   }
- ],
- "ancien": [
-  "/chemin-de-croix"
  ]
 }

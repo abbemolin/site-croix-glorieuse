@@ -7,6 +7,1683 @@
    "image": "/images/grand-altarpiece-1.webp",
    "ordre": "numerote",
    "episodes": []
+  },
+  {
+   "id": "chemin-de-croix-marie-coredemptrice",
+   "titre": "Chemin de Croix — Avec Marie Corédemptrice, Médiatrice et Avocate",
+   "description": "Suivre Jésus sur le chemin du Calvaire aux côtés de sa Mère, associée à l’œuvre de la Rédemption.",
+   "image": "/images/chemin-de-croix-1.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/00.mp3",
+     "duree": 379,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/01.mp3",
+     "duree": 255,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/02.mp3",
+     "duree": 283,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/03.mp3",
+     "duree": 191,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/04.mp3",
+     "duree": 173,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/05.mp3",
+     "duree": 171,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/06.mp3",
+     "duree": 175,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/07.mp3",
+     "duree": 150,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/08.mp3",
+     "duree": 150,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/09.mp3",
+     "duree": 196,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/10.mp3",
+     "duree": 222,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/11.mp3",
+     "duree": 134,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/12.mp3",
+     "duree": 227,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/13.mp3",
+     "duree": 209,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-marie-coredemptrice-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-marie-coredemptrice/14.mp3",
+     "duree": 746,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-herrade-de-landsberg",
+   "titre": "Chemin de Croix — Avec les enfants de l’école Herrade de Landsberg",
+   "description": "Le chemin de croix prié et lu par les enfants de l’école.",
+   "image": "/images/chemin-de-croix-2.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/00.mp3",
+     "duree": 75,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/01.mp3",
+     "duree": 137,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/02.mp3",
+     "duree": 134,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/03.mp3",
+     "duree": 129,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/04.mp3",
+     "duree": 138,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/05.mp3",
+     "duree": 147,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/06.mp3",
+     "duree": 135,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/07.mp3",
+     "duree": 134,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/08.mp3",
+     "duree": 137,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/09.mp3",
+     "duree": 110,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/10.mp3",
+     "duree": 155,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/11.mp3",
+     "duree": 139,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/12.mp3",
+     "duree": 147,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/13.mp3",
+     "duree": 137,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-herrade-de-landsberg-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-herrade-de-landsberg/14.mp3",
+     "duree": 293,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-sainte-marie-madeleine",
+   "titre": "Chemin de Croix — Avec sainte Marie-Madeleine",
+   "description": "Chemin de croix médité par l’abbé Nicolas Tousch.",
+   "image": "/images/chemin-de-croix-3.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/00.mp3",
+     "duree": 104,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/01.mp3",
+     "duree": 194,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/02.mp3",
+     "duree": 199,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/03.mp3",
+     "duree": 209,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/04.mp3",
+     "duree": 184,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/05.mp3",
+     "duree": 208,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/06.mp3",
+     "duree": 191,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/07.mp3",
+     "duree": 218,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/08.mp3",
+     "duree": 202,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/09.mp3",
+     "duree": 198,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/10.mp3",
+     "duree": 198,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/11.mp3",
+     "duree": 192,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/12.mp3",
+     "duree": 192,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/13.mp3",
+     "duree": 202,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-sainte-marie-madeleine-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-sainte-marie-madeleine/14.mp3",
+     "duree": 482,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-des-malades",
+   "titre": "Chemin de Croix — Chemin de Croix des malades",
+   "description": "Jésus s’adresse aux malades dans un cœur à cœur.",
+   "image": "/images/chemin-de-croix-5.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-des-malades-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/00.mp3",
+     "duree": 220,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/01.mp3",
+     "duree": 185,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/02.mp3",
+     "duree": 150,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/03.mp3",
+     "duree": 129,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/04.mp3",
+     "duree": 165,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/05.mp3",
+     "duree": 153,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/06.mp3",
+     "duree": 174,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/07.mp3",
+     "duree": 221,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/08.mp3",
+     "duree": 168,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/09.mp3",
+     "duree": 174,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/10.mp3",
+     "duree": 180,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/11.mp3",
+     "duree": 170,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/12.mp3",
+     "duree": 171,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/13.mp3",
+     "duree": 149,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-des-malades-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-des-malades/14.mp3",
+     "duree": 137,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-avec-marie",
+   "titre": "Chemin de Croix — Marie retenait tous ces événements",
+   "description": "Colloque intérieur de Marie, qui méditait toutes ces choses dans son cœur.",
+   "image": "/images/chemin-de-croix-6.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-avec-marie-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/00.mp3",
+     "duree": 276,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/01.mp3",
+     "duree": 460,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/02.mp3",
+     "duree": 452,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/03.mp3",
+     "duree": 418,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/04.mp3",
+     "duree": 393,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/05.mp3",
+     "duree": 380,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/06.mp3",
+     "duree": 402,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/07.mp3",
+     "duree": 483,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/08.mp3",
+     "duree": 330,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/09.mp3",
+     "duree": 351,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/10.mp3",
+     "duree": 559,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/11.mp3",
+     "duree": 428,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/12.mp3",
+     "duree": 432,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/13.mp3",
+     "duree": 497,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-avec-marie-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-avec-marie/14.mp3",
+     "duree": 667,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-notre-dame-des-douleurs",
+   "titre": "Chemin de Croix — Avec Notre-Dame des Douleurs",
+   "description": "Les quatorze stations vécues avec la Vierge des Douleurs.",
+   "image": "/images/chemin-de-croix-7.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/00.mp3",
+     "duree": 316,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/01.mp3",
+     "duree": 328,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/02.mp3",
+     "duree": 261,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/03.mp3",
+     "duree": 330,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/04.mp3",
+     "duree": 331,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/05.mp3",
+     "duree": 331,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/06.mp3",
+     "duree": 273,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/07.mp3",
+     "duree": 149,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/08.mp3",
+     "duree": 326,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/09.mp3",
+     "duree": 251,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/10.mp3",
+     "duree": 292,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/11.mp3",
+     "duree": 234,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/12.mp3",
+     "duree": 324,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/13.mp3",
+     "duree": 279,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-notre-dame-des-douleurs-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-notre-dame-des-douleurs/14.mp3",
+     "duree": 496,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-pensees-du-coeur-de-jesus",
+   "titre": "Chemin de Croix — Les pensées du Cœur de Jésus",
+   "description": "Colloque intérieur de Jésus sur le chemin du Calvaire.",
+   "image": "/images/chemin-de-croix-8.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/00.mp3",
+     "duree": 235,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/01.mp3",
+     "duree": 299,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/02.mp3",
+     "duree": 245,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/03.mp3",
+     "duree": 262,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/04.mp3",
+     "duree": 286,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/05.mp3",
+     "duree": 311,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/06.mp3",
+     "duree": 249,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/07.mp3",
+     "duree": 215,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/08.mp3",
+     "duree": 281,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/09.mp3",
+     "duree": 210,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/10.mp3",
+     "duree": 231,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/11.mp3",
+     "duree": 224,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/12.mp3",
+     "duree": 259,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/13.mp3",
+     "duree": 274,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-pensees-du-coeur-de-jesus-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-pensees-du-coeur-de-jesus/14.mp3",
+     "duree": 547,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-saint-joseph",
+   "titre": "Chemin de Croix — Avec saint Joseph",
+   "description": "« Il n’a pas versé son sang pour le nom du Christ, mais c’est son amour pour Jésus qui a fait de sa vie un long martyre. »",
+   "image": "/images/chemin-de-croix-9.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-saint-joseph-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/00.mp3",
+     "duree": 157,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/01.mp3",
+     "duree": 272,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/02.mp3",
+     "duree": 252,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/03.mp3",
+     "duree": 228,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/04.mp3",
+     "duree": 274,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/05.mp3",
+     "duree": 226,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/06.mp3",
+     "duree": 241,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/07.mp3",
+     "duree": 255,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/08.mp3",
+     "duree": 256,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/09.mp3",
+     "duree": 261,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/10.mp3",
+     "duree": 272,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/11.mp3",
+     "duree": 229,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/12.mp3",
+     "duree": 299,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/13.mp3",
+     "duree": 385,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-saint-joseph-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-saint-joseph/14.mp3",
+     "duree": 573,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-il-s-est-livre-pour-moi",
+   "titre": "Chemin de Croix — Il s’est livré pour moi",
+   "description": "Unis à Marie, méditer la parole de saint Paul : « Il m’a aimé et il s’est livré pour moi » (Ga 2, 20).",
+   "image": "/images/chemin-de-croix-11.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/00.mp3",
+     "duree": 213,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/01.mp3",
+     "duree": 253,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/02.mp3",
+     "duree": 211,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/03.mp3",
+     "duree": 203,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/04.mp3",
+     "duree": 199,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/05.mp3",
+     "duree": 195,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/06.mp3",
+     "duree": 184,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/07.mp3",
+     "duree": 217,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/08.mp3",
+     "duree": 242,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/09.mp3",
+     "duree": 225,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/10.mp3",
+     "duree": 186,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/11.mp3",
+     "duree": 193,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/12.mp3",
+     "duree": 326,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/13.mp3",
+     "duree": 179,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-il-s-est-livre-pour-moi-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-il-s-est-livre-pour-moi/14.mp3",
+     "duree": 194,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-rene-kuder",
+   "titre": "Chemin de Croix — Les stations de René Kuder",
+   "description": "Chemin de croix méditatif devant les stations peintes par René Kuder en l’église Sainte-Madeleine de Strasbourg.",
+   "image": "/images/chemin-de-croix-12.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-rene-kuder-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/00.mp3",
+     "duree": 242,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/01.mp3",
+     "duree": 191,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/02.mp3",
+     "duree": 315,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/03.mp3",
+     "duree": 155,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/04.mp3",
+     "duree": 217,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/05.mp3",
+     "duree": 140,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/06.mp3",
+     "duree": 211,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/07.mp3",
+     "duree": 145,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/08.mp3",
+     "duree": 217,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/09.mp3",
+     "duree": 155,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/10.mp3",
+     "duree": 111,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/11.mp3",
+     "duree": 143,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/12.mp3",
+     "duree": 153,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/13.mp3",
+     "duree": 194,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-rene-kuder-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-rene-kuder/14.mp3",
+     "duree": 163,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-mgr-dollmann",
+   "titre": "Chemin de Croix — Avec Mgr Vincent Dollmann",
+   "description": "Chemin de croix médité par Mgr Vincent Dollmann.",
+   "image": "/images/chemin-de-croix-13.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-mgr-dollmann-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/00.mp3",
+     "duree": 342,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/01.mp3",
+     "duree": 309,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/02.mp3",
+     "duree": 299,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/03.mp3",
+     "duree": 327,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/04.mp3",
+     "duree": 304,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/05.mp3",
+     "duree": 289,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/06.mp3",
+     "duree": 303,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/07.mp3",
+     "duree": 265,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/08.mp3",
+     "duree": 300,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/09.mp3",
+     "duree": 296,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/10.mp3",
+     "duree": 282,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/11.mp3",
+     "duree": 290,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/12.mp3",
+     "duree": 295,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/13.mp3",
+     "duree": 288,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-mgr-dollmann-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-mgr-dollmann/14.mp3",
+     "duree": 762,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-chanoine-gouyaud",
+   "titre": "Chemin de Croix — Avec le chanoine Christian Gouyaud",
+   "description": "Chemin de croix médité par le chanoine Christian Gouyaud.",
+   "image": "/images/chemin-de-croix-14.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/00.mp3",
+     "duree": 921,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/01.mp3",
+     "duree": 209,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/02.mp3",
+     "duree": 222,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/03.mp3",
+     "duree": 204,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/04.mp3",
+     "duree": 202,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/05.mp3",
+     "duree": 190,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/06.mp3",
+     "duree": 225,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/07.mp3",
+     "duree": 211,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/08.mp3",
+     "duree": 241,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/09.mp3",
+     "duree": 215,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/10.mp3",
+     "duree": 194,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/11.mp3",
+     "duree": 235,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/12.mp3",
+     "duree": 218,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/13.mp3",
+     "duree": 229,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chanoine-gouyaud-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chanoine-gouyaud/14.mp3",
+     "duree": 741,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
+  },
+  {
+   "id": "chemin-de-croix-chretiens-persecutes",
+   "titre": "Chemin de Croix — Pour les chrétiens persécutés",
+   "description": "À chaque station, une prière pour nos frères qui souffrent pour le nom du Christ.",
+   "image": "/images/chemin-de-croix-15.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/00.mp3",
+     "duree": 164,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-01",
+     "titre": "1re station — Jésus est condamné à mort",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/01.mp3",
+     "duree": 261,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-02",
+     "titre": "2e station — Jésus est chargé de sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/02.mp3",
+     "duree": 234,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-03",
+     "titre": "3e station — Jésus tombe pour la première fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/03.mp3",
+     "duree": 216,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-04",
+     "titre": "4e station — Jésus rencontre sa Mère",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/04.mp3",
+     "duree": 324,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-05",
+     "titre": "5e station — Simon de Cyrène aide Jésus à porter sa croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/05.mp3",
+     "duree": 150,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-06",
+     "titre": "6e station — Véronique essuie le visage de Jésus",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/06.mp3",
+     "duree": 221,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-07",
+     "titre": "7e station — Jésus tombe pour la deuxième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/07.mp3",
+     "duree": 222,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-08",
+     "titre": "8e station — Jésus console les femmes de Jérusalem",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/08.mp3",
+     "duree": 157,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-09",
+     "titre": "9e station — Jésus tombe pour la troisième fois",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/09.mp3",
+     "duree": 274,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-10",
+     "titre": "10e station — Jésus est dépouillé de ses vêtements",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/10.mp3",
+     "duree": 219,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-11",
+     "titre": "11e station — Jésus est cloué sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/11.mp3",
+     "duree": 234,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-12",
+     "titre": "12e station — Jésus meurt sur la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/12.mp3",
+     "duree": 234,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-13",
+     "titre": "13e station — Jésus est descendu de la croix",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/13.mp3",
+     "duree": 231,
+     "date": "2026-12-18",
+     "masque": true
+    },
+    {
+     "id": "chemin-de-croix-chretiens-persecutes-14",
+     "titre": "14e station — Jésus est mis au tombeau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/chemin-de-croix-chretiens-persecutes/14.mp3",
+     "duree": 461,
+     "date": "2026-12-18",
+     "masque": true
+    }
+   ]
   }
  ],
  "page": {

@@ -1,0 +1,28 @@
+{
+ "titre": "Avec Mgr Vincent Dollmann",
+ "rubrique": "prier",
+ "description": "Chemin de croix médité par Mgr Vincent Dollmann.",
+ "image": "/images/chemin-de-croix-13.webp",
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Chemin de Croix",
+   "titre": "Avec Mgr Vincent Dollmann",
+   "texte": "Chemin de croix médité par Mgr Vincent Dollmann.",
+   "image": "/images/chemin-de-croix-13.webp",
+   "boutons": []
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les chemins de croix",
+     "lien": "/chemin-de-croix/"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/135-cdc-dollmann"
+ ]
+}
