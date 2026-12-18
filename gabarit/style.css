@@ -1054,3 +1054,51 @@ body.avec-lecteur{padding-bottom:var(--h-lecteur,72px)}
 .au-s-corps strong{font:600 1.45rem/1.15 var(--titre);color:var(--bordeaux)}
 .au-s-desc{font-size:.9rem;color:var(--gris-f);line-height:1.5}
 @media (max-width:640px){.au-series{grid-template-columns:1fr 1fr;gap:10px}.au-s-corps{padding:10px 12px 14px}.au-s-corps strong{font-size:1.2rem}.au-s-desc{display:none}.au-partager{width:36px;height:36px}}
+/* ---------- Ouverture de l'église (bloc « ouverture ») ---------- */
+.b-ouv{margin:1.4em 0 2em}
+.b-ouv h2{margin:0 0 .3em}
+.ouv-intro{margin:0 0 .8em;color:var(--gris-f)}
+.ouv-legende{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--gris-f);margin:0 0 12px}
+.ouv-l::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ouv-l-off::before{background:var(--bordeaux)}
+.ouv-l-ben::before{background:#f3dfae;border:1px solid var(--or-f)}
+.ouv-nav{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.ouv-nav .btn{width:38px;height:38px;padding:0;justify-content:center;font:600 1.4rem/1 var(--titre)}
+.ouv-semaine{font:600 1.15rem var(--titre);color:var(--bordeaux)}
+.ouv-corps{transition:opacity .2s}.ouv-charge{opacity:.45}
+.ouv-grille{display:grid;grid-template-columns:44px repeat(7,1fr);gap:6px;background:#fff;border:1px solid var(--ligne);border-radius:16px;padding:12px 12px 14px;box-shadow:var(--ombre)}
+.ouv-h{position:relative;margin-top:30px;font-size:.72rem;color:var(--gris)}
+.ouv-h span{position:absolute;right:4px;transform:translateY(-50%)}
+.ouv-jt{height:30px;text-align:center;font-size:.82rem;color:var(--gris-f)}
+.ouv-jt b{color:var(--bordeaux)}
+.ouv-col.auj .ouv-jt{color:var(--bordeaux);font-weight:700}
+.ouv-z{position:relative;border-radius:8px;background:repeating-linear-gradient(to bottom,var(--ivoire) 0,var(--ivoire) 51px,var(--ligne) 51px,var(--ligne) 52px)}
+.ouv-col.auj .ouv-z{box-shadow:inset 0 0 0 2px rgba(85,26,37,.25)}
+.ouv-s{position:absolute;left:2px;right:2px;border-radius:6px;padding:2px 5px;overflow:hidden;font-size:.7rem;line-height:1.2;display:flex;flex-direction:column}
+.ouv-s span{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ouv-s small{opacity:.8}
+.ouv-s.court{flex-direction:row;align-items:center;gap:4px;padding:0 5px;font-size:.66rem}.ouv-s.court small{flex:none}
+.ouv-ben{background:#f3dfae;color:#6b4a12;border:1px solid #e2c37f;z-index:1}
+.ouv-off{background:var(--bordeaux);color:#fff;z-index:2;left:6px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.ouv-maint{position:absolute;left:-3px;right:-3px;height:2px;background:#c0392b;z-index:3}
+.ouv-maint::before{content:"";position:absolute;left:-3px;top:-3px;width:8px;height:8px;border-radius:50%;background:#c0392b}
+.ouv-liste{display:none}
+.ouv-jl{background:#fff;border:1px solid var(--ligne);border-radius:14px;padding:12px 16px;margin:0 0 10px}
+.ouv-jl.auj{border-color:var(--bordeaux)}
+.ouv-jl h3{margin:0 0 6px;font:600 1.1rem var(--titre);color:var(--bordeaux)}
+.ouv-jl ul{list-style:none;margin:0;padding:0}
+.ouv-jl li{display:flex;gap:10px;padding:4px 0 4px 10px;border-left:4px solid;margin:3px 0;font-size:.92rem;line-height:1.35}
+.ouv-jl li span{flex:none;min-width:112px;font-variant-numeric:tabular-nums;color:var(--gris-f)}
+.ouv-jl li.ol-off{border-color:var(--bordeaux)}
+.ouv-jl li.ol-ben{border-color:#e2c37f;background:#fbf3df}
+.ouv-jl p{margin:0;color:var(--gris);font-size:.9rem}
+@media (max-width:760px){.ouv-grille{display:none}.ouv-liste{display:block}}
+.b-ouv-encart{margin:0 0 1.4em}
+.oe{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--ligne);border-radius:16px;padding:14px 18px;box-shadow:var(--ombre);text-decoration:none;color:inherit}
+.oe:hover{border-color:var(--bordeaux)}
+.oe strong{display:block;font:600 1.2rem var(--titre);color:var(--bordeaux)}
+.oe div span{font-size:.9rem;color:var(--gris-f)}
+.oe-pastille{flex:none;width:14px;height:14px;border-radius:50%;background:#b9b2a7;box-shadow:0 0 0 5px rgba(0,0,0,.05)}
+.oe-pastille.ouverte{background:#2e8b57;box-shadow:0 0 0 5px rgba(46,139,87,.18)}
+.oe-lien{margin-left:auto;font-weight:600;font-size:.88rem;color:var(--bordeaux);white-space:nowrap}
+@media (max-width:560px){.oe{flex-wrap:wrap}.oe-lien{margin-left:28px}}

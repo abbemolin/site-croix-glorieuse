@@ -57,25 +57,57 @@
    "ancre": "horaires"
   },
   {
-   "type": "colonnes",
-   "proportions": "large-etroit",
-   "colonnes": [
+   "type": "texte",
+   "html": "<p>L’église Saint-Louis-en-ville est ouverte pour <strong>toutes les messes, les laudes, les vêpres, l’adoration et le chapelet</strong>. En dehors de ces offices, ce sont <strong>des bénévoles</strong>, les veilleurs, qui permettent de l’ouvrir. Chaque nouveau veilleur permet d’ouvrir plus longtemps.</p>"
+  },
+  {
+   "type": "ouverture",
+   "mode": "grille",
+   "plages": [
     {
-     "blocs": [
-      {
-       "type": "texte",
-       "html": "<p>L’église Saint-Louis-en-ville est ouverte pour <strong>toutes les messes, les laudes, les vêpres, l’adoration et le chapelet</strong>. En plus de ces offices, les veilleurs assurent son ouverture aux heures suivantes :</p><table><thead><tr><th>Jour</th><th>Ouverture assurée par les veilleurs</th></tr></thead><tbody><tr><td><strong>Lundi</strong></td><td>10 h – 11 h · 16 h – 18 h 30</td></tr><tr><td><strong>Mardi</strong></td><td>8 h 30 – 11 h 15</td></tr><tr><td><strong>Mercredi</strong></td><td>8 h – 9 h 30</td></tr><tr><td><strong>Jeudi</strong></td><td>8 h – 12 h · 15 h 30 – 18 h</td></tr><tr><td><strong>Vendredi</strong></td><td>8 h – 9 h 30</td></tr><tr><td><strong>Samedi</strong></td><td>8 h – 9 h 30 · 15 h 30 – 17 h</td></tr></tbody></table>"
-      }
-     ]
+     "jour": "lundi",
+     "debut": "10:00",
+     "fin": "11:00"
     },
     {
-     "blocs": [
-      {
-       "type": "chiffre",
-       "valeur": "6 jours",
-       "texte": "d’ouverture en plus des offices, grâce aux veilleurs. Chaque nouveau veilleur permet d’ouvrir plus longtemps."
-      }
-     ]
+     "jour": "lundi",
+     "debut": "16:00",
+     "fin": "18:30"
+    },
+    {
+     "jour": "mardi",
+     "debut": "08:30",
+     "fin": "11:15"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "08:00",
+     "fin": "09:30"
+    },
+    {
+     "jour": "jeudi",
+     "debut": "08:00",
+     "fin": "12:00"
+    },
+    {
+     "jour": "jeudi",
+     "debut": "15:30",
+     "fin": "18:00"
+    },
+    {
+     "jour": "vendredi",
+     "debut": "08:00",
+     "fin": "09:30"
+    },
+    {
+     "jour": "samedi",
+     "debut": "08:00",
+     "fin": "09:30"
+    },
+    {
+     "jour": "samedi",
+     "debut": "15:30",
+     "fin": "17:00"
     }
    ]
   },

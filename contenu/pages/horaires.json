@@ -7,6 +7,13 @@
    "type": "agenda"
   },
   {
+   "type": "ouverture",
+   "mode": "grille",
+   "titre": "Quand l’église est-elle ouverte ?",
+   "texte": "L’église Saint-Louis-en-ville est ouverte pendant tous les offices et, en dehors, grâce aux bénévoles de la veille orante.",
+   "ancre": "ouverture"
+  },
+  {
    "type": "formulaire",
    "formulaire": "lettre",
    "titre": "Tous les horaires chaque dimanche",

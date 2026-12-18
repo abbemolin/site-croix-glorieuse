@@ -43,8 +43,17 @@ const lien = (href, contenu, cls = '', autres = '') => {
 
 // ---------- image ----------
 // Données communes à tout le rendu (dimensions des images, photothèque) : posées par preparer(ctx)
-let DIMS = {}, PHOTOS = {};
-export function preparer(ctx) { DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; }
+let DIMS = {}, PHOTOS = {}, PAGES = {};
+export function preparer(ctx) { DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; PAGES = ctx.pages || {}; }
+/* ---------- Ouverture de l'église ---------- */
+const JOURS_OUV = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+const hOuv = (h) => String(h || '').replace(/^0/, '').replace(':00', ' h').replace(':', ' h ');
+function plagesOuverture(b) {
+  const net = (l) => (Array.isArray(l) ? l : []).filter((x) => x && JOURS_OUV.includes(x.jour) && /^\d{1,2}:\d{2}$/.test(x.debut || '') && /^\d{1,2}:\d{2}$/.test(x.fin || ''));
+  if (net(b.plages).length) return net(b.plages);
+  for (const p of Object.values(PAGES)) for (const x of (p.blocs || [])) if (x.type === 'ouverture' && net(x.plages).length) return net(x.plages);
+  return [];
+}
 export function image(src, alt = '', { cls = '', lazy = true, dims } = {}) {
   if (!src) return '';
   const d = (dims || DIMS)[src], p = PHOTOS[src] || {};
@@ -148,6 +157,16 @@ export function bloc(b, ctx) {
       };
       const pts = (x) => (Array.isArray(x.points) ? x.points : String(x.points || '').split('\n')).map((t) => t.trim()).filter(Boolean);
       return `<div class="b-prog${H ? ' pg-hist' : ''}" data-programme${H ? '="histoire"' : ''}${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><button type="button" class="pg-fl pg-g" aria-label="${H ? 'Étapes' : 'Rencontres'} précédentes" hidden>‹</button><ol class="pg-rail">${it.map((x, n) => `<li class="pg-c" data-date="${attr(x.date || '')}"><span class="pg-point" aria-hidden="true"></span><div class="pg-date">${jour(x.date)}</div><div class="pg-carte">${H && !b.prefixe ? '' : `<span class="pg-n">${inl((b.prefixe || 'Rencontre') + ' ' + (n + 1))}</span>`}${H ? '' : '<span class="pg-badge" hidden>Prochaine rencontre</span>'}<strong>${inl(x.titre || '')}</strong>${pts(x).length === 1 ? `<p class="pg-p">${inl(pts(x)[0])}</p>` : pts(x).length ? `<ul>${pts(x).map((t) => `<li>${inl(t)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol><button type="button" class="pg-fl pg-d" aria-label="${H ? 'Étapes' : 'Rencontres'} suivantes" hidden>›</button>${b.note ? `<p class="pg-note">${inl(b.note)}</p>` : ''}</div>`;
+    }
+    case 'ouverture': {
+      // Ouverture de l'église : plages assurées par les bénévoles (b.plages, sinon celles du bloc de la page Veille orante)
+      // + offices lus dans l'agenda Google par liturgie.js. Modes : « grille » (semaine) ou « encart » (ouverte maintenant ?).
+      const plages = plagesOuverture(b);
+      const mode = b.mode === 'encart' ? 'encart' : 'grille';
+      const donnees = attr(JSON.stringify({ mode, plages, lien: b.lien || '/horaires/#ouverture' }));
+      const tableau = plages.length ? `<table><tbody>${JOURS_OUV.filter((j) => plages.some((x) => x.jour === j)).map((j) => `<tr><th>${j[0].toUpperCase() + j.slice(1)}</th><td>${plages.filter((x) => x.jour === j).map((x) => `${hOuv(x.debut)} – ${hOuv(x.fin)}`).join(' · ')}</td></tr>`).join('')}</tbody></table>` : '';
+      if (mode === 'encart') return `<div class="b-ouv-encart" data-ouverture="${donnees}"${b.ancre ? ` id="${attr(b.ancre)}"` : ''} hidden></div>`;
+      return `<section class="b-ouv" data-ouverture="${donnees}"${b.ancre ? ` id="${attr(b.ancre)}"` : ''}>${b.titre ? `<h2>${inl(b.titre)}</h2>` : ''}${b.texte ? `<p class="ouv-intro">${inl(b.texte)}</p>` : ''}<div class="ouv-legende"><span class="ouv-l ouv-l-off">Offices : messes, laudes, vêpres, adoration, chapelet, confessions</span><span class="ouv-l ouv-l-ben">Église ouverte grâce aux bénévoles</span></div><div class="ouv-nav"><button type="button" class="btn" data-ouv-prec aria-label="Semaine précédente">‹</button><strong class="ouv-semaine" aria-live="polite"></strong><button type="button" class="btn" data-ouv-suiv aria-label="Semaine suivante">›</button></div><div class="ouv-corps"><div class="prose ouv-repli"><p>Ouverture assurée par les bénévoles, en plus des offices :</p>${tableau}</div></div></section>`;
     }
     case 'pictos':
       return `<div class="b-pictos n${Math.min((b.items || []).length, 4)}">${(b.items || []).map((x) => `<div class="pc"><span class="pc-ic">${icone(x.icone || 'croix', 22)}</span>${x.titre ? `<h3>${inl(x.titre)}</h3>` : ''}${x.texte ? `<p>${inl(x.texte)}</p>` : ''}</div>`).join('')}</div>`;
@@ -466,7 +485,7 @@ ${og ? `<meta property="og:image" content="${attr(site.url + og)}">` : ''}
 <link rel="stylesheet" href="/statique/style.css?v=${site.version || 1}">
 <script src="/statique/lecteur.js?v=${site.version || 1}" defer></script>
 <script src="/statique/site.js?v=${site.version || 1}" defer></script>
-${/data-(aujourdhui|agenda|textes-jour|prochaines)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
+${/data-(aujourdhui|agenda|textes-jour|prochaines|ouverture)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
 ${/data-quarante/.test(corps) ? `<script src="/statique/quarante.js?v=${site.version || 1}" defer></script>` : ''}
 ${scripts}
 </head>

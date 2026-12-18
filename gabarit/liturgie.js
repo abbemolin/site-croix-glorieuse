@@ -619,4 +619,79 @@
     charger(a1,ajout(a1,horizon)).then(faire,function(){});
     fetes().then(function(){ if(couvert[a1]) faire(); });
   }
+
+  /* =================== Ouverture de l'église (bénévoles + offices de l'agenda) =================== */
+  var ouvs=document.querySelectorAll("[data-ouverture]");
+  if(ouvs.length){
+    var JO=["lundi","mardi","mercredi","jeudi","vendredi","samedi","dimanche"];
+    var OFFICE=/^(laudes|vepres|adoration|confessions?|chapelet|rosaire|salut)|messe/;
+    var minutes=function(h){ var m=/^(\d{1,2}):(\d{2})$/.exec(h||""); return m?(+m[1])*60+(+m[2]):null; };
+    var hm=function(n){ var h=Math.floor(n/60), m=n%60; return h+" h"+(m?" "+(m<10?"0":"")+m:""); };
+    var minDe=function(d){ var t=new Intl.DateTimeFormat("fr-FR",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d).split(":"); return (+t[0])*60+(+t[1]); };
+    var lundiDe=function(j){ var w=dt(j).getUTCDay(); return ajout(j,-((w+6)%7)); };
+    var segmentsDu=function(j,plages){                  // [{a,b,t,type}] pour le jour j (AAAA-MM-JJ)
+      var nom=JO[(dt(j).getUTCDay()+6)%7], r=[];
+      plages.forEach(function(p){ if(p.jour===nom){ var a=minutes(p.debut), b=minutes(p.fin); if(a!==null&&b>a) r.push({a:a,b:b,t:"Ouverte (bénévoles)",type:"ben"}); } });
+      ((cache[j]||{}).heures||[]).forEach(function(h){
+        if(h.journee||h.k.annule||h.k.alerte) return;
+        var t=norm(h.t); if(!OFFICE.test(t)||/colmar/.test(norm(h.lieu))) return;
+        var a=minDe(h.d), b=cleJour(h.f)===j?minDe(h.f):24*60; if(b<=a) b=a+60;
+        r.push({a:a,b:b,t:h.t,type:"off"});
+      });
+      return r.sort(function(x,y){ return x.a-y.a||(x.type==="off"?-1:1); });
+    };
+    var fusion=function(segs){ var r=[]; segs.slice().sort(function(x,y){return x.a-y.a;}).forEach(function(s){ var d=r[r.length-1]; if(d&&s.a<=d.b) d.b=Math.max(d.b,s.b); else r.push({a:s.a,b:s.b}); }); return r; };
+    var nomJour=function(j){ return j===aujourdhui?"aujourd’hui":j===ajout(aujourdhui,1)?"demain":JO[(dt(j).getUTCDay()+6)%7]; };
+
+    var grille=function(z,d){
+      var lundi=lundiDe(aujourdhui), corps=z.querySelector(".ouv-corps"), titre=z.querySelector(".ouv-semaine");
+      var dessiner=function(){
+        var jours=joursEntre(lundi,ajout(lundi,7)), tous=jours.map(function(j){ return segmentsDu(j,d.plages); });
+        var deb=7*60, fin=21*60; tous.forEach(function(l){ l.forEach(function(s){ deb=Math.min(deb,Math.floor(s.a/60)*60); fin=Math.max(fin,Math.ceil(s.b/60)*60); }); });
+        var tot=fin-deb, H=Math.round(tot/60*52), maint=minDe(new Date());
+        var d0=dt(lundi), d6=dt(ajout(lundi,6));
+        titre.textContent="Semaine du "+(d0.getUTCDate()===1?"1er":d0.getUTCDate())+(d0.getUTCMonth()!==d6.getUTCMonth()?" "+MOIS[d0.getUTCMonth()]:"")+" au "+(d6.getUTCDate()===1?"1er":d6.getUTCDate())+" "+MOIS[d6.getUTCMonth()];
+        var heures=""; for(var h=deb;h<=fin;h+=60) heures+='<span style="top:'+((h-deb)/tot*100)+'%">'+(h/60)+' h</span>';
+        var cols=jours.map(function(j,i){
+          var dd=dt(j), segs=tous[i].map(function(s){
+            return '<div class="ouv-s ouv-'+s.type+(s.b-s.a<45?' court':'')+'" style="top:'+((s.a-deb)/tot*100)+'%;height:'+((s.b-s.a)/tot*100)+'%" title="'+esc(hm(s.a)+" – "+hm(s.b)+" · "+s.t)+'"><span>'+esc(s.type==="ben"?"Bénévoles":s.t)+'</span><small>'+hm(s.a)+'</small></div>';
+          }).join("");
+          var ligneMaint=j===aujourdhui&&maint>deb&&maint<fin?'<i class="ouv-maint" style="top:'+((maint-deb)/tot*100)+'%"></i>':"";
+          return '<div class="ouv-col'+(j===aujourdhui?" auj":"")+'"><div class="ouv-jt"><b>'+maj(JO[i]).slice(0,3)+'.</b> '+(dd.getUTCDate()===1?"1er":dd.getUTCDate())+'</div><div class="ouv-z" style="height:'+H+'px">'+segs+ligneMaint+'</div></div>';
+        }).join("");
+        var liste=jours.map(function(j,i){
+          var l=tous[i], dd=dt(j);
+          return '<section class="ouv-jl'+(j===aujourdhui?" auj":"")+'"><h3>'+maj(JO[i])+' '+(dd.getUTCDate()===1?"1er":dd.getUTCDate())+' '+MOIS[dd.getUTCMonth()]+'</h3>'+(l.length?'<ul>'+l.map(function(s){ return '<li class="ol-'+s.type+'"><span>'+hm(s.a)+' – '+hm(s.b)+'</span>'+esc(s.type==="ben"?"Église ouverte (bénévoles)":s.t)+'</li>'; }).join("")+'</ul>':'<p>Église fermée</p>')+'</section>';
+        }).join("");
+        corps.innerHTML='<div class="ouv-grille"><div class="ouv-h" style="height:'+H+'px">'+heures+'</div>'+cols+'</div><div class="ouv-liste">'+liste+'</div>';
+      };
+      var aller=function(n){ lundi=ajout(lundi,7*n); corps.classList.add("ouv-charge"); charger(lundi,ajout(lundi,7)).then(function(){ corps.classList.remove("ouv-charge"); dessiner(); },function(){ corps.classList.remove("ouv-charge"); }); };
+      z.querySelector("[data-ouv-prec]").onclick=function(){ aller(-1); };
+      z.querySelector("[data-ouv-suiv]").onclick=function(){ aller(1); };
+      aller(0);
+    };
+
+    var encart=function(z,d){
+      charger(aujourdhui,ajout(aujourdhui,8)).then(function(){
+        var maint=minDe(new Date()), html="", ouvert=null;
+        fusion(segmentsDu(aujourdhui,d.plages)).forEach(function(s){ if(maint>=s.a&&maint<s.b) ouvert=s; });
+        var segsAuj=segmentsDu(aujourdhui,d.plages);
+        if(ouvert){
+          var enCours=segsAuj.filter(function(s){ return maint>=s.a&&maint<s.b; });
+          var quoi=enCours.some(function(s){return s.type==="off";})?enCours.filter(function(s){return s.type==="off";})[0].t:"accueil par les bénévoles";
+          html='<span class="oe-pastille ouverte"></span><div><strong>L’église est ouverte</strong><span>jusqu’à '+hm(ouvert.b)+' · '+esc(quoi)+'</span></div>';
+        } else {
+          var prochain=null;
+          joursEntre(aujourdhui,ajout(aujourdhui,8)).some(function(j){
+            var s=segmentsDu(j,d.plages).filter(function(x){ return j!==aujourdhui||x.a>maint; })[0];
+            if(s){ prochain={j:j,s:s}; return true; } return false;
+          });
+          html='<span class="oe-pastille"></span><div><strong>L’église est fermée</strong><span>'+(prochain?'Elle ouvrira '+nomJour(prochain.j)+' à '+hm(prochain.s.a)+' · '+esc(prochain.s.type==="ben"?"accueil par les bénévoles":prochain.s.t):'Consultez les horaires')+'</span></div>';
+        }
+        z.innerHTML='<a class="oe" href="'+esc(d.lien)+'">'+html+'<span class="oe-lien">Horaires d’ouverture ›</span></a>';
+        z.hidden=false;
+      },function(){});
+    };
+    ouvs.forEach(function(z){ var d={}; try{ d=JSON.parse(z.dataset.ouverture); }catch(e){} d.plages=d.plages||[]; if(d.mode==="encart") encart(z,d); else grille(z,d); });
+  }
 })();
