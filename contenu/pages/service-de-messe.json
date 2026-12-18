@@ -1,11 +1,180 @@
 {
  "titre": "Service de messe",
  "rubrique": "engager",
- "description": "",
+ "description": "Servir la messe à la paroisse La Croix glorieuse : tout garçon de plus de 7 ans ayant fait sa première communion peut devenir servant, encadré par les grands clercs. Il suffit de se présenter à la sacristie.",
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "S’engager · Servir la liturgie",
+   "titre": "Service de messe",
+   "citation": "Je monterai à l’autel de Dieu, vers Dieu qui réjouit ma jeunesse.",
+   "reference": "Psaume 42, 4",
+   "texte": "Tout garçon de plus de 7 ans ayant fait sa première communion peut servir la messe et contribuer ainsi à la beauté de la liturgie. Les plus grands, eux, encadrent et forment les plus jeunes.",
+   "boutons": [
+    {
+     "texte": "Devenir servant",
+     "lien": "#venir"
+    },
+    {
+     "texte": "Les rôles",
+     "lien": "#roles"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "7 ans",
+     "texte": "et la première communion faite"
+    },
+    {
+     "valeur": "15 min",
+     "texte": "d’avance pour la grand-messe"
+    },
+    {
+     "valeur": "Grands clercs",
+     "texte": "pour encadrer les plus jeunes"
+    },
+    {
+     "valeur": "Sacristie",
+     "texte": "il suffit de s’y présenter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi servir",
+   "texte": "Au plus près du mystère",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Servir la messe, c’est participer activement à la liturgie</strong>, non seulement par les gestes que l’on pose, mais aussi parce que, dans le chœur, le servant est au plus près du mystère et peut y porter davantage son attention.</p><p>En servant dignement, il aide aussi les fidèles à prier dans le recueillement et à mieux comprendre ce qui se passe à l’autel.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Introibo ad altare Dei, ad Deum qui lætíficat juventútem meam.",
+       "auteur": "Prière au bas de l’autel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "priere",
+     "titre": "Une participation active",
+     "texte": "Les gestes du service rendent attentif à chaque moment de la messe."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Un désir de sainteté",
+     "texte": "Servir l’autel fait mûrir le désir de devenir un saint."
+    },
+    {
+     "icone": "croix",
+     "titre": "Une école de vocation",
+     "texte": "Le service favorise la découverte d’un appel à servir le Christ."
+    },
+    {
+     "icone": "gens",
+     "titre": "Une équipe",
+     "texte": "Des sorties sont organisées pour souder le groupe des servants."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Les rôles",
+   "texte": "Chacun à sa place autour de l’autel",
+   "ancre": "roles"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Porte-croix",
+     "texte": "Ouvre la procession d’entrée et de sortie."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Acolytes",
+     "texte": "Portent les cierges et servent le prêtre à l’autel : burettes, lavabo, sonnette."
+    },
+    {
+     "icone": "coeur",
+     "titre": "Thuriféraire et naviculaire",
+     "texte": "Le thuriféraire porte l’encensoir, le naviculaire la navette d’encens."
+    },
+    {
+     "icone": "livre",
+     "titre": "Cérémoniaire",
+     "texte": "Veille au bon déroulement de la cérémonie et guide les autres servants."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Pour les plus grands",
+   "texte": "Clercs et cérémoniaires",
+   "ancre": "grands"
+  },
+  {
    "type": "texte",
-   "html": "<p>Les servants de chœur de la paroisse sont encadrés par les grands clercs de la paroisse.</p><p><strong>Tout garçon de plus de 7 ans ayant fait sa première communion peut devenir enfant de chœur, et contribuer ainsi à la beauté de la liturgie.</strong></p><p>Servir la messe permet une participation active, non seulement par les gestes posés, mais également parce que dans le chœur le garçon est au plus proche du mystère, et peut ainsi davantage y porter son attention. En outre, en servant la messe dignement, l’enfant contribue à l’assistance recueillie des fidèles et à une meilleure compréhension de l’action liturgique. Enfin, le service de messe fait-il mûrir le désir de devenir un saint et favorise-t-il la découverte d’une vocation à servir le Christ.</p><p>Pour cela, les temps de formation sont nécessaires. C’est pourquoi des répétitions d’une heure ont lieu à raison d’une fois par mois environ, le samedi après-midi. Des sorties à portée ludique sont organisées afin de favoriser la cohésion du groupe.</p><p><strong>Il est demandé à chaque servant d’arriver le dimanche pour la grand-messe au minimum un quart d’heure avant le début, afin de se préparer convenablement aussi bien matériellement que spirituellement.</strong></p>"
+   "html": "<p><strong>Les servants de chœur sont encadrés par les grands clercs de la paroisse.</strong> Adolescents et jeunes hommes peuvent prendre des responsabilités plus grandes : cérémoniaire, thuriféraire, formation des plus jeunes. Les servants sont aussi les bienvenus aux messes de semaine.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Les engagements",
+   "texte": "Servir dignement",
+   "ancre": "engagements"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Étape",
+   "items": [
+    {
+     "titre": "Arriver en avance",
+     "texte": "au moins un quart d’heure avant la grand-messe du dimanche"
+    },
+    {
+     "titre": "Se préparer",
+     "texte": "matériellement, en s’habillant et en préparant ce qu’il faut, et spirituellement, dans le silence et la prière"
+    },
+    {
+     "titre": "Servir avec recueillement",
+     "texte": "pour aider les fidèles à prier"
+    }
+   ]
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Devenir servant",
+   "titre": "Présentez-vous à la sacristie",
+   "texte": "Pas d’inscription : il suffit de se présenter à la sacristie de l’église Saint-Louis-en-ville, avant ou après une messe.",
+   "choix": [
+    {
+     "titre": "Venir à la messe",
+     "texte": "Les horaires des messes à Saint-Louis-en-ville.",
+     "bouton": "Voir les horaires",
+     "lien": "/horaires/"
+    }
+   ],
+   "ancre": "venir"
   }
  ],
  "ancien": [
