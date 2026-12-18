@@ -215,7 +215,8 @@ const toutesSeries = (ctx) => [...((ctx.sons || {}).series || []), ...amisCharge
 const PLATEFORMES = [['spotify', 'Spotify'], ['apple', 'Apple Podcasts'], ['deezer', 'Deezer'], ['youtube', 'YouTube'], ['site', 'Site du podcast']];
 const boutonsPlateformes = (a) => {
   const l = PLATEFORMES.map(([k, t]) => [(a.liens || {})[k] || (k === 'site' ? a.site : ''), t]).filter(([u]) => /^https:\/\//.test(u || ''));
-  return l.length ? `<div class="au-plateformes"><span>Aussi sur</span>${l.map(([u, t]) => lien(u, esc(t), 'btn au-pf')).join('')}</div>` : '';
+  const ici = (a.episodes || []).length > 0;   // sans épisodes repris, on écoute chez eux : premier bouton mis en avant
+  return l.length ? `<div class="au-plateformes"><span>${ici ? 'Aussi sur' : 'Écouter sur'}</span>${l.map(([u, t], i) => lien(u, esc(t), 'btn au-pf' + (!ici && i === 0 ? ' btn-plein' : ''))).join('')}</div>` : '';
 };
 const court = (t, n) => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; };
 const imgSerie = (src, cls) => (/^https?:/.test(src) ? `<img src="${attr(src)}" alt="" loading="lazy" decoding="async" class="${cls}">` : image(src, '', { cls }));
@@ -240,7 +241,7 @@ export function pageAudios(ctx) {
 <ol class="au-liste">${derniers.map(({ s, e }, i) => `<li class="au-ep"><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${IC}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${lien(adresseSerie(s), inl(s.titre))} · ${esc([dureeCourte(e.duree), dateLongue(e.date)].filter(Boolean).join(' · '))}</span><span class="au-prog" aria-hidden="true"><i></i></span></div><button type="button" class="au-partager" data-url="${attr((ctx.site.url || '') + adresseEpisode(s, e))}" data-titre="${attr(e.titre)}" aria-label="Partager « ${attr(e.titre)} »" title="Partager"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></li>`).join('')}</ol></section>` : '';
   const amis = amisCharges(ctx);
   const cartes = (series.length ? `<h2 class="au-h">Les séries</h2><div class="au-series">${series.map((s) => carteSerie(s, ctx)).join('')}</div>` : amis.length ? '' : '<p class="ev-info">Les premiers enregistrements arrivent bientôt.</p>')
-    + (amis.length ? `<section class="au-amis" aria-labelledby="t-amis"><h2 id="t-amis" class="au-h">${inl(P.titreAmis || 'Podcasts amis')}</h2><p class="au-amis-intro">${inl(P.introAmis || 'Des podcasts que nous aimons et que nous vous recommandons, à écouter ici même.')}</p><div class="au-series">${amis.map((s) => carteSerie(s, ctx)).join('')}</div></section>` : '');
+    + (amis.length ? `<section class="au-amis" aria-labelledby="t-amis"><h2 id="t-amis" class="au-h">${inl(P.titreAmis || 'Podcasts amis')}</h2><p class="au-amis-intro">${inl(P.introAmis || 'Des podcasts que nous aimons et que nous vous recommandons.')}</p><div class="au-series">${amis.map((s) => carteSerie(s, ctx)).join('')}</div></section>` : '');
   const corps = `<div class="conteneur etroit">${filAriane(ctx.site, 'paroisse', P.titre || 'Audios')}<h1>${inl(P.titre || 'Audios')}</h1><p class="chapeau">${inl(P.chapeau || 'Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.')}</p>${P.derniers === false ? '' : blocDerniers}${cartes}</div>`;
   return gabarit({ site: ctx.site, titre: P.titre || 'Audios', description: P.chapeau || 'Podcasts, contes et enseignements de la paroisse La Croix glorieuse à écouter en ligne.', chemin: ctx.chemin, corps, actif: 'paroisse' });
 }
@@ -263,8 +264,8 @@ function pageAmi(a, ctx) {
   const tete = `<header class="au-ami-tete">${img}<div><span class="au-sur">Podcast ami</span><h1>${inl(a.titre)}</h1>${a.auteurs ? `<p class="au-ami-aut">par ${esc(a.auteurs)}</p>` : ''}${boutonsPlateformes(a)}</div></header>`;
   const desc = a.description ? `<div class="au-ami-desc">${paragraphes(a.description)}</div>` : '';
   const eps = a.episodes.length ? audio({ type: 'audio', serie: a.id, titre: '', nombre: 10, sansTete: true }, ctx)
-    : `<p class="ev-info">Les épisodes s'écoutent sur les plateformes ci-dessus.</p>`;
-  const credit = `<p class="au-credit">Épisodes repris du flux public du podcast « ${esc(a.titre)} »${a.auteurs ? ', de ' + esc(a.auteurs) : ''}. Tous droits réservés à leurs auteurs.</p>`;
+    : '';
+  const credit = a.episodes.length ? `<p class="au-credit">Épisodes repris du flux public du podcast « ${esc(a.titre)} »${a.auteurs ? ', de ' + esc(a.auteurs) : ''}. Tous droits réservés à leurs auteurs.</p>` : '';
   const corps = `<div class="conteneur etroit">${ariane}${tete}${desc}${eps}${credit}<p><a class="btn" href="/audios/">Tous les audios</a></p></div>`;
   return gabarit({ site: ctx.site, titre: a.titre, description: (a.description || '').slice(0, 160) || `${a.titre} : podcast ami de la paroisse`, chemin: ctx.chemin, corps, actif: 'paroisse', image: /^https?:/.test(a.image || '') ? '' : a.image });
 }
