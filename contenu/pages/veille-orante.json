@@ -1,20 +1,97 @@
 {
  "titre": "Veille orante",
  "rubrique": "engager",
- "description": "",
+ "description": "La veille orante permet à l’église Saint-Louis-en-ville de rester ouverte : des fidèles y assurent une présence pour accueillir les visiteurs. Pour s’y engager, prendre contact avec le curé.",
  "blocs": [
   {
-   "type": "texte",
-   "html": "<p>Nous sommes quelques uns à assurer une « veille orante » à l’église<strong> <strong>afin que celle-ci reste ouverte pendant de larges plages horaires pour accueillir les personnes</strong></strong> en quête de silence et de sens ou simplement les visiteurs. N’est-ce pas le premier service que nous puissions rendre à ce monde déchristianisé ? Et quel honneur et quelle grâce de garder Celui qui nous garde !</p><p>N’hésitez pas à vous porter volontaire pour assurer ce service !</p>"
-  },
-  {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "S’engager · Servir les autres",
+   "titre": "Veille orante",
+   "citation": "Veillez et priez.",
+   "reference": "Matthieu 26, 41",
+   "texte": "Quelques fidèles se relaient à l’église pour qu’elle reste ouverte sur de larges plages horaires, et accueille ceux qui cherchent le silence, un sens à leur vie, ou qui passent simplement la porte.",
    "boutons": [
     {
-     "texte": "S'inscrire à la veille orante",
-     "lien": "https://docs.google.com/spreadsheets/d/13eVrgQqrbN79kqpmlxf79nkO1EXYZDDv/edit?usp=sharing&ouid=105710996509159137326&rtpof=true&sd=true"
+     "texte": "Devenir veilleur",
+     "lien": "#contact"
+    },
+    {
+     "texte": "En quoi ça consiste ?",
+     "lien": "#role"
     }
    ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Une église ouverte",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>Une église ouverte est déjà une annonce de l’Évangile.</strong> Un passant qui entre pour se mettre au calme, un touriste qui visite, une personne qui n’a plus prié depuis longtemps : tous peuvent y rencontrer le Seigneur, présent au tabernacle.</p><p>N’est-ce pas le premier service que nous puissions rendre à un monde qui a oublié Dieu ? Et quel honneur, quelle grâce, de garder Celui qui nous garde !</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Voici, je me tiens à la porte et je frappe.",
+       "auteur": "Apocalypse 3, 20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Le rôle du veilleur",
+   "texte": "Accueillir et veiller",
+   "ancre": "role"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "maison",
+     "titre": "Veiller sur l’église",
+     "texte": "Assurer une présence pour que l’église puisse rester ouverte en toute confiance."
+    },
+    {
+     "icone": "gens",
+     "titre": "Accueillir les visiteurs",
+     "texte": "Un sourire, un renseignement, une orientation pour ceux qui entrent."
+    },
+    {
+     "icone": "priere",
+     "titre": "Dans la prière",
+     "texte": "Une présence priante, sous le regard du Seigneur, pendant tout le temps de la veille."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Devenir veilleur",
+   "texte": "Prendre contact avec le curé",
+   "ancre": "contact"
+  },
+  {
+   "type": "texte",
+   "html": "<p><strong>La veille orante est coordonnée par le curé de la paroisse.</strong> Pour vous porter volontaire, écrivez-lui d’abord : il vous expliquera le fonctionnement et vous proposera des créneaux.</p>"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "contact",
+   "objet": "Veille orante",
+   "titre": "Je souhaite rejoindre la veille orante",
+   "intro": "Votre message arrive au secrétariat, qui le transmet au curé."
   }
  ],
  "ancien": [
