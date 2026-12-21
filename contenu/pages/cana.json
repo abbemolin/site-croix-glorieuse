@@ -1,8 +1,125 @@
 {
  "titre": "Cana",
  "rubrique": "former",
- "description": "",
+ "description": "Les groupes Cana à la paroisse La Croix glorieuse : des couples qui approfondissent chaque mois leur spiritualité conjugale autour d’un dîner, avec un prêtre. Fondés par l’abbaye de Lagrasse.",
+ "ancien": [
+  "/cana"
+ ],
  "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Couples",
+   "titre": "Cana",
+   "citation": "Tout ce qu’il vous dira, faites-le.",
+   "reference": "Jean 2, 5",
+   "texte": "Des groupes de foyers qui se soutiennent dans leur vocation d’époux et de parents, autour d’un dîner mensuel de spiritualité conjugale, avec un prêtre de la paroisse.",
+   "boutons": [
+    {
+     "texte": "Rejoindre une équipe",
+     "lien": "#rejoindre"
+    },
+    {
+     "texte": "Une soirée Cana",
+     "lien": "#soiree"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "1 fois",
+     "texte": "par mois, un dîner chez un foyer"
+    },
+    {
+     "valeur": "6 à 7",
+     "texte": "couples au plus par équipe"
+    },
+    {
+     "valeur": "8 à 10",
+     "texte": "séances de travail par an"
+    },
+    {
+     "valeur": "2010",
+     "texte": "fondé par les chanoines de Lagrasse"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Le mouvement",
+   "texte": "Qu’est-ce que Cana ?",
+   "ancre": "cana"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Les groupes Cana ont été fondés en 2010 par les Chanoines réguliers de la Mère de Dieu, de l’abbaye de Lagrasse (Aude), à la demande de foyers de Perpignan. Ils permettent aux couples d’approfondir leur spiritualité conjugale et familiale, en s’appuyant sur l’enseignement de l’Église et en faisant participer chacun.</p><p>Consacrés à la Vierge Marie, ces groupes voient dans les noces de Cana (Jn 2, 1-11) la source du sacrement de mariage, le signe de l’intercession de Marie et l’harmonie entre les soucis matériels et la vie spirituelle. Les séances sont préparées à l’avance par les couples et vécues dans l’amitié et la discrétion : personne n’est tenu de partager sa vie.</p><p>À la paroisse, chaque équipe se retrouve chez l’un des foyers, avec un abbé de la paroisse comme conseiller spirituel.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Chaque mois",
+   "texte": "Une soirée Cana",
+   "ancre": "soiree"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Temps",
+   "items": [
+    {
+     "titre": "L’accueil",
+     "texte": "Chez un foyer volontaire ; chacun apporte un élément du repas."
+    },
+    {
+     "titre": "La prière",
+     "texte": "Cinq à dix minutes, préparées à tour de rôle par un couple, en lien avec le thème."
+    },
+    {
+     "titre": "L’exposé",
+     "texte": "Le prêtre introduit le thème pendant l’apéritif."
+    },
+    {
+     "titre": "Le TD",
+     "texte": "Pendant le repas, chaque couple partage le travail préparé ; le prêtre veille à ce que chacun prenne la parole."
+    },
+    {
+     "titre": "La prière finale",
+     "texte": "Une brève prière conclut la soirée."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Au fil de l’année",
+   "texte": "Les cursus et la charte",
+   "ancre": "cursus"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Chaque année, l’équipe suit un <strong>cursus de 8 à 10 travaux dirigés</strong> préparés par les chanoines de Lagrasse, que les couples travaillent ensemble avant chaque soirée. Pour une première année, il est conseillé de commencer par <em>Les vertus en famille</em>. D’autres cursus suivent : les sacrements, les Béatitudes, le Notre Père, la miséricorde, les dons du Saint-Esprit, les couples de la Bible, Notre-Dame, reine de nos familles…</p><p>Chaque année, les couples s’engagent à suivre la <a href=\"https://cana.lagrasse.org/charte-cana/\">charte du mouvement</a>.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Le site des groupes Cana",
+     "lien": "https://cana.lagrasse.org/"
+    },
+    {
+     "texte": "Les cursus",
+     "lien": "https://cana.lagrasse.org/cursus/"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Prier en couple",
+   "texte": "Prière à Notre-Dame de Cana",
+   "ancre": "priere"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><em>Notre-Dame de Cana : harmonisez en nos cœurs, comme vous l’avez fait aux noces, les réalités humaines et spirituelles. Faites que nous arrivions ainsi à nous sanctifier au travers de tous les détails de la vie conjugale, accomplie en vous et par vous, pour mieux imiter Jésus.</em></p><p><em>Regardez notre amour conjugal : purifiez-le des susceptibilités, égoïsmes et rancœurs, guérissez-le des blessures du passé, des inquiétudes pour l’avenir.</em></p><p><em>Vous que l’on appelle la Mère du bel amour (Si 24, 24), embellissez le nôtre et dilatez-le en nos cœurs d’époux et de parents.</em></p><p><em>Regardez nos enfants qui sont aussi les vôtres depuis leur baptême. Protégez-les du mal et du péché. Aidez-nous à leur apprendre à préférer toujours le Vrai, le Bien et le Beau.</em></p><p><em>Donnez à notre foyer, comme à Cana, le vin de la joie familiale. Nous vous promettons de chercher, en couple et en famille, à faire tout ce que nous dira votre Fils (Jn 2, 5), comme vous l’avez voulu.</em></p><p><em>Nous savons qu’à votre prière, comme aux noces, votre divin Fils peut faire un miracle dans nos vies et dépasser nos attentes avec profusion. Nous vous confions alors tous nos besoins et soucis, matériels, affectifs et spirituels, en particulier : …</em></p><p><em>Offrez-nous enfin la douceur de vous aimer sur la terre, afin de pouvoir un jour louer la Très Sainte Trinité avec votre Cœur immaculé, entourés des anges, des saints et de nos proches, pour les siècles des siècles. Ainsi soit-il !</em></p><p><small>Prière des groupes Cana, abbaye de Lagrasse.</small></p>"
+  },
   {
    "type": "prochaines",
    "titre": "Prochaines dates",
@@ -12,20 +129,21 @@
    "recherche": "Cana"
   },
   {
-   "type": "texte",
-   "html": "<p><strong>Les 4 équipes Cana de la paroisse se réunissent tous les mois avec un abbé pour approfondir un thème en lien avec la spiritualité conjugale et familiale.</strong></p><br><p>Le thème de chaque réunion est préparé en couple par des travaux dirigés (préparés par les chanoines de l'abbaye de Lagrasse), dont la synthèse et l’approfondissement est fait au cours de la soirée pendant un bon repas !</p><br><p>Chaque équipe est composée de 3 ou 4 couples, il est possible de constituer une nouvelle équipe en contactant la paroisse.</p>"
+   "type": "intertitre",
+   "surtitre": "5 · Nous rejoindre",
+   "texte": "Rejoindre ou créer une équipe",
+   "ancre": "rejoindre"
   },
   {
-   "type": "boutons",
-   "boutons": [
-    {
-     "texte": "Contact",
-     "lien": "mailto:secretariat@croix-glorieuse.org"
-    }
-   ]
+   "type": "texte",
+   "html": "<p>Vous souhaitez rejoindre une équipe, ou en créer une nouvelle avec d’autres couples ? Écrivez-nous : nous vous mettrons en relation avec un abbé de la paroisse.</p>"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "contact",
+   "objet": "Autre",
+   "titre": "Rejoindre une équipe Cana",
+   "intro": "Votre message arrive au secrétariat, qui le transmet à l’abbé chargé des équipes."
   }
- ],
- "ancien": [
-  "/cana"
  ]
 }
