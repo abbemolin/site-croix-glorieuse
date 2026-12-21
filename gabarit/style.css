@@ -1219,3 +1219,7 @@ body.avec-lecteur{padding-bottom:var(--h-lecteur,72px)}
 .au-haut{display:grid;gap:20px;align-items:start;margin-bottom:.6em}.au-haut .au-une{margin:0}
 @media (min-width:900px){.au-haut:has(.au-une:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.au-haut .au-une-l{grid-template-columns:minmax(0,1fr)}}
 .au-haut .b-audio{margin-top:0}
+
+/* Crédit des photos venues du web */
+.credit{display:block;margin-top:4px;font-size:.72rem;color:var(--gris-f);text-align:right}.credit a{color:inherit}
+.credits-photos{font-size:.72rem;color:var(--gris-f);margin-top:2.5em;margin-bottom:1em}.credits-photos a{color:inherit}

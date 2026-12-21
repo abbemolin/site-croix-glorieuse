@@ -65,12 +65,21 @@ function plagesOuverture(b) {
   for (const p of Object.values(PAGES)) for (const x of (p.blocs || [])) if (x.type === 'ouverture' && net(x.plages).length) return net(x.plages);
   return [];
 }
+// Crédit d'une photo venue du web (photothèque : credit { auteur, licence, lien, source })
+const texteCredit = (c) => `${c.auteur}${c.licence ? ' · ' + c.licence : ''}${c.source ? ' · ' + c.source : ''}`;
+const CREDITS_VUS = new Set();   // crédits déjà affichés sous une photo de la page en cours
+function credit(src) {
+  const c = (PHOTOS[src] || {}).credit; if (!c) return '';
+  CREDITS_VUS.add(src);
+  return `<small class="credit">Photo : ${c.lien ? `<a href="${attr(c.lien)}" rel="noopener" target="_blank">${esc(texteCredit(c))}</a>` : esc(texteCredit(c))}</small>`;
+}
 export function image(src, alt = '', { cls = '', lazy = true, dims } = {}) {
   if (!src) return '';
   const d = (dims || DIMS)[src], p = PHOTOS[src] || {};
   const a = alt || p.alt || '';
   const pos = p.point ? ` style="object-position:${Math.round(p.point[0])}% ${Math.round(p.point[1])}%"` : '';
-  return `<img src="${attr(src)}" alt="${attr(a)}"${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}${pos}>`;
+  const cr = p.credit ? ` data-credit="${attr('Photo : ' + texteCredit(p.credit))}"` : '';
+  return `<img src="${attr(src)}" alt="${attr(a)}"${cr}${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}${pos}>`;
 }
 
 // Ancres des intertitres (liens « vers un endroit de la page ») : même calcul que l'éditeur
@@ -87,7 +96,7 @@ export function bloc(b, ctx) {
     case 'image': {
       const img = image(b.src, b.alt, { dims });
       const corps = b.lien ? lien(b.lien, img) : img;
-      return `<figure class="b-image">${corps}${b.legende ? `<figcaption>${inl(b.legende)}</figcaption>` : ''}</figure>`;
+      return `<figure class="b-image">${corps}${b.legende ? `<figcaption>${inl(b.legende)}</figcaption>` : ''}${credit(b.src)}</figure>`;
     }
     case 'galerie': {
       const tuiles = b.images.some((i) => i.titre || i.lien);
@@ -647,7 +656,13 @@ ${(site.formulaires || {}).lettre && !sansLettre ? `<div class="p-lettre">${form
 }
 
 // ---------- gabarit général ----------
-export function gabarit(o) { return jetons(gabaritBrut(o)); }
+export function gabarit(o) {
+  // Crédits des photos du web utilisées sur la page sans crédit sous la photo (bandeaux, cartes, galeries…)
+  const autres = [...new Set(String(o.corps || '').match(/\/images\/[A-Za-z0-9._\/-]+\.(?:webp|jpe?g|png)/g) || [])].filter((s) => (PHOTOS[s] || {}).credit && !CREDITS_VUS.has(s));
+  CREDITS_VUS.clear();
+  if (autres.length) o = { ...o, corps: o.corps + `<p class="conteneur credits-photos">Crédits photos : ${autres.map((s) => { const c = PHOTOS[s].credit; return c.lien ? `<a href="${attr(c.lien)}" rel="noopener" target="_blank">${esc(texteCredit(c))}</a>` : esc(texteCredit(c)); }).join(' ; ')}</p>` };
+  return jetons(gabaritBrut(o));
+}
 function gabaritBrut({ site, titre, description, chemin, corps, actif, image: og, classe = '', scripts = '' }) {
   const t = chemin === '/' ? `${site.nom} — Paroisse personnelle à Strasbourg` : `${titre} — ${site.nom}`;
   const url = site.url + chemin;
@@ -754,7 +769,7 @@ export function pageArticle(a, ctx) {
 <p class="a-meta">${a.rubrique ? `<span class="puce">${inl(a.rubrique)}</span> ` : ''}<time datetime="${a.date}">${dateLongue(a.date)}</time>${a.auteur ? ` · ${inl(a.auteur)}` : ''}</p>
 <h1>${inl(a.titre)}</h1>
 ${a.evenement && a.evenement.date ? `<p class="a-evt-grand">${icone('horloge', 18)} ${inl(evenementTexte(a.evenement))}</p>` : ''}
-${a.image && !(a.blocs || []).some((b) => b.type === 'image' && b.src === a.image) ? `<figure class="b-image a-tete">${image(a.image, a.titre, { lazy: false })}</figure>` : ''}
+${a.image && !(a.blocs || []).some((b) => b.type === 'image' && b.src === a.image) ? `<figure class="b-image a-tete">${image(a.image, a.titre, { lazy: false })}${credit(a.image)}</figure>` : ''}
 ${blocs(a.blocs, ctx)}
 <p class="retour">${lien('/actualites/', '← Tous les articles')}</p>
 </article>`;

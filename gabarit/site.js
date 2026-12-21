@@ -99,7 +99,7 @@
       + '<button class="v-ecran" aria-label="Plein écran" title="Plein écran"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>'
       + '<button class="v-fermer" aria-label="Fermer" title="Fermer (Échap)">×</button><button class="v-prec" aria-label="Photo précédente">‹</button><button class="v-suiv" aria-label="Photo suivante">›</button>';
     const img = $('img', el), leg = $('.v-legende', el), cpt = $('.v-compte', el);
-    const legende = (i) => i.closest('figure')?.querySelector('figcaption')?.textContent.trim() || i.alt || '';
+    const legende = (i) => [i.closest('figure')?.querySelector('figcaption')?.textContent.trim() || i.alt || '', i.dataset.credit || ''].filter(Boolean).join(' — ');
     const aller = (k) => {
       n = (k + imgs.length) % imgs.length; const i = imgs[n];
       img.classList.remove('v-pret'); img.src = i.currentSrc || i.src; img.alt = i.alt;
