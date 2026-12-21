@@ -1,45 +1,100 @@
 {
  "titre": "Lettres à Marie",
  "rubrique": "prier",
- "description": "",
+ "description": "Lettres à Marie : des prières personnelles à la Vierge, à lire, écouter et signer, pour l’Annonciation, la Semaine sainte, Pâques et le dimanche de la Miséricorde.",
+ "ancien": [
+  "/lettres-à-marie"
+ ],
  "blocs": [
   {
-   "type": "galerie",
-   "images": [
+   "type": "entete",
+   "surtitre": "Prier · Dévotions",
+   "titre": "Lettres à Marie",
+   "citation": "Voici ta mère.",
+   "reference": "Jean 19, 27",
+   "texte": "Des prières personnelles adressées à la Vierge Marie, comme on écrit à sa mère : à lire, à écouter, et à signer de son nom.",
+   "image": "/images/lettres-a-marie-4.webp",
+   "boutons": [
+    {
+     "texte": "Choisir une lettre",
+     "lien": "#lettres"
+    },
+    {
+     "texte": "Tout écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Une prière filiale",
+   "texte": "Écrire à sa Mère du Ciel"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Au pied de la Croix, Jésus nous a confiés à sa Mère. Chacune de ces lettres commence par les mêmes mots, <em>« Chère Maman du Ciel »</em>, et parle à Marie avec la simplicité et la confiance d’un enfant : on lui dit sa joie, sa peine, sa reconnaissance, on contemple avec elle les mystères de son Fils.</p><p>Elles suivent les grands moments de l’année liturgique, de l’Annonciation au dimanche de la Miséricorde. On peut les lire, les écouter, les prier seul ou en famille, puis les signer de son nom pour en faire sa propre prière.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "De l’Annonciation à la Miséricorde",
+   "texte": "Les lettres",
+   "ancre": "lettres"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
      "src": "/images/lettres-a-marie-1.webp",
      "alt": "",
-     "lien": "/lettre-à-marie-pour-lannonciation",
-     "titre": "Lettre à Marie pour l'Annonciation"
+     "lien": "/lettre-a-marie-annonciation/",
+     "titre": "Lettre à Marie pour l’Annonciation",
+     "texte": "Le 25 mars, avec le « oui » de Marie."
     },
     {
      "src": "/images/lettres-a-marie-2.webp",
      "alt": "",
-     "lien": "/lettre-à-marie-pour-le-vendredi-saint",
-     "titre": "Lettre à Marie pour le Vendredi-saint"
+     "lien": "/lettre-a-marie-vendredi-saint/",
+     "titre": "Lettre à Marie pour le Vendredi saint",
+     "texte": "Au pied de la Croix, avec la Mère des douleurs."
     },
     {
      "src": "/images/lettres-a-marie-3.webp",
      "alt": "",
-     "lien": "/lettre-à-marie-pour-le-samedi-saint",
-     "titre": "Lettre à Marie pour le Samedi-saint"
+     "lien": "/lettre-a-marie-samedi-saint/",
+     "titre": "Lettre à Marie pour le Samedi saint",
+     "texte": "Dans le silence du tombeau, l’espérance de Marie."
     },
     {
      "src": "/images/lettres-a-marie-4.webp",
      "alt": "",
-     "lien": "/lettre-à-marie-pour-le-matin-de-pâques",
-     "titre": "Lettre à Marie pour le matin de Pâques"
+     "lien": "/lettre-a-marie-matin-de-paques/",
+     "titre": "Lettre à Marie pour le matin de Pâques",
+     "texte": "La joie de la Mère à l’aube de la Résurrection."
     },
     {
      "src": "/images/lettres-a-marie-5.webp",
      "alt": "",
-     "lien": "/lettre-à-marie-pour-la-fête-de-la-miséricorde-divine",
-     "titre": "Lettre à Marie pour le dimanche de la miséricorde"
+     "lien": "/lettre-a-marie-dimanche-de-la-misericorde/",
+     "titre": "Lettre à Marie pour le dimanche de la Miséricorde",
+     "texte": "Huit jours après Pâques, avec la Mère de miséricorde."
     }
    ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Toutes les lettres lues",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "lettres-a-marie",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "encadre",
+   "html": "<p>Textes : L.D. Les lettres sont aussi sur la chaîne YouTube <a href=\"https://www.youtube.com/@legraindeseneve\">Le Grain de Sénevé</a>.</p>"
   }
- ],
- "ancien": [
-  "/lettres-à-marie"
  ]
 }

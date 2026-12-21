@@ -3668,6 +3668,50 @@
      "date": "2026-12-21"
     }
    ]
+  },
+  {
+   "id": "lettres-a-marie",
+   "titre": "Lettres à Marie",
+   "description": "Des prières personnelles adressées à la Vierge Marie, de l’Annonciation au dimanche de la Miséricorde. Textes : L.D.",
+   "image": "/images/lettres-a-marie-1.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "lettres-a-marie-01",
+     "titre": "Lettre à Marie pour l’Annonciation",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/lettres-a-marie/01.mp3",
+     "duree": 1029,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "lettres-a-marie-02",
+     "titre": "Lettre à Marie pour le Vendredi saint",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/lettres-a-marie/02.mp3",
+     "duree": 1435,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "lettres-a-marie-03",
+     "titre": "Lettre à Marie pour le Samedi saint",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/lettres-a-marie/03.mp3",
+     "duree": 939,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "lettres-a-marie-04",
+     "titre": "Lettre à Marie pour le matin de Pâques",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/lettres-a-marie/04.mp3",
+     "duree": 802,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "lettres-a-marie-05",
+     "titre": "Lettre à Marie pour le dimanche de la Miséricorde",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/lettres-a-marie/05.mp3",
+     "duree": 1230,
+     "date": "2026-12-21"
+    }
+   ]
   }
  ],
  "page": {
