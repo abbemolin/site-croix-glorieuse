@@ -1,57 +1,137 @@
 {
- "titre": "Patronage Saint Louis",
+ "titre": "Patronage Saint-Louis",
  "rubrique": "former",
- "description": "",
- "blocs": [
-  {
-   "type": "prochaines",
-   "titre": "Prochaines dates",
-   "motifs": [
-    "^patronage"
-   ],
-   "recherche": "patronage"
-  },
-  {
-   "type": "image",
-   "src": "/images/patronage-1.webp",
-   "alt": ""
-  },
-  {
-   "type": "appel",
-   "titre": "Patronage Saint Louis : formulaire en ligne",
-   "bouton": "Ouvrir le formulaire",
-   "lien": "https://www.helloasso.com/associations/patronage-saint-louis/formulaires/1"
-  },
-  {
-   "type": "texte",
-   "html": "<p>Pour les enfants et les jeunes de 6 à 17 ans -<strong> Ouverture le 23 septembre 2026</strong></p><p>Tous les mercredis de 11h30 à 17h - Grands jeux, activités manuelles, découverte du patrimoine strasbourgeois, aide aux devoirs, prière...</p><p>Encadré par des animateurs qualifiés</p><p><em>Notre patronage est soutenu par Esprit de patronage</em></p><p>Vous voulez inscrire votre enfant ? Vous voulez proposer de l'aide comme animateur ou bénévole pour le patronage ?</p>"
-  },
-  {
-   "type": "separateur"
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>Un mercredi type au patronage c'est : </strong></p><p>11h30 accueil et prière</p><p>12h déjeuner</p><p>13h aide aux devoirs</p><p>14h30 grand jeu/activités manuelles</p><p>16h goûter</p><p>16h30 mot de l'Aumônier</p><p>17h fin</p>"
-  },
-  {
-   "type": "separateur"
-  },
-  {
-   "type": "appel",
-   "titre": "Boutique du patronage 2026-2027",
-   "bouton": "Ouvrir la boutique",
-   "lien": "https://www.helloasso.com/associations/patronage-saint-louis/boutiques/patronage-saint-louis-annee-2026-27"
-  },
-  {
-   "type": "appel",
-   "icone": "coeur",
-   "titre": "Devenir bénévole",
-   "texte": "Vous voulez aider comme animateur ou bénévole ? Proposez vos services.",
-   "bouton": "Je propose mon aide",
-   "lien": "https://docs.google.com/forms/d/e/1FAIpQLSeJBoFolA5E792c7xyBJRyLsrah6dASwIcvHap1QphYlqKMfA/viewform"
-  }
- ],
+ "description": "Patronage Saint-Louis : chaque mercredi de 11 h 30 à 17 h au presbytère, pour les 6-17 ans. Jeux, aide aux devoirs, patrimoine strasbourgeois et prière. 50 € par trimestre.",
  "ancien": [
   "/patronagesaintlouis"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Enfants et jeunes",
+   "titre": "Patronage Saint-Louis",
+   "citation": "Laissez les enfants venir à moi.",
+   "reference": "Marc 10, 14",
+   "texte": "Chaque mercredi, les enfants et les jeunes de 6 à 17 ans se retrouvent au presbytère pour jouer, apprendre et prier ensemble, encadrés par des animateurs qualifiés.",
+   "image": "/images/patronage-1.webp",
+   "boutons": [
+    {
+     "texte": "Inscrire mon enfant",
+     "lien": "https://www.helloasso.com/associations/patronage-saint-louis/boutiques/patronage-saint-louis-annee-2026-27"
+    },
+    {
+     "texte": "Un mercredi type",
+     "lien": "#mercredi"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "6 – 17 ans",
+     "texte": "enfants et jeunes"
+    },
+    {
+     "valeur": "Mercredi",
+     "texte": "de 11 h 30 à 17 h, hors vacances scolaires"
+    },
+    {
+     "valeur": "Presbytère",
+     "texte": "2 quai Charles Frey"
+    },
+    {
+     "valeur": "50 €",
+     "texte": "par enfant et par trimestre"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Ici on joue, ici on prie",
+   "texte": "Pourquoi un patronage ?",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Né de l’intuition de saint Jean Bosco, le patronage est un lieu d’éducation chrétienne, en lien avec les familles. Les enfants y vivent l’amitié, le goût de l’effort et du service, et y grandissent dans la foi, dans un cadre bienveillant et joyeux.</p><p>Jeux, travail scolaire, découverte de notre ville et prière : tout concourt à faire grandir l’enfant tout entier, corps, intelligence et âme.</p><p><em>Notre patronage est soutenu par <a href=\"https://www.espritdepatronage.org\">Esprit de patronage</a>, qui accompagne les patronages en France.</em></p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Au fil de la journée",
+   "texte": "Un mercredi au patronage",
+   "ancre": "mercredi"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Temps",
+   "items": [
+    {
+     "titre": "11 h 30",
+     "texte": "Accueil et prière"
+    },
+    {
+     "titre": "12 h",
+     "texte": "Déjeuner : chacun apporte son pique-nique"
+    },
+    {
+     "titre": "13 h",
+     "texte": "Aide aux devoirs"
+    },
+    {
+     "titre": "14 h 30",
+     "texte": "Grand jeu, activités manuelles, découverte du patrimoine strasbourgeois"
+    },
+    {
+     "titre": "16 h",
+     "texte": "Goûter, puis mot de l’aumônier à 16 h 30"
+    },
+    {
+     "titre": "17 h",
+     "texte": "Fin de la journée"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Inscriptions",
+   "texte": "Inscrire son enfant",
+   "ancre": "inscription"
+  },
+  {
+   "type": "texte",
+   "html": "<p>L’inscription se fait en ligne, par trimestre : <strong>50 € par enfant</strong> pour septembre à décembre, janvier à mars ou avril à juin. Si vous avez plusieurs enfants, indiquez leur nombre lors de l’inscription.</p><p>Le prix ne doit empêcher aucun enfant de venir : en cas de difficulté financière, n’hésitez pas à contacter le secrétariat de la paroisse.</p>"
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Nous rejoindre",
+   "titre": "Le patronage a besoin de vous",
+   "texte": "Pour inscrire un enfant, donner un coup de main ou soutenir le patronage.",
+   "choix": [
+    {
+     "titre": "Inscrire mon enfant",
+     "texte": "L’inscription en ligne, trimestre par trimestre.",
+     "bouton": "S’inscrire",
+     "lien": "https://www.helloasso.com/associations/patronage-saint-louis/boutiques/patronage-saint-louis-annee-2026-27"
+    },
+    {
+     "titre": "Devenir bénévole",
+     "texte": "Animateur, aide aux devoirs, cuisine, sorties : proposez votre aide.",
+     "bouton": "Je propose mon aide",
+     "lien": "https://docs.google.com/forms/d/e/1FAIpQLSeJBoFolA5E792c7xyBJRyLsrah6dASwIcvHap1QphYlqKMfA/viewform"
+    },
+    {
+     "titre": "Faire un don",
+     "texte": "Pour aider le patronage à grandir et à accueillir tous les enfants.",
+     "bouton": "Faire un don",
+     "lien": "https://www.helloasso.com/associations/patronage-saint-louis/formulaires/1"
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Une question ?</strong> Écrivez au secrétariat de la paroisse : <a href=\"mailto:secretariat@croix-glorieuse.org\">secretariat@croix-glorieuse.org</a>, ou passez par la page <a href=\"/contact/\">Contact</a>.</p>"
+  }
  ]
 }
