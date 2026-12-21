@@ -1,0 +1,66 @@
+{
+ "titre": "Rosaire avec Benoît XVI",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-avec-benoit-xvi"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Rosaire avec Benoît XVI",
+   "texte": "Ecoutons ce que le Pape Benoît XVI nous dit à ce sujet :",
+   "image": "/images/chapelets-19.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-benoit-xvi",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<h4>Pourquoi prier le rosaire ?</h4><p>Ecoutons ce que le Pape Benoît XVI nous dit à ce sujet :</p><p>1. « Le Rosaire n’est pas une pratique reléguée au passé, comme une prière d’un autre temps à laquelle on pense avec nostalgie. Le Rosaire connaît, au contraire, un nouveau printemps. »</p><p>2. « Le Rosaire est sans aucun doute un des signes les plus éloquents de l’amour que les jeunes générations nourrissent pour Jésus et pour sa mère Marie. »</p><p>3. « Dans le monde actuel qui est si fragmenté, cette prière nous aide à placer le Christ au centre, comme le faisait la Vierge, qui méditait intérieurement tout ce qui se disait sur son Fils, et ensuite ce qu’Il faisait et disait. »</p><p>4. « Quand on récite le chapelet, on revit les moments importants et significatifs de l’histoire du salut ; on parcourt de nouveau les différentes étapes de la mission du Christ. »</p><p>5. « Avec Marie, on tourne son cœur vers le mystère de Jésus. On place Jésus au cœur de notre vie, de notre temps, de nos villes, à travers la contemplation et la méditation de ses saints mystères de joie, de lumière, de douleur et de gloire. »</p><p>6. « Que Marie nous aide à accueillir en nous la grâce qui émane de ses mystères, afin qu’à travers nous elle puisse “irriguer” la société, à partir de nos relations au quotidien, et la purifier de si nombreuses forces négatives en l’ouvrant à la nouveauté de Dieu. »</p><p>7. « Le Rosaire, quand il est prié de manière authentique, non d’une manière mécanique et superficielle, mais profonde, apporte en effet la paix et la réconciliation. Il contient en lui-même la puissance qui guérit du très saint Nom de Jésus, invoqué avec foi et amour au centre de chaque Ave Maria. »</p><p>8. « Le chapelet, lorsqu’il n’est pas une répétition mécanique de formules traditionnelles, est une méditation biblique qui nous fait reparcourir les événements de la vie du Seigneur en compagnie de la Bienheureuse Vierge, en les conservant, comme Elle, dans notre cœur. »</p><p>9. « Que cette bonne habitude ne cesse pas ; qu’elle se poursuive même avec un plus grand zèle, afin que, à l’école de Marie, la lampe de la foi brille toujours plus dans le cœur des chrétiens et dans leurs maisons. »</p><p>10. « (Dans la prière du Rosaire), je vous confie les intentions les plus urgentes de mon ministère, les nécessités de l’Eglise, les grands problèmes de l’humanité : la paix dans le monde, l’unité des chrétiens, le dialogue entre toutes les cultures. »</p><p>Phrases extraites des discours du Pape à l’occasion de l’ouverture du mois de Marie (mai 2009)</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-benoit-xvi/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

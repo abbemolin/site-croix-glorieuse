@@ -1,0 +1,66 @@
+{
+ "titre": "Jésus, le médecin des âmes",
+ "rubrique": "prier",
+ "description": "Enregistré avec l’abbé Alain Moster et le groupe du rosaire de la paroisse Saint-Louis-en-ville. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/newpage821af76a"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Jésus, le médecin des âmes",
+   "texte": "Enregistré avec l’abbé Alain Moster et le groupe du rosaire de la paroisse Saint-Louis-en-ville.",
+   "image": "/images/chapelets-44.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Enregistrement",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-medecin-des-ames",
+   "titre": "",
+   "nombre": 1
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« Joseph, fils de David, ne crains pas de prendre chez toi Marie, ton épouse, puisque l’enfant qui est engendré en elle vient de l’Esprit Saint ; elle enfantera un fils, et tu lui donneras le nom de Jésus (c’est-à-dire : Le-Seigneur-sauve), car c’est lui qui sauvera son peuple de ses péchés » (Matthieu 1, 20-21).</p><p>L’enfant de Marie ne reçoit pas un nom choisi par ses parents mais celui que l’ange a indiqué car il s’appelle ainsi de toute éternité et son nom révèle sa vocation : il est le Messie annoncé et tant attendu, qui vient nous arracher à la mort éternelle.</p><p>Il vient nous réconcilier avec le Père, dont la faute originelle nous a séparé. Il va se donner en rançon pour nos péchés afin de restaurer la gloire de Dieu, que nos péchés lui ont ravie et qui lui revient de droit.</p><p>Par sa Passion et sa Résurrection, Jésus Christ, vrai Dieu et vrai homme, est victorieux de la mort et du péché. Par le Baptême, il nous communique sa vie divine, afin que la mort n’ait plus d’emprise sur nous. « Celui qui croira et sera baptisé, celui-là sera sauvé » (Marc 16, 16). Parce que Jésus nous a sauvés, parce que nous croyons en lui, nous pouvons lui demander en toute confiance la guérison des maux de l’âme et du corps.</p><p>La guérison des maux de l’âme et du corps est liée à la foi et à notre conversion. En effet, à Fatima, alors que Lucie, l’ainée des trois voyants, intercède pour un malade, Marie répond : « S’il se convertit, il guérira dans l’année » (13 juin 1917). En septembre, elle dit : « j’en guérirai certains mais pas tous car Notre-Seigneur ne croit pas en eux » (13 septembre 1917). En octobre, elle annonce : « Quelques-uns, oui, d’autres, non. Il faut qu’ils se corrigent, qu’ils demandent pardon pour leurs péchés » (13 octobre 1917).</p><p>Marie, nous rappelle ce que Jésus nous a dit, redit et illustrer par les nombreux signes qu’il a accomplis : la guérison du corps et de l’âme sont intimement liés, et, la guérison du corps est subordonnée à celle de l’âme. Tout doit concourir à obtenir le Salut éternel car rien n’est plus important. « Par conséquent, si ton œil droit t’incite à pécher, arrache-le et jette-le au loin, car il vaut mieux pour toi perdre un de tes organes que de voir ton corps entier précipité en enfer » (Matthieu 5, 29).</p><p>Marie est l’une des nôtres. Elle est une créature humaine, même si elle a été mise à part par son Immaculée Conception en vue de sa vocation unique de Mère de Dieu. En elle, la rédemption opérée par Jésus a porté tous ses fruits. Elle est la « pleinement rachetée » la créature éclatante de santé. Aussi, elle est accueillie au ciel, corps et âme, dès la fin du cours de sa vie terrestre.</p><p>﻿</p><p>Par elle, la créature éclatante de santé mais aussi l‘infirmière générale, allons à Jésus, le médecin des âmes, et présentons-lui toutes nos blessures de l’âme pour qu’il les guérisse.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-medecin-des-ames/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

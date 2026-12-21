@@ -1,0 +1,66 @@
+{
+ "titre": "La Reine de la Paix",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/la-reine-de-la-paix"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "La Reine de la Paix",
+   "texte": "Dieu de nos Pères, Grand et Miséricordieux Seigneur de la paix et de la vie, Père de tous.",
+   "image": "/images/chapelets-40.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-reine-de-la-paix",
+   "titre": "",
+   "nombre": 3
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Dieu de nos Pères, Grand et Miséricordieux Seigneur de la paix et de la vie, Père de tous.</p><p>Tu as des projets de paix et non d’affliction, Tu condamnes les guerres et Tu abats l’orgueil des violents.</p><p>Tu as envoyé ton Fils Jésus pour annoncer la paix à ceux qui sont proches ou loin, pour réunir tous les hommes de tous les continents en une seule famille.</p><p>Écoute le cri unanime de tes fils, la supplication pleine de tristesse de toute l’humanité : plus jamais la guerre, aventure sans retour, plus jamais la guerre, spirale de deuil et de violence ; non à cette guerre qui est urne menace pour tes créatures dans le ciel, sur la terre et la mer.</p><p>﻿</p><p>En communion avec Marie, la Mère de Jésus, nous te supplions encore : parle au cœur des responsables du destin des peuples, arrête la logique des représailles et de la vengeance, suggère par ton Esprit de nouvelles solutions, des gestes généreux et honorables, des possibilités de dialogue et de patiente attente, qui soient plus féconds que les rapides décisions de guerre. Accorde à notre époque des jours de paix. Plus jamais la guerre. Amen. »</p><h4>Saint Jean-Paul II (1920-2005)</h4>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-2/rosaire-reine-de-la-paix/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

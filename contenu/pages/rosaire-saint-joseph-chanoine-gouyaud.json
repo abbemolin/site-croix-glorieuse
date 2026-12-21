@@ -1,0 +1,48 @@
+{
+ "titre": "Rosaire en l’honneur de saint Joseph",
+ "rubrique": "prier",
+ "description": "Médité par le chanoine Christian Gouyaud. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/102-rosaire-saint-joseph-gouyaud"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Rosaire en l’honneur de saint Joseph",
+   "texte": "Médité par le chanoine Christian Gouyaud.",
+   "image": "/images/chapelets-9.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-saint-joseph-chanoine-gouyaud",
+   "titre": "",
+   "nombre": 3
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "titre": "Notre-Dame de Marienthal",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-notre-dame-de-marienthal"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Notre-Dame de Marienthal",
+   "texte": "A Marienthal, Marie se présente à nous comme une Mère douloureuse, qui porte sur ses genoux le corps sans vie de son Fils.",
+   "image": "/images/chapelets-25.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-notre-dame-de-marienthal",
+   "titre": "",
+   "nombre": 6
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>A Marienthal, Marie se présente à nous comme une Mère douloureuse, qui porte sur ses genoux le corps sans vie de son Fils. Pourtant, son image ne nous fixe pas sur la scène qu’elle évoque, mais nous porte à la méditation de toute la vie de Jésus, vue par les yeux de Marie.</p><p>En effet, son image évoque les mystères joyeux car Marie semble une maman qui porte sur ses genoux son enfant endormi et veille à la quiétude de son sommeil.</p><p>Son image renvoie aux mystères lumineux, car Marie semble être sur le point de se lever pour déposer Jésus dans les bras de celui qui la regarde. Par ce geste, elle nous rappelle, que Jésus est le seul Sauveur des hommes, qu’il est la réponse à nos questions, nos demandes, quelles qu’elles soient. Ce geste de nous déposer Jésus dans les bras, elle semble vouloir le faire avant même que nous ayons exposé nos difficultés car la réponse à toutes nos détresses, à toutes nos questions, ne peut-être autre que : Jésus !</p><p>Son image rappelle les mystères douloureux, car elle tient dans ses bras, celui qui nous a aimés jusqu’au bout et qui a donné sa vie pour que nous l’ayons, et que nous l’ayons en abondance (Jean 10, 10).</p><p>Enfin, son image évoque les mystères glorieux, car Marie se tient comme une reine assise sur un trône, qui nous présente Jésus comme le sceptre de sa puissance.</p><p>Enfin, elle se présente à nous comme une reine d’espérance. Par son sourire serein, son attitude d’attente paisible, certaine que Jésus reviendra à la vie, elle nous entraine à croire en lui, qui est « le chemin, la vérité et la vie » (Jean 14, 6), à croire en l’autorité de sa parole : « je ressusciterai » (Matthieu 17, 23) et à imiter son exemple.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-notre-dame-de-marienthal/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "titre": "Le doux Cœur de Marie",
+ "rubrique": "prier",
+ "description": "Enregistré avec l’abbé Christophe Willé, les paroissiens d’Oberroedern et la chorale paroissiale. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/le-doux-coeur-de-marie"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Le doux Cœur de Marie",
+   "texte": "Enregistré avec l’abbé Christophe Willé, les paroissiens d’Oberroedern et la chorale paroissiale.",
+   "image": "/images/chapelets-35.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-doux-coeur-de-marie",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Si quelqu’un avait dit à la petite Marie de Nazareth qu’elle serait un jour couronnée reine du ciel, sans doute aurait-elle été totalement stupéfaite. Il est vrai que cette manière de parler de la Vierge n’est pas un dogme, mais elle dit quelque chose de la place essentielle et unique de Marie dans le projet divin. Nouvelle Eve, elle est présente pour donner le Fils de Dieu au monde et à la fin des temps, le Livre de l’Apocalypse la désigne comme une femme qui écrase la tête du serpent maléfique et règne dans les cieux aux côtés de son Fils.</p><p>Le couronnement de Marie est la conséquence de son Assomption. A la suite de Jésus ressuscité, elle est la première des sauvés, partageant à jamais la gloire du Christ vainqueur du mal et de la mort. L’Eglise regarde le premier navire qui a franchi la barre et gagné le port. Elle nous précède et nous montre le but du voyage, en même temps que son intercession nous accompagne et nous aide à dépasser les obstacles. Notre relation à Marie nous invite à la regarder dans toutes ses dimensions.</p><p>Elle est d’abord la croyante qui, à l’incroyable annonce de l’archange, fait confiance et accepte la mission que Dieu lui confie.</p><p>Elle est ensuite la servante, seul titre que Marie s’est donné elle-même à l’Annonciation. Sa vie n’était que service : de la Visitation à Elisabeth jusqu’à la Pentecôte où elle priait avec l’Eglise naissante, en passant par Cana et le Golgotha, Marie a donné sa vie pour les autres.</p><p>Elle est également la Mère du Fils de Dieu parce qu’elle l’a mis au monde dans l’humble crèche de Bethléem, l’a éduqué et l’a accompagné durant de nombreuses années dans sa croissance humaine et spirituelle. Au pied de la Croix, elle devient Mère des hommes qu’elle désire conduire sur le chemin de l’Evangile.</p><p>Elle est enfin la Reine quand, à la fin de son parcours terrestre, tout est accompli. Désormais, elle règne avec son divin Fils et veille avec amour sur tous ses enfants.</p><p>Toute vocation chrétienne est fondamentalement mariale : comme elle, il nous faut laisser Dieu prendre corps en nous pour que nous puissions vivre de sa présence et le donner au monde. Quand la grâce du Très-Haut et la liberté de l’homme se rencontrent, se conjuguent et s’épousent, alors le Magnificat s’actualise et nous pouvons chanter avec Notre-Dame : « Le Puissant fit pour nous des merveilles, saint est son Nom. »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-doux-coeur-de-marie/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "titre": "Saint Charles de Foucauld",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-avec-saint-charles-de-foucauld"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Saint Charles de Foucauld",
+   "texte": "Charles de Foucauld nous marque par sa conversion aussi subite que radicale.",
+   "image": "/images/chapelets-43.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-saint-charles-de-foucauld",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Charles de Foucauld nous marque par sa conversion aussi subite que radicale.</p><p>En quête de sens, il a vu au Maroc de nombreux musulmans prier le Dieu unique, ce qui provoque en lui un long questionnement. Il finit par renouer avec la foi de son enfance, une foi qui se centre de plus en plus sur Jésus de Nazareth, et Jésus à Nazareth.</p><p>Sa motivation profonde est d’aller vers les plus lointains pour y vivre cet idéal. C’est cela qui le pousse vers le Sahara : il n’y va pas dans un souci de vie érémitique, ni de prédication, mais pour rencontrer les plus démunis et prendre au milieu d’eux la dernière place. Mais cette place est déjà prise. Comme l’écrit l’abbé Huvelin : « Jésus a tellement pris la dernière place que nul ne saurait la lui ravir. »</p><p>En homme de foi et en savant, il entre avec respect dans l’étude de la langue et de la culture de l’autre. Sa vocation est de « crier l’Évangile par toute ma vie » plutôt que de le déclamer sur les toits. Il passe de longues journées à travailler sur les poésies touarègues (6000 vers transcrits et déchiffrés), et laisse un dictionnaire touareg de 4 volumes qui fait encore autorité.</p><p>L’Eucharistie est au centre de son existence. Sa passion pour Jésus-Hostie va de pair avec le « Sacrement du Frère. » Aucune parole de l’Évangile ne l’aura autant marqué : « Tout ce que vous avez fait aux plus petits de mes frères, c’est à moi que vous l’avez fait » (Matthieu 25, 40). L’amour des plus petits le pousse à rencontrer Jésus dans le pauvre et l’autre différent.</p><p>Charles de Foucauld nous ouvre à la fraternité universelle. Il nous invite à sortir de nos enfermements : le Christ n’est pas confiné dans nos églises, il nous attend au cœur de notre humanité en quête de sens et de fraternité.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-2/rosaire-saint-charles-de-foucauld/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

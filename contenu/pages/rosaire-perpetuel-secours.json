@@ -1,0 +1,66 @@
+{
+ "titre": "Notre-Dame du Perpétuel Secours",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/notre-dame-du-perpétuel-secours"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Notre-Dame du Perpétuel Secours",
+   "texte": "Sur l’icône de Notre-Dame du Perpétuel Secours, Jésus se cramponne au pouce de Marie.",
+   "image": "/images/chapelets-29.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-perpetuel-secours",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Sur l’icône de Notre-Dame du Perpétuel Secours, Jésus se cramponne au pouce de Marie. On peut le voir comme la réaction d’un enfant apeuré, qui cherche refuge auprès de sa mère. Mais à s’en tenir à cette seule explication, on passerait à côté du véritable sens, qui est bien plus profond.</p><p>Les mains jointes de Jésus et de Marie nous rappellent que notre Salut est l’œuvre conjuguée de Dieu et des hommes : c’est Dieu qui sauve, mais jamais sans notre consentement et notre collaboration.</p><p>Notre Salut a besoin de notre adhésion, comme la Rédemption a nécessité le « oui » de Marie. Si Dieu fait l’essentiel, il attend de nous que nous complétions, par nos œuvres, la petite part qu’il a laissée à notre libre-arbitre, à notre seule responsabilité. Il fait même de notre piètre participation un élément décisif de notre Salut. Dans ce sens saint Augustin écrit : « Dieu qui t’a créé sans toi, ne te sauvera pas sans toi. » Et, saint Paul renchérit : « ce qui manque aux souffrances de Christ, je l’achève en ma chair, pour son corps, qui est l’Église » (Col 1, 24).</p><p>Marie, Notre-Dame du Perpétuel Secours, venez au secours de notre faiblesse. Accompagnez-nous sur notre chemin vers le Royaume. Faites de nous des collaborateurs zélés de notre Salut et de celui de toutes les âmes.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-perpetuel-secours/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

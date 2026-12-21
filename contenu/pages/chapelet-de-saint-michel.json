@@ -1,0 +1,48 @@
+{
+ "titre": "Chapelet et litanies de saint Michel",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/96-chapelet-de-saint-michel"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Chapelet et litanies de saint Michel",
+   "texte": "À prier avec la paroisse.",
+   "image": "/images/chapelets-5.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Enregistrement",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "chapelet-de-saint-michel",
+   "titre": "",
+   "nombre": 1
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

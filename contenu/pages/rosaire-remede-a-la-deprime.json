@@ -1,0 +1,66 @@
+{
+ "titre": "Le remède à la déprime",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-remède-à-la-déprime"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Le remède à la déprime",
+   "texte": "Nous voilà, une fois de plus, rendus au mois d’octobre, le mois du Rosaire.",
+   "image": "/images/chapelets-36.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-remede-a-la-deprime",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Nous voilà, une fois de plus, rendus au mois d’octobre, le mois du Rosaire. Et, comme chaque année, je réfléchis à ce que je vais bien pouvoir te dire pour t’amener à prendre ton chapelet, à le prier (de préférence à l’église, en commun), pour te donner envie de le dire plus souvent (voire tous les jours) et surtout pour te faire ressentir l’urgence d’y recourir pour toutes les nécessités de l’Eglise.</p><p>Cette année, je n’insisterai pas sur l’éloge qu’en ont fait tous les saints jusqu’aux plus grands. Je n’évoquerai pas le fait qu’il ne s’en trouve pas un seul (en tout cas depuis que le Ciel l’a institué) qui n’ait dit son chapelet assidument, qu’il ne s’en trouve pas un seul qui ne l’ait chaudement recommandé. Tu peux me croire, cher lecteur, j’ai vérifié et même méticuleusement. Dans l’impressionnant catalogue des saints de l’Eglise catholique, j’en ai cherché, ne serait-ce qu’un seul, qui n’ait pas eu l’habitude de prier le chapelet, me disant qu’il me fournira un bon prétexte pour le dire moins souvent. C’était peine perdue ! Il n’y a pas un saint qui n’ait pas dit son chapelet chaque jour. Saint Jean-Paul II, saint Jean XXIII disaient le Rosaire (3 chapelets) en entier chaque jour ! Saint Padre Pio le disait jusqu’à 9 fois par jour ! Oui, tu lis bien : 9 fois par jour ! Sainte Térésa de Calcutta le disait sans relâche et répétait constamment à ses filles de toujours le prier avant d’aller à la rencontre des pauvres.</p><p>Je ne te ferai pas la liste de tous les papes qui l‘ont chaudement recommandé sans oublier de joindre l’exemple à la parole. Je ne te parlerai pas des très nombreuses exhortations, encycliques du pape Léon XIII, le pape du Rosaire, qui lui a consacré le mois d’octobre. Je ne te parlerai pas de l’exemple que tous ces papes nous ont laissé comme Pie XI qui disait aux évêques en visite ad limina chez lui : « dites à vos prêtres de dire le Rosaire chaque jour. La journée du pape n’est pas finie, tant qu’il n’a pas dit son Rosaire. » Non, ne t’inquiète pas, je ne cèderai pas à cette tentation. Je ne voudrais pas te lasser.</p><p>Je ne te ferai pas la liste des 15 promesses faites par la Sainte Vierge elle-même à saint Dominique pour tous ceux qui persévèreront dans la prière du Rosaire. Je sais bien que tu les connais. Je n’évoquerai pas même la disproportion abyssale entre le petit effort de persévérance demandé par cet exercice de piété si simple et les nombreuses grâces de choix qu’il nous obtient.</p><p>Je ne ferai pas la moindre allusion aux nombreux appels de Notre Dame elle-même en bien des lieux d’apparitions dans nos temps modernes pour exhorter à la prière du Rosaire, comme à Lourdes, La Salette, Pontmain, Fatima, Akita... Non, non, rassure-toi, je t’épargnerai tout cela ; promis ! On te l’a déjà tellement dit. Je ne te dirai pas même que si la Reine du Ciel nous demande de prier le chapelet tous les jours, cela devrait être une raison suffisante pour le dire. Non, je n’y pense même pas !</p><p>Et surtout, rassure-toi, je ne te ferai pas la longue liste des intentions (l’Eglise, la famille, le respect de la vie, les vocations sacerdotales et religieuses, la sanctification du clergé, la conversion des pécheurs, les âmes du purgatoire, les chrétiens persécutés, la paix dans le monde, le salut des âmes…) qui réclament ta prière et ne chercherai pas à te convaincre que le Rosaire, cette prière merveilleuse de simplicité, est la plus à même de les porter toutes devant Dieu par l’intercession toute puissante de Marie. Non, rien de rien ! Je ne te fatiguerai pas avec tout ça.</p><p>Cette année, on met de côté tout le déjà-vu et on change d’angle d’attaque. Cette année, je te propose de te faire chaque jour la démonstration que le Rosaire est comme un cocktail de vitamines spirituelles surpuissantes qui combat la déprime ambiante, que le prier (surtout en commun) libère en toi une surdose d’endorphine qui procure le bien-être et te met en joie pour toute la journée, te faisant porter un regard de profonde espérance sur toutes les situations mêmes les plus tragiques.</p><p>Alors, tu te sens prêt à ça ? Oui ? Alors, commençons par dire ensemble cette première dizaine du chapelet en demandant à Marie de nous mettre dans les bonnes dispositions du cœur.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-1/rosaire-remede-a-la-deprime/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

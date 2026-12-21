@@ -1,0 +1,48 @@
+{
+ "titre": "Chapelet pour le Conclave",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/441-chapelet-pour-le-conclave"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Chapelet pour le Conclave",
+   "texte": "À prier avec la paroisse.",
+   "image": "/images/chapelets-56.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Enregistrement",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "chapelet-pour-le-conclave",
+   "titre": "",
+   "nombre": 1
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

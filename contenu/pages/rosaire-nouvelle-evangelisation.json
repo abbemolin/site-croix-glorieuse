@@ -1,0 +1,66 @@
+{
+ "titre": "La nouvelle évangélisation",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-pour-la-nouvelle-évangélisation"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "La nouvelle évangélisation",
+   "texte": "L’Eglise a le devoir d’annoncer toujours et partout l’Evangile de Jésus Christ.",
+   "image": "/images/chapelets-30.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-nouvelle-evangelisation",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>L’Eglise a le devoir d’annoncer toujours et partout l’Evangile de Jésus Christ. Premier et suprême évangélisateur, le jour de son ascension au Père, il donna ce commandement aux disciples : « Allez donc ! De toutes les nations faites des disciples, baptisez-les au nom du Père, et du Fils, et du Saint-Esprit ; et apprenez-leur à garder tous les commandements que je vous ai donnés » (Mt 28, 19-20).</p><p>Fidèle à ce commandement, l’Eglise, peuple que Dieu a acquis afin qu’il proclame ses œuvres admirables (cf. 1 P 2, 9), depuis le jour de la Pentecôte où elle a reçu en don l’Esprit Saint (cf. Ac 2, 14), ne s’est jamais lassée de faire connaître au monde entier la beauté de l’Evangile, en annonçant Jésus Christ, vrai Dieu et vrai homme, le même « hier, aujourd’hui et pour toujours » (He 13, 8), qui, à travers sa mort et sa résurrection, a réalisé le salut, accomplissant l’antique promesse. C’est pourquoi, la mission évangélisatrice, continuation de l’œuvre voulue par le Seigneur Jésus, est pour l’Eglise nécessaire et irremplaçable, expression de sa nature même.</p><p>Cette mission a revêtu dans l’histoire des formes et des modalités toujours nouvelles, selon les lieux, les situations et les moments historiques. A notre époque, l’une de ses caractéristiques particulières a été de se mesurer au phénomène du détachement de la foi, qui s’est manifesté progressivement au sein de sociétés et de cultures qui, depuis des siècles, apparaissaient imprégnées de l’Evangile.</p><p>Les transformations sociales auxquelles nous avons assisté au cours des dernières décennies, ont des causes complexes, dont les racines remontent loin dans le temps et qui ont profondément modifié la perception de notre monde. Il suffit de penser aux progrès gigantesques de la science et de la technique, à l’accroissement des possibilités de vie et des espaces de liberté individuelle, aux profonds changements dans le domaine économique, au processus de mélange d’ethnies et de cultures provoqué par les phénomènes de migrations de masse, à l’interdépendance croissante entre les peuples. Tout cela n’a pas été sans conséquences également pour la dimension religieuse de la vie de l’homme. Et si, d’un côté, l’humanité a tiré des bénéfices incomparables de ces transformations et l’Eglise a reçu des encouragements supplémentaires pour rendre raison de l’espérance qu’elle porte (cf. 1 P 3, 15), de l’autre, est apparue une perte préoccupante du sens du sacré, arrivant jusqu’à remettre en question les fondements qui apparaissent indiscutables, comme la foi dans un Dieu Créateur et providentiel, la révélation de Jésus Christ unique sauveur, et la compréhension commune des expériences fondamentales de l’homme comme la naissance, la mort, la vie au sein d’une famille, la référence à une loi morale naturelle.</p><p>La lettre apostolique UBICUMQUE ET SEMPER</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-1/rosaire-nouvelle-evangelisation/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

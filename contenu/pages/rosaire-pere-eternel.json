@@ -1,0 +1,66 @@
+{
+ "titre": "Rosaire en l’honneur du Père éternel",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/379-le-pere-eternel"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Rosaire en l’honneur du Père éternel",
+   "texte": "Dès les origines, Dieu vit en Adam et Eve des collaborateurs.",
+   "image": "/images/chapelets-13.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-pere-eternel",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Dès les origines, Dieu vit en Adam et Eve des collaborateurs. Il les investit de sa confiance et leur donna pouvoir sur tout le créé. Dans la Genèse, nous lisons : « Dieu les bénit et leur dit : « Soyez féconds et multipliez-vous, remplissez la terre et soumettez-la. Soyez les maîtres des poissons de la mer, des oiseaux du ciel, et de tous les animaux qui vont et viennent sur la terre » (Genèse 1, 28).</p><p>Dans son amour, il les laissa libres sur les moyens pour soumettre la terre ne leur fixant qu’une seule restriction : ne pas manger de fruits de l’arbre de la connaissance du bien et du mal, et cela pour leur propre bien.</p><p>Le Père aurait pu ne jamais planter l’arbre de vie dans le jardin d’Eden afin de les préserver de la tentation mais il choisit de les mettre en situation de responsabilité ; ils doivent choisir d’obéir en toute confiance à leur Créateur par amour pour lui et pour leur sauvegarde.</p><p>Cette pensée est illustrée par le Père qui tend son doigt vers Adam sur le plafond de la chapelle Sixtine peint par Michel-Ange. Le doigt d’Adam est hésitant contrairement à celui du Père éternel. Pourtant, il doit le saisir s’il veut vivre.</p><p>L’homme est le couronnement de la Création. Il a été créé le sixième jour, une fois que tout était prêt pour le recevoir ; il est pourvu d’un esprit, d’une âme, d’une volonté afin de choisir en toutes circonstances d’accomplir la volonté du Père.</p><p>Jésus, le nouvel Adam, venu en ce monde pour faire la volonté du Père, et Marie qui se présente à toutes les générations comme l’humble servante du Seigneur, illustrent ce que doivent être l’homme et la femme dans la pensée du Père.</p><p>Par les mérites de Jésus, notre seul Médiateur auprès de lui, et l’intercession de Marie, son humble servante, demandons au Père la grâce de mettre toute notre joie à le servir.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-1/rosaire-pere-eternel/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

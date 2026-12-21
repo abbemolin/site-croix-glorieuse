@@ -1,0 +1,66 @@
+{
+ "titre": "Notre-Dame de Strasbourg",
+ "rubrique": "prier",
+ "description": "Enregistré avec les abbés Montfort Gillet, Florent Molin et Christophe Ribas et le groupe du rosaire de la paroisse Saint-Louis-en-ville. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/notre-dame-de-strasbourg"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Notre-Dame de Strasbourg",
+   "texte": "Enregistré avec les abbés Montfort Gillet, Florent Molin et Christophe Ribas et le groupe du rosaire de la paroisse Saint-Louis-en-ville.",
+   "image": "/images/chapelets-21.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-notre-dame-de-strasbourg",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Marie, Notre Dame de Strasbourg, en Mère aimante, vous nous accueillez dans la maison du Seigneur, pour y entendre sa parole et la méditer, comme vous, dans nos cœurs. Apprenez-nous à nous ouvrir à l’Évangile, à en gouter les enseignements et à les vivre au quotidien.</p><p>Marie, Notre Dame de Strasbourg, trône de la sagesse, vos genoux sont le premier autel de Jésus, votre Cœur Immaculé son premier ciboire, votre sein son premier tabernacle, vos bras son premier ostensoir. Magnificat vivant, vous révélez Jésus par toute votre personne et proclamez sa miséricorde d’âge en âge. Faites de nous des chrétiens joyeux, qui annoncent Jésus par toute leur vie et brûlent du désir de le porter au monde.</p><p>Marie, Notre Dame de Strasbourg, en Reine au service du Royaume, vous nous attirez à vous pour nous rapprocher de Jésus, le seul Sauveur des hommes. Apprenez-nous à nous en remettre à vous en toute confiance, pour ouvrir nos cœurs à la surabondance de ses dons.</p><p>Marie, Notre Dame de Strasbourg, votre splendeur nous laisse entrevoir le projet de Dieu sur chacun de nous. Inspirez-nous un grand désir du Ciel, où Jésus nous a préparé une place auprès de vous. Apprenez-nous à nous ouvrir à l’action de l’Esprit-Saint, pour que nous soit donné de persévérer dans le bien jusqu’au bout du chemin, malgré les difficultés inhérentes à la vie chrétienne.</p><p>Marie, Notre Dame de Strasbourg, Reine du très saint Rosaire, donnez-nous de vous réjouir chaque jour par le chapelet, cette prière que vous aimez tant et dont l’histoire nous a tant de fois démontré la valeur et la puissance. Aidez-nous à établir dans nos sociétés en souffrance, la civilisation de l’amour, que nous appelons de tous nos vœux.</p><p>Marie, Notre Dame de Strasbourg, temple vivant de la Très Sainte Trinité, avec vous et par Jésus, nous rendons toute gloire au Père dans la communion de l’Esprit-Saint, maintenant, toujours et dans les siècles des siècles. Amen.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-2/rosaire-notre-dame-de-strasbourg/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

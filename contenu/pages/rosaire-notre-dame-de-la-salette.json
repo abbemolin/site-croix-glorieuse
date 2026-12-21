@@ -1,0 +1,66 @@
+{
+ "titre": "Notre-Dame de La Salette",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-notre-dame-de-la-salette"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Notre-Dame de La Salette",
+   "texte": "Message de Marie à La Salette",
+   "image": "/images/chapelets-24.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-notre-dame-de-la-salette",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Message de Marie à La Salette</p><p>\"Avancez, mes enfants, n’ayez pas peur, je suis ici pour vous conter une grande nouvelle.</p><p>Si mon peuple ne veut pas se soumettre, je suis forcée de laisser aller le bras de mon Fils. Il est si fort et si pesant que je ne puis plus le maintenir. Depuis le temps que je souffre pour vous autres ! Si je veux que mon Fils ne vous abandonne pas, je suis chargée de le prier sans cesse. Pour vous autres, vous n’en faites pas cas ! Vous aurez beau prier, beau faire, jamais vous ne pourrez récompenser la peine que j’ai prise pour vous autres.</p><p>Je vous ai donné six jours pour travailler, je me suis réservé le septième et on ne veut pas me l’accorder. C’est ça qui appesantit tant le bras de mon Fils.</p><p>Et aussi, ceux qui mènent les charrettes ne savent pas jurer sans mettre le nom de mon Fils au milieu. Ce sont les deux choses qui appesantissent tant le bras de mon Fils.</p><p>Si la récolte se gâte, ce n’est rien qu’à cause de vous autres. Je vous l’avais fait voir l’an dernier par les pommes de terre, vous n’en avez pas fait cas. C’est au contraire : quand vous en trouviez des pommes de terre gâtées, vous juriez, vous mettiez le nom de mon Fils au milieu. Elles vont continuer, et cette année, pour la Noël, il n’y en aura plus.</p><p>(Jusqu’ici la Belle Dame a parlé en français. Elle prévient une question de Mélanie et termine son discours en patois)</p><p>Vous ne comprenez pas, mes enfants ! Je vais vous le dire autrement. Si la recolta se gasta...</p><p>Si vous avez du blé, il ne faut pas le semer. Tout ce que vous sèmerez, les bêtes le mangeront et ce qui viendra tombera tout en poussière quand on le battra. Il viendra une grande famine.</p><p>Avant que la famine vienne, les petits enfants au-dessous de 7 ans prendront un tremblement et mourront entre les mains des personnes qui les tiendront.</p><p>Les autres feront pénitence par la famine. Les noix deviendront vides, les raisins pourriront.</p><p>(A ce moment Mélanie voit que la Belle Dame dit quelques mots à Maximin, mais elle n’entend pas. Puis c’est au tour de Maximin de comprendre qu’elle dit quelques mots à Mélanie qu’il n’entend pas non plus. Puis elle poursuit.)</p><p>S’ils se convertissent, les pierres et les rochers deviendront des monceaux de blé et les pommes de terre seront ensemencées par les terres.</p><p>Faites-vous bien votre prière, mes enfants ?</p><p>Pas guère, Madame.</p><p>Ah ! Mes enfants, il faut bien la faire, soir et matin, ne diriez-vous seulement qu’un \"Notre Père\" et un \"Je vous salue\". Et quand vous pourrez mieux faire, dites-en davantage.</p><p>L’été, il ne va que quelques femmes un peu âgées à la Messe. Les autres travaillent le dimanche tout l’été, et l’hiver, quand ils ne savent que faire, ils ne vont à la Messe que pour se moquer de la religion.</p><p>Le Carême, ils vont à la boucherie, comme les chiens.</p><p>N’avez-vous point vu de blé gâté, mes enfants ?</p><p>Non Madame !</p><p>Mais vous, Maximin, mon enfant, vous devez bien en avoir vu une fois, au Coin, avec votre père. Le maître du champ dit à votre père de venir voir son blé gâté. Vous y êtes allés. Votre père prit deux ou trois épis dans sa main, les froissa et ils tombèrent tous en poussière. En vous en retournant, quand vous n’étiez plus qu’à une demi-heure de Corps, votre père vous donna un morceau de pain en vous disant : \"Tiens, mon petit, mange encore du pain cette année, car je ne sais pas qui va en manger l’an qui vient si le blé continue comme ça\".</p><p>Ah ! Oui, Madame. Je m’en rappelle à présent. Je ne m’en rappelais pas tout à l’heure.</p><p>Eh bien, mes enfants, vous le ferez passer à tout mon peuple !</p><p>Allons, mes enfants, faites-le bien passer à tout mon peuple !\"</p><p>Pour découvrir ND de la Salette</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-notre-dame-de-la-salette/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "titre": "Notre-Dame de Pontmain",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-notre-dame-de-pontmain"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Notre-Dame de Pontmain",
+   "texte": "Il y a beaucoup de neige à Pontmain, un village de Mayenne d’une centaine de familles, en ce 17 janvier 1871 et il fait un froid glacial.",
+   "image": "/images/chapelets-27.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-notre-dame-de-pontmain",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Il y a beaucoup de neige à Pontmain, un village de Mayenne d’une centaine de familles, en ce 17 janvier 1871 et il fait un froid glacial. Vers midi et demi, la terre a tremblé, ce qui a fortement impressionné les habitants. Nous sommes en pleine guerre franco-prussienne. Depuis le 23 septembre dernier, 38 jeunes de la paroisse sont partis à la guerre. On est sans nouvelles de leur part. Les habitants vivent dans l’angoisse et la peur. Et puis il y a cette épidémie de typhoïde et de variole, qui commence à reprendre.</p><p>Malgré tout, on prie avec ferveur. Dans chaque famille, on dit chaque jour le chapelet depuis l’arrivée du curé, l’abbé Michel Guérin, le 24 novembre 1836.</p><p>En ce soir, du 17 janvier 1871, deux enfants, Eugène et Joseph Barbedette, aident leur père, dans la grange, à piler les ajoncs pour la nourriture de la jument. La nuit est tombée. Il est environ 17 h 30. Jeannette Détais, une vieille femme, vient donner quelques nouvelles qu’elle a pu glaner un peu plus loin, près des fuyards de l’armée de la Loire en déroute. Eugène profite de l’arrêt du travail pour sortir à la porte voir le temps. Et voilà que tout à coup, en plein ciel, au-dessus de la maison d’en face, il voit une Belle Dame qui tend les bras comme dans un geste d’accueil et qui lui sourit. Elle est vêtue d’une robe bleue semée d’étoiles d’or (comme la voûte de l’église peinte ainsi en 1860). Sur la tête, elle a un voile noir surmonté d’une couronne d’or avec un liseré rouge au milieu. Aux pieds, elle porte des chaussons bleus avec une boucle d’or. Elle est au milieu d’un triangle formé de trois grosses étoiles. L’enfant sourit à la Belle Dame. Ce sourire sera le seul dialogue car, de toute l’apparition, la Belle Dame ne dira pas un seul mot.</p><p>Le jeune frère, Joseph, venu à la porte, voit lui aussi la Belle Dame tandis que les grandes personnes ne voient rien hormis les trois étoiles.</p><p>Victoire, leur mère, ne voit rien non plus, bien qu’elle soit retournée à la maison chercher ses lunettes. Elle se rend à l’école demander à sœur Vitaline de venir devant la grange. Ne voyant que les étoiles, la sœur retourne à l’école et en revient avec une autre sœur, Marie-Edouard, et trois petites pensionnaires. A leur arrivée, les deux plus jeunes, Françoise Richer et Jeanne-Marie Lebossé s’écrient : « Oh ! La belle Dame ! Qu’elle est belle ! » et la décrivent à leur tour. Sœur Marie-Edouard s’en va prévenir le curé tandis que sœur Vitaline commence à prier avec les gens qui accourent de plus en plus nombreux.</p><p>« Monsieur le curé, dit sœur Marie-Edouard depuis la porte du presbytère, venez vite chez les Barbedette, il y a un prodige : les enfants voient la Sainte Vierge ! » Et le curé, saisi par la surprise, répond : « Un prodige ! La Sainte Vierge ! La Sainte Vierge ! Mais, ma sœur, vous me faites peur ! » La vieille servante, Jeannette Pottier, intervient : « Faut aller voir, Monsieur le curé ! » et elle allume la lanterne pour sortir dans la nuit.</p><p>Lorsqu’il arrive au milieu de ses paroissiens, les enfants, que l’on avait séparés pour éviter qu’ils puissent communiquer entre eux, s’écrient : « Voilà quelque chose qui se fait ! » et ils décrivent un grand ovale bleu qui est venu entourer la Belle Dame. A l’intérieur, quatre bobèches sont fixées portant quatre bougies éteintes. Ces bougies rappellent celles que l’abbé Guérin allume sur l’autel de la Sainte Vierge depuis le 8 décembre 1854 à tous les offices de la paroisse. En même temps apparaît une petite croix rouge sur la robe, à l’endroit du cœur.</p><p>Et puis voilà que l’attention se relâche. On commence à parler, à discuter et la Belle Dame devient triste : « V’là qu’elle tombe en humilité » dit Eugène. « Prions » ajoute le curé. Sœur Marie-Edouard commence le chapelet. Aussitôt, la Dame sourit à nouveau. Tout au long du chapelet, au rythme des Ave Maria, la Belle Dame grandit lentement. L’ovale grandit dans les mêmes proportions et les étoiles se multiplient sur sa robe et autour d’elle.</p><p>« C’est comme une fourmilière, ça se tape sur sa robe, disent les enfants. Oh ! Qu’elle est belle ! » Après le chapelet, on chante le Magnificat. Au début du chant, les enfants s’écrient : « voilà encore quelque chose qui se fait ». Une grande banderole vient se dérouler entre le bas de l’ovale et le toit de la maison. Des lettres commencent alors à s’écrire, en majuscule, couleur d’or. « C’est un M » - « Un A » - « un I » - « un S ». Le mot MAIS qui va rester tout seul jusqu’au moment où arrive Joseph Babin, un charretier, qui revient d’Ernée, à 20 km de là, et qui lance à la foule : « Vous pouvez bien prier, les Prussiens sont à Laval. » Le mot PRIEZ vient s’écrire alors après MAIS. Le message continue de s’écrire lettres après lettres. A la fin des litanies que l’on chante après le Magnificat, les enfants peuvent lire une première ligne se terminant par un gros point :</p><h4>Mais priez mes enfants, dieu vous exaucera en peu de temps•</h4><p>Au début de l’Inviolata qui va suivre, des lettres commencent une seconde ligne : MON. Au moment où l’on chante « O Mater alma Christi carissima », le mot FILS vient s’écrire à la suite. « MON FILS » lisent les enfants. Alors c’est un cri de joie général : « C’est Elle ! C’est bien Elle ! C’est la Sainte Vierge ! » Jusque-là, on pensait que ce pouvait être Elle. Mais maintenant, on en est sûr. C’est bien écrit : MON FILS. Pendant que l’on termine l’Inviolata et que l’on chante le Salve Regina, le message continue et se termine</p><h4>Mon fils se laisse toucher</h4><p>Il n’y a pas de point final mais cette deuxième ligne est soulignée par un gros trait d’or comme les lettres.</p><p>« Chantons notre cantique à Marie » dit alors l’abbé Guerin et les paroles s’élèvent joyeuses vers le ciel, alors que, dimanche dernier, on l’avait chanté la gorge serrée : « Mère de l’Espérance dont le nom est si doux Protégez notre France. Priez, priez pour nous. »</p><p>Au début, la Vierge lève les mains à hauteur de ses épaules et agite les doigts au rythme du cantique. Puis un rouleau « couleur du temps » passe et efface la banderole et le message.</p><p>Suit un autre cantique « Mon doux Jésus » avec le refrain « Parce Domine, parce populo tuo. » Les enfants, joyeux jusque-là, deviennent subitement tout tristes. C’est que la Vierge, elle aussi, est devenue toute triste. Elle ne pleure pas mais un frémissement au coin des lèvres marque l’intensité de sa douleur. « Jamais on n’a vu une pareille tristesse sur un visage humain » disent les enfants.</p><p>C’est alors qu’une croix d’un rouge vif apparaît devant la Vierge. Sur la croix, Jésus, d’un rouge plus foncé. Au sommet de la croix, sur une traverse blanche, est écrit : JESUS CHRIST. La Vierge prend la croix à deux mains et la présente aux enfants pendant qu’une petite étoile vient allumer les quatre bougies de l’ovale avant d’aller se placer au-dessus de la tête de la Vierge. La foule prie en silence et beaucoup pleurent.</p><p>Puis sœur Marie-Edouard chante l’Ave Maris Stella. Le crucifix rouge disparait et la Vierge reprend l’attitude du début. Le sourire « un sourire plus grave » revient sur ses lèvres et une petite croix blanche apparaît sur chacune de ses épaules. Il est 20 h 30.</p><p>« Mes chers amis, l’abbé Guerin, nous allons faire tous ensemble la prière du soir. » Tout le monde se met à genoux, là où il est, qui dans la neige, qui dans la grange pour ceux qui ont voulu s’abriter du froid glacial. Jeannette Pottier, la vieille servante, commence la prière : « Mettons-nous en présence de Dieu et adorons-le. » Au moment de l’examen de conscience, les enfants signalent la présence d’un voile blanc qui vient d’apparaître aux pieds de la Vierge et qui monte lentement en la cachant à leurs yeux. Le voile arrive à hauteur de la couronne, s’arrête un instant et, brusquement, tout disparaît : le voile, la couronne, l’ovale, les bougies et les trois étoiles.</p><p>« Voyez-vous encore ? » demande l’abbé Guerin. « Non, M. le curé, tout a disparu, c’est tout fini ! » Il est près de 21 h. Chacun rentre chez soi, le cœur en paix. Toute crainte, toute peur s’en est allée.</p><p>Pendant ce temps les Prussiens avancent sur Laval, ils voient une grande Dame au milieu de leur route qui leur fait signe de partir, et ils sentent une force qui les empêche d’avancer, alors ils rebroussent chemin. Sans aucun soldat en face d’eux, par la prière, ils sont repartis. Alors, voyant cela, les habitants demandent, après ce signe, que tous les soldats du village reviennent sains et saufs de la guerre. C’est ce qui se produit.</p><p>Le 2 février 1872, après l’enquête et le procès canonique, Mgr Wicart, évêque de Laval publie un mandement dans lequel il déclare : « Nous jugeons que l’Immaculée Vierge Marie, Mère de Dieu, a véritablement apparu le 17 janvier 1871 à Eugène Barbedette, Joseph Barbedette, Françoise Richer et Jeanne-Marie Lebossé dans le hameau de Pontmain. »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-1/rosaire-notre-dame-de-pontmain/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

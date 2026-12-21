@@ -1,0 +1,48 @@
+{
+ "titre": "Rosaire avec Mgr Vincent Dollmann",
+ "rubrique": "prier",
+ "description": "Archevêque de Cambrai. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/83-rosaire-dollmann"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Rosaire avec Mgr Vincent Dollmann",
+   "texte": "Archevêque de Cambrai.",
+   "image": "/images/chapelets-49.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-mgr-dollmann",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

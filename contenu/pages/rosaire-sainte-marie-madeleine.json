@@ -1,0 +1,66 @@
+{
+ "titre": "Sainte Marie-Madeleine",
+ "rubrique": "prier",
+ "description": "Enregistré avec l’abbé Nicolas Tousch et le groupe du chapelet de la paroisse Sainte-Madeleine. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-en-lhonneur-de-saint-marie-madeleine"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Sainte Marie-Madeleine",
+   "texte": "Enregistré avec l’abbé Nicolas Tousch et le groupe du chapelet de la paroisse Sainte-Madeleine.",
+   "image": "/images/chapelets-33.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-sainte-marie-madeleine",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<h4>Apôtre des Apôtres</h4><p>L’histoire de Marie Madeleine est comme l’illustration de la parabole de l’Enfant prodigue ou de la brebis perdue.</p><p>Sa rencontre avec Jésus bouleverse toute son existence. Elle quitte tout pour le suivre et consacre toute sa vie à le servir. Comme la fiancée du cantique des cantiques, « elle a trouvé celui que son cœur aime, l’a saisi et ne l’a plus lâché. » Elle est l’une des rares personnes, avec Marie, la Mère de Jésus, à suivre Jésus jusqu’au pied de la croix, jusqu’au tombeau. Elle sera la première à l’y chercher après sa mort, la première à le voir ressuscité, la première à recevoir ses paroles. Et le premier mot de Jésus ressuscité sera justement son nom : « Marie. »</p><p>En Marie-Madeleine, nous voyons s’accomplir les paroles d’Isaïe : « Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige ; s’ils sont rouges comme la pourpre, ils deviendront comme la laine » (Isaïe 1, 18). En effet, elle nous montre qu’une résurrection à une vraie vie d’enfant de Dieu est possible pour tous, y compris les plus grand pécheurs, du moment qu’ils se tournent vers le Sauveur, accueillent son pardon et renoncent à pécher. En elle, plus qu’en tout autre personnage de l’évangile, brille la lumière de la résurrection.</p><p>Aux uns, Marie-Madeleine montre que le salut est possible pour tous, y compris les plus grands pécheurs car personne, plus qu’elle, n’en était éloigné avant sa conversion. Aux autres, elle rappelle la recommandation de Jésus « soyez parfaits comme votre Père qui est dans les cieux, est parfait. »</p><p>Elle nous montre que le bonheur n’est pas un concept mais une personne, Jésus, « la voie, la vérité, la vie. » Il est le seul à pouvoir combler un cœur humain et le seul qui vaille qu’on abandonne tout pour le suivre.</p><p>Que l’évocation de son exemple, si lumineux, nous aide à cheminer d’un pas ferme et décidé vers la lumière du Christ ressuscité.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-sainte-marie-madeleine/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

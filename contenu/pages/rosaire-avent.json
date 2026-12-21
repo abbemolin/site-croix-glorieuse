@@ -1,0 +1,66 @@
+{
+ "titre": "L’Avent",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/lavent"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "L’Avent",
+   "texte": "Les vingt mystères du Rosaire, à prier avec la paroisse.",
+   "image": "/images/chapelets-41.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-avent",
+   "titre": "",
+   "nombre": 4
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<h4>Les grandes antiennes O</h4><h4>17 décembre</h4><p>O Sapientia, quae ex ore Altissimi prodisti, attingens a fine usque ad finem, fortiter suaviter disponensque omnia : veni ad docendum nos viam prudentiae.</p><p>O Sagesse, de la bouche du Très-Haut, toi qui régis l’univers avec force et douceur, enseigne-nous le chemin de vérité : Viens, Seigneur, nous enseigner le chemin de la prudence !</p><h4>18 décembre</h4><p>O Adonai et dux domus Israel, qui Moysi in igne flammae rubi apparuisti, et ei in Sina legem dedisti : veni ad redimendum nos in bracchio extento.</p><p>O Adonai, chef de ton peuple Israël, tu te révèles à Moïse dans le buisson ardent et tu lui donnes la Loi sur la montagne : Viens, Seigneur, nous délivrer par la vigueur de ton bras.</p><h4>19 décembre</h4><p>O Radix Jesse, qui stas in signum populorum, super quem continebunt reges os suum, quem gentes deprecabuntur : veni ad liberandum nos, jam noli tardare.</p><p>O Rameau de Jessé, étendard dressé à la face des nations, les rois sont muets devant toi tandis que les peuples t’appellent : Viens, Seigneur, délivre-nous, ne tarde plus.</p><h4>20 décembre</h4><p>O Clavis David, et sceptrum domus Israël ; qui aperis et nemo claudit ; claudis et nemo aperit : veni et educ vinctum de domo carceris, sedentem in tenebris et umbra mortis.</p><p>O Clé de David, ô Sceptre d’Israël, tu ouvres et nul ne fermera, tu fermes et nul n’ouvrira : Viens, Seigneur, et arrache les captifs établis dans les ténèbres et la nuit de la mort.</p><h4>21 décembre</h4><p>O Oriens, splendor lucis aeternae, et sol iusticiae : veni, et illumina sedentes in tenebris et umbra mortis.</p><p>O Orient, splendeur de la lumière éternelle et soleil de justice : Viens, Seigneur, illuminer ceux qui habitent les ténèbres et l’ombre de la mort</p><h4>22 décembre</h4><p>O Rex gentium, et desideratus earum, lapisque angularis, qui facis utraque unum : veni, et salva hominem, quem de limo formasti.</p><p>O Roi de l’univers, ô Désiré des nations, pierre angulaire qui joint ensemble l’un et l’autre mur : Force de l’homme pétri de limon, viens, Seigneur, viens nous sauver.</p><h4>23 décembre</h4><p>O Emmanuel, Rex et legifer noster, expectatio gentium, et Salvator earum : veni ad salvandum nos, Domine, Deus noster.</p><p>O Emmanuel, notre Législateur et notre Roi, espérance et salut des nations : Viens nous sauver, Seigneur, notre Dieu.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-avent/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

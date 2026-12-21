@@ -1,0 +1,66 @@
+{
+ "titre": "Marie, Mère, modèle et figure de l’Église",
+ "rubrique": "prier",
+ "description": "Pour le diocèse de Strasbourg. Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/newpage48102f0b"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Marie, Mère, modèle et figure de l’Église",
+   "texte": "Pour le diocèse de Strasbourg.",
+   "image": "/images/chapelets-15.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-marie-figure-de-l-eglise",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<h4>Mère, modèle et figure de l’Eglise</h4><h4>pour le diocèse de Strasbourg</h4><p>Marie et l’Église de Jésus sont si intimement liées qu’on peut dire que celui qui aime Marie, aime l’Église et qui aime l’Église, aime Marie. Comme le dit le pape Benoit XVI dans son homélie pour le 40ème anniversaire de la clôture du concile Vatican II : « Marie est tellement liée au grand mystère de l’Église, qu’elle et l’Église sont inséparables, tout comme sont inséparables le Christ et elle. »</p><p>Marie est la Mère, la figure et le modèle de l’Église, car de son sein, sont issus tous les chrétiens. Comme Jésus est né de Marie, chaque chrétien accueille la vie divine en lui par les eaux du baptême.</p><p>Jésus est la tête de l’Église nous dit saint Paul (Col 1, 18). En portant Jésus dans son sein pendant neuf mois, c’est toute l’Église, corps du Christ, que Marie a nourri et formé dans ses entrailles.</p><p>Marie est la Mère, la figure et le modèle de l’Église car, comme elle a nourri Jésus de son lait, l’Église fait grandir la vie divine dans nos âmes par les sacrements et la méditation de la Parole de Dieu. Comme Marie a éduqué Jésus à devenir le Rédempteur, l’Église nous éduque à la sainteté, qui nous rend digne des promesses de Jésus-Christ.</p><p>Marie est la Mère, la figure et le modèle de l’Église parce qu’en elle chaque chrétien voit comment accueillir et accomplir sa vocation, comment correspondre à la sainteté personnelle à laquelle il est appelé.</p><p>Marie, notre Mère, notre exemple, notre sœur dans la foi, aidez-nous à devenir de dignes enfants de Dieu et de l’Église</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-2/rosaire-marie-figure-de-l-eglise/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

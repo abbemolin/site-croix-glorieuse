@@ -1,0 +1,50 @@
+{
+ "titre": "Pour apprendre à bien communier",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/pour-bien-communier"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Pour apprendre à bien communier",
+   "texte": "Sainte Marie, Mère de Dieu, gardez-moi un cœur d’enfant, pur et transparent comme une source.",
+   "image": "/images/chapelets-50.webp",
+   "boutons": [
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Sainte Marie, Mère de Dieu, gardez-moi un cœur d’enfant, pur et transparent comme une source.</p><p>Obtenez-moi un cœur simple qui ne savoure pas les tristesses. Un cœur magnifique à se donner, tendre à la compassion.</p><p>Un cœur fidèle et généreux, qui n’oublie aucun bien et ne tienne rancune d’aucun mal.</p><p>Faites-moi un cœur doux et humble, aimant sans demander de retour, joyeux de s’effacer dans un autre cœur devant votre divin Fils.</p><p>Un cœur grand et indomptable qu’aucune ingratitude ne ferme, qu’aucune indifférence ne lasse. Un cœur tourmenté de la gloire de Jésus Christ, blessé de son amour et dont la plaie ne guérisse qu’au ciel.</p><p>Amen.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-pour-bien-communier/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

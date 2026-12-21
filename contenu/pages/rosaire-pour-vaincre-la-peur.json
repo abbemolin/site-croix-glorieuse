@@ -1,0 +1,66 @@
+{
+ "titre": "Un Lépante pour vaincre la peur",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/lépante-pour-vaincre-la-peur"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Un Lépante pour vaincre la peur",
+   "texte": "Une fois de plus, nous voilà rendus au mois d’octobre, le mois du rosaire qui, cette année, se déploiera dans un contexte d’épidémie de la Covid 19.",
+   "image": "/images/chapelets-31.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-pour-vaincre-la-peur",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Une fois de plus, nous voilà rendus au mois d’octobre, le mois du rosaire qui, cette année, se déploiera dans un contexte d’épidémie de la Covid 19. On parle tant de geste barrières (qu’il nous faut mettre en œuvre !), de risques de re-confinement, qu’on crée un climat anxiogène où l’on se demande si la peur de la contamination n’est pas plus dangereuse que la contamination elle-même.</p><p>Le mois d’octobre tombe donc à pic puisqu’il met sous nos yeux les victoires remportées par le rosaire. Il y a Lépante, bien-sûr, la bataille du 7 octobre 1571, qui sauva la chrétienté. Mais ce n’est que l’une d’entre elles. Il y en a tant d’autres. Pensons aux plus de 36 000 ex-voto de la basilique Notre-Dame des Victoires à Paris ou de tous les autres sanctuaires mariaux. Souvenons-nous aussi des grâces obtenues par la récitation fidèle et persévérante du chapelet, dont nous pouvons témoigner nous-mêmes pour en avoir été les heureux bénéficiaires.</p><p>Demandons à Notre Dame du Rosaire, qui est aussi Notre Dame des Victoires, en cette année marquée par la pandémie de Covid 19, la grâce d’être préservés de la maladie. Plus encore, demandons la fin de la pandémie car il est en son pouvoir de nous l’accorder. Prions, enfin, pour ne pas nous laisser gangréner par la peur de la maladie, car la peur, outre qu’elle n’honore pas Dieu, nous replit sur nous-mêmes, étouffe en nous la foi, l’espérance, la charité.</p><p>Souvenons-nous des paroles de sœur Lucie, l’une des trois voyantes de Fatima : « La Très Sainte Vierge, en ces derniers temps que nous vivons, a donné une efficacité nouvelle à la récitation du Rosaire. De telle façon qu’il n’y a aucun problème, si difficile soit-il, temporel ou surtout spirituel, se référant à la vie personnelle de chacun de nous, de nos familles, des familles du monde ou des communautés religieuses, ou bien à la vie des peuples et des nations. Il n’y a aucun problème, dis-je, si difficile soit-il, que nous ne puissions résoudre par la prière du saint Rosaire. Avec le saint Rosaire nous nous sauverons, nous nous sanctifierons, nous consolerons Notre-Seigneur et obtiendrons le salut de beaucoup d’âmes » (entretien avec le père Fuentes, 26 décembre 1957).</p><p>Lançons un Lépante pour vaincre la peur ! Les grâces que nous sollicitons sont déjà prêtes au Ciel et n’attendent que notre prière pour être distribuées. Souvenons du message de Marie à Pontmain « Mais priez mes enfants. Dieu vous exaucera sous peur. Mon Fils se laisse toucher. » (17 janvier 1871).</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-3/rosaire-pour-vaincre-la-peur/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

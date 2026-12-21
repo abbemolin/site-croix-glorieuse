@@ -1,0 +1,66 @@
+{
+ "titre": "La miséricorde infinie du Seigneur",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-pour-la-miséricorde-divine"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "La miséricorde infinie du Seigneur",
+   "texte": "Les vingt mystères du Rosaire et les mystères de la Confiance.",
+   "image": "/images/chapelets-38.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-misericorde",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>L’Incarnation, c’est le mystère de l’abaissement de Dieu, du Créateur qui rejoint sa créature dans sa misère de pauvre pécheur car elle-même ne peut pas se hisser jusqu’à Lui.</p><p>En méditant sur la distance qui nous sépare de Dieu et qu’il a pris sur lui de parcourir pour nous rejoindre, nous parvenons à nous faire une idée de toute l’ampleur de sa miséricorde.</p><p>Marie, notre Mère, aidez-nous à accueillir la miséricorde infinie du Seigneur et à la glorifier par toute notre vie.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-2/rosaire-misericorde/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}

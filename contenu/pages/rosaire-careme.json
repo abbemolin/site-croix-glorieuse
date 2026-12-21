@@ -1,0 +1,66 @@
+{
+ "titre": "Le Carême",
+ "rubrique": "prier",
+ "description": "Un rosaire à écouter et à méditer avec la paroisse La Croix glorieuse.",
+ "ancien": [
+  "/rosaire-pour-le-carême"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Prier · Rosaire",
+   "titre": "Le Carême",
+   "texte": "Au tout début de 1858, le curé de Lourdes, l’abbé Peyramale, cherche un prédicateur pour le carême.",
+   "image": "/images/chapelets-37.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire les méditations",
+     "lien": "#mediter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mystère après mystère",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "rosaire-careme",
+   "titre": "",
+   "nombre": 5
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour la prière",
+   "texte": "Méditer",
+   "ancre": "mediter"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Au tout début de 1858, le curé de Lourdes, l’abbé Peyramale, cherche un prédicateur pour le carême. Il se dit que ses paroissiens ont besoin d’être réveillés dans leur foi et qu’il serait bon de recourir à un confrère.</p><p>Il en sollicite plusieurs mais l’un après l’autre, ils déclinent. Dans son désarroi, il s’adresse à la Mère de Dieu. Elle exaucera sa prière au-delà de toute espérance et d’une manière aussi extraordinaire qu’inattendue : elle viendra en personne prêcher le carême.</p><p>La première apparition a lieu le 11 février, le jeudi avant le mercredi des cendres. Lors des premières rencontres, aucun dialogue, uniquement la prière du chapelet. Le carême est une période bénie à laquelle il convient de se préparer dans le silence et la prière, notamment du chapelet.</p><p>Marie ne commence à parler que le lendemain du mercredi des cendres. Au fur et à mesure de ses apparitions, elle délivre son message de conversion et de pénitence.</p><p>Agenouillons-nous aux côtés de Bernadette au milieu de la foule des pèlerins. Prenons notre chapelet. Acceptons l’invitation de Marie : « voulez-vous me faire la grâce de venir ici pendant quinze jours ? »</p><p>Passons notre carême sous le regard de Marie. Prions avec elle. Confions-lui nos efforts. Elle nous mènera sûrement à Jésus, la source du salut.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Les méditations de ce rosaire</strong><br>Pour prier chez soi ou en groupe, le livret est à télécharger.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/rosaires-croix-glorieuse-1/rosaire-careme/meditations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les rosaires",
+     "lien": "/chapelet/#rosaires"
+    },
+    {
+     "texte": "Le chapelet à la paroisse",
+     "lien": "/chapelet/"
+    }
+   ]
+  }
+ ]
+}
