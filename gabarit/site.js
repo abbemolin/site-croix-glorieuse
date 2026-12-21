@@ -195,8 +195,12 @@
           f.classList.add('fs-fini'); dire(f.dataset.merci, true);
         } else if (f.dataset.fs === 'demande') {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
+          const par = f.querySelector('[name=paroissien]');
+          const parV = (f.querySelector('[name=paroissien]:checked') || {}).value || '';
+          if (par && !parV) { par.focus(); throw new Error('Merci d\'indiquer si vous êtes paroissiens de La Croix glorieuse.'); }
+          const msgD = (parV ? 'Paroissiens de La Croix glorieuse : ' + parV + (v('message') ? '\n\n' : '') : '') + v('message');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: msgD, consentement: true, site_web: v('site_web'), page: location.pathname } }) });
           const j = await r.json();
           if (!j.ok) throw new Error(j.message || '');
           f.classList.add('fs-fini'); dire(f.dataset.formulaire === 'cor_unum' ? 'Merci ! Votre inscription a bien été transmise. Nous vous recontacterons pour vous proposer une fraternité.' : 'Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);

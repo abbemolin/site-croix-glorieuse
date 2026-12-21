@@ -366,7 +366,7 @@ export const FORMULAIRES = {
     titre: 'Demander le baptême de votre enfant', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
   catechumene: { nom: 'Baptême d\'un adulte', genre: 'demande', icone: 'eau',
     titre: 'Demander le baptême', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet, puis un prêtre vous recontactera.' },
-  mariage: { nom: 'Mariage', genre: 'demande', icone: 'anneaux', concerne: 'Prénoms des fiancés', date: true,
+  mariage: { nom: 'Mariage', genre: 'demande', icone: 'anneaux', concerne: 'Prénoms des fiancés', date: true, paroissien: true,
     titre: 'Demander le mariage', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
   premiere_communion: { nom: 'Première communion', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
     titre: 'Inscrire votre enfant à la première communion', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
@@ -435,6 +435,7 @@ ${f.cor ? `<fieldset class="fs-large fs-choix"><legend>Je souhaite <span class="
 <div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
 <div${f.date ? '' : ' class="fs-large"'}><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
 ${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même approximative)</span></label><input id="${id}d" name="date_souhaitee" placeholder="Ex. : printemps 2027"></div>` : ''}`}
+${f.paroissien ? `<fieldset class="fs-large fs-choix fs-paroissien"><legend>Êtes-vous paroissiens de La Croix glorieuse ? <span class="fs-req">*</span></legend><label><input type="radio" name="paroissien" value="Oui" required> <span><strong>Oui</strong></span></label><label><input type="radio" name="paroissien" value="Non"> <span><strong>Non</strong></span></label></fieldset>` : ''}
 <div class="fs-large"><label for="${id}m">Message <span class="fs-opt">(facultatif)</span></label><textarea id="${id}m" name="message" rows="3"></textarea></div>
 </div>
 <label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse La Croix glorieuse utilise ces informations uniquement pour traiter ma demande. <span class="fs-req">*</span></span></label>

@@ -1,19 +1,127 @@
 {
  "titre": "Mariage",
  "rubrique": "sacrements",
- "description": "",
+ "description": "Se marier à l’église La Croix glorieuse (Strasbourg) : prendre contact au moins un an avant, étapes de la préparation, documents, célébration, demande en ligne.",
+ "ancien": [
+  "/mariage"
+ ],
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Sacrements",
+   "titre": "Le mariage",
+   "citation": "Ce que Dieu a uni, que l’homme ne le sépare pas.",
+   "reference": "Matthieu 19, 6",
+   "texte": "Se marier à l’église, c’est s’engager devant Dieu pour toute la vie. La paroisse accompagne les fiancés tout au long de leur préparation.",
+   "boutons": [
+    {
+     "texte": "Demander le mariage",
+     "lien": "#demande"
+    },
+    {
+     "texte": "Les étapes",
+     "lien": "#etapes"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un sacrement",
+   "texte": "Le sens du mariage",
+   "ancre": "sens"
+  },
+  {
    "type": "texte",
-   "html": "<p><strong>«L’image de Dieu est un couple marié : l’homme et la femme ; pas seulement l’homme, pas seulement la femme. Mais tous les deux. C’est l’image de Dieu : l’amour, l’alliance de Dieu avec nous est représentée dans cette alliance entre l’homme et la femme» Pape François.</strong></p><p>Le mariage religieux, c’est un engagement devant Dieu pour toute la vie. Parce qu’il engage jusqu'à la mort, il doit se préparer sérieusement. Pour vous aider, l’Eglise vous propose des rencontres et des temps forts sur une année.</p><p>Le mariage est un don de Dieu. Pour se marier à l’Eglise, il faut être baptisé catholique et avoir été confirmé (une dispense est possible si l’on n’est pas confirmé).</p><p><strong>Pour se préparer, il faut prendre contact avec les prêtres de la paroisseau moins un anà l’avance.</strong></p><p>La préparation se fait en plusieurs étapes :</p><p><strong>Premier rendez-vous</strong></p><p>Un prêtre prend rendez-vous avec vous pour vous accueillir personnellement et vous remet la feuille d’inscription où vous donnerez les informations indispensables pour la réalisation de votre dossier de mariage.</p><p><strong>L’inscription</strong></p><p>Lors de la rencontre avec le prêtre, il vous faudra alors connaître :</p><ul><li>la date demandée pour votre mariage religieux, et si possible l’horaire souhaité</li><li>la date et le lieu (même présumés) du mariage civil</li></ul><p><strong>La préparation</strong></p><p>Elle se passe plusieurs étapes :</p><ul><li>une préparation sur le sacrement en plusieurs rendez-vous avec le prêtre</li><li>une rencontre avec un couple accompagnateur</li><li>une préparation immédiate avec le prêtre qui vous mariera. C’est avec lui que les détails pratiques sont vus.</li></ul><p>Pour la préparation, plusieurs renseignements vous seront demandés :</p><p>- le nom des témoins</p><p>- le lieu de votre baptême (adresse de l’église / diocèse)</p><p>- vous devrez fournir un extrait d’acte de naissance (daté de moins de trois mois avant le mariage)</p><p>- un certificat de mariage civil</p><p><strong>La célébration</strong></p><ul><li>Nous pourrons vous mettre en contact avec l'organiste.</li><li>Pour fleurir l’église, vous verrez avec le prêtre et l'équipe florale de la paroisse.</li><li>L’église ne dispose pas de lecteur CD. Il n’est donc pas possible de passer de musiques enregistrées. De plus, seules les musiques sacrées sont possibles.</li></ul><p>Pour un mariage, une offrande est demandée.</p>"
+   "html": "<p>Le mariage est un don de Dieu. Par le sacrement, l’homme et la femme se donnent l’un à l’autre librement, pour toujours, et accueillent les enfants que Dieu voudra leur confier. Le Christ lui-même vient habiter leur amour : il le fortifie, le purifie et en fait le signe de son alliance avec l’Église.</p><p>Parce qu’il engage pour toute la vie, le mariage se prépare sérieusement. La paroisse vous propose pour cela un chemin d’environ une année, avec un prêtre et un couple accompagnateur.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Se préparer",
+   "texte": "Les étapes",
+   "ancre": "etapes"
+  },
+  {
+   "type": "etapes",
+   "items": [
+    {
+     "titre": "Prendre contact",
+     "texte": "Au moins un an avant la date souhaitée, en remplissant la demande ci-dessous."
+    },
+    {
+     "titre": "Premier rendez-vous",
+     "texte": "Un prêtre vous accueille et vous remet la fiche d’inscription. Pensez à connaître la date souhaitée du mariage religieux et la date du mariage civil."
+    },
+    {
+     "titre": "La préparation",
+     "texte": "Plusieurs rencontres avec le prêtre sur le sacrement, et une rencontre avec un couple accompagnateur."
+    },
+    {
+     "titre": "La préparation immédiate",
+     "texte": "Avec le prêtre qui vous mariera : la célébration et les détails pratiques."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Le dossier",
+   "texte": "Les documents à fournir",
+   "ancre": "documents"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "textes",
+     "titre": "Extrait d’acte de naissance",
+     "texte": "Daté de moins de trois mois avant le mariage."
+    },
+    {
+     "icone": "eau",
+     "titre": "Lieu du baptême",
+     "texte": "L’adresse de l’église et le diocèse où chacun a été baptisé."
+    },
+    {
+     "icone": "gens",
+     "titre": "Les témoins",
+     "texte": "Leurs noms, à donner pendant la préparation."
+    },
+    {
+     "icone": "anneaux",
+     "titre": "Mariage civil",
+     "texte": "Le certificat du mariage civil."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Le jour J",
+   "texte": "La célébration",
+   "ancre": "celebration"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "priere",
+     "titre": "La musique",
+     "texte": "Seule la musique sacrée est possible, jouée ou chantée : l’église ne permet pas de passer de musique enregistrée. Nous pouvons vous mettre en contact avec l’organiste."
+    },
+    {
+     "icone": "coeur",
+     "titre": "Les fleurs",
+     "texte": "Le fleurissement de l’église se prépare avec le prêtre et l’équipe florale de la paroisse."
+    },
+    {
+     "icone": "main",
+     "titre": "L’offrande",
+     "texte": "Une offrande est demandée pour la célébration du mariage."
+    }
+   ]
   },
   {
    "type": "formulaire",
    "formulaire": "mariage",
    "ancre": "demande"
   }
- ],
- "ancien": [
-  "/mariage"
  ]
 }
