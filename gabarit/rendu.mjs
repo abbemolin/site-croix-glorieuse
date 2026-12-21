@@ -37,6 +37,7 @@ export const icone = (n, t = 22, extra = '') => `<svg aria-hidden="true" width="
 
 const estExterne = (l) => /^(https?:|mailto:|tel:)/.test(l || '') && !/^https?:\/\/(www\.|nouveau\.)?croix-glorieuse\.org/.test(l);
 const lien = (href, contenu, cls = '', autres = '') => {
+  href = jetons(href);
   const ext = estExterne(href) && !/^(mailto|tel):/.test(href);
   return `<a href="${attr(href || '#')}"${cls ? ` class="${cls}"` : ''}${ext ? ' target="_blank" rel="noopener"' : ''}${autres ? ' ' + autres : ''}>${contenu}</a>`;
 };
@@ -44,7 +45,15 @@ const lien = (href, contenu, cls = '', autres = '') => {
 // ---------- image ----------
 // Données communes à tout le rendu (dimensions des images, photothèque) : posées par preparer(ctx)
 let DIMS = {}, PHOTOS = {}, PAGES = {};
-export function preparer(ctx) { DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; PAGES = ctx.pages || {}; }
+// Valeurs écrites une seule fois (site.json → inscriptions) et reprises partout par des jetons :
+// {{annee_inscriptions}} (ex. 2026-2027) et {{lien_inscription}} (formulaire d'inscription au catéchisme).
+let JETONS = {};
+export const jetons = (t) => String(t ?? '').replace(/\{\{(annee_inscriptions|lien_inscription)\}\}/g, (m) => (JETONS[m] !== undefined ? JETONS[m] : m));
+export function preparer(ctx) {
+  DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; PAGES = ctx.pages || {};
+  const ins = (ctx.site || {}).inscriptions || {};
+  JETONS = { '{{annee_inscriptions}}': esc(ins.annee || ''), '{{lien_inscription}}': ins.lien || '#' };
+}
 /* ---------- Ouverture de l'église ---------- */
 const JOURS_OUV = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 const hOuv = (h) => String(h || '').replace(/^0/, '').replace(':00', ' h').replace(':', ' h ');
@@ -502,7 +511,8 @@ ${(site.formulaires || {}).lettre && !sansLettre ? `<div class="p-lettre">${form
 }
 
 // ---------- gabarit général ----------
-export function gabarit({ site, titre, description, chemin, corps, actif, image: og, classe = '', scripts = '' }) {
+export function gabarit(o) { return jetons(gabaritBrut(o)); }
+function gabaritBrut({ site, titre, description, chemin, corps, actif, image: og, classe = '', scripts = '' }) {
   const t = chemin === '/' ? `${site.nom} — Paroisse personnelle à Strasbourg` : `${titre} — ${site.nom}`;
   const url = site.url + chemin;
   return `<!doctype html>

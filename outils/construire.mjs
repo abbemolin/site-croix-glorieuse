@@ -123,7 +123,7 @@ ecrire('/404.html', R.pageSimple({ titre: 'Page introuvable', rubrique: '', corp
 
 const plat = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').replace(/æ/g, 'ae');
 for (const i of index) i.c = plat(i.c);
-ecrire('/recherche/index.json', JSON.stringify(index));
+ecrire('/recherche/index.json', R.jetons(JSON.stringify(index)));
 
 // ---------- redirections des anciennes adresses ----------
 const redirections = {};

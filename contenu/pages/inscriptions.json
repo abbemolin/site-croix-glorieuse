@@ -1,18 +1,18 @@
 {
- "titre": "Inscriptions 2026-2027",
+ "titre": "Inscriptions {{annee_inscriptions}}",
  "rubrique": "former",
  "description": "",
  "blocs": [
   {
    "type": "texte",
-   "html": "<h2>Les inscriptions sont ouvertes pour l'année 2026-2027</h2>"
+   "html": "<h2>Les inscriptions sont ouvertes pour l'année {{annee_inscriptions}}</h2>"
   },
   {
    "type": "appel",
    "titre": "Inscrire mon enfant",
    "texte": "Pour les enfants de la maternelle jusqu'à la terminale.",
    "bouton": "J'inscris mon enfant",
-   "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
+   "lien": "{{lien_inscription}}"
   },
   {
    "type": "texte",
@@ -31,6 +31,6 @@
  "ancien": [
   "/inscription-année-2022-2023"
  ],
- "descriptionAuto": "Les inscriptions sont ouvertes pour l'année 2026-2027 Patronage Saint Louis tous les mercredis de 11h30 à 17h Vous voulez en savoir plus, vous voulez…",
+ "descriptionAuto": "Les inscriptions sont ouvertes pour l'année {{annee_inscriptions}} Patronage Saint Louis tous les mercredis de 11h30 à 17h Vous voulez en savoir plus, vous voulez…",
  "masquee": true
 }

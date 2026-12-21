@@ -183,7 +183,7 @@
      "titre": "Enfants et adolescents",
      "liens": [
       {
-       "titre": "Inscriptions 2026-2027",
+       "titre": "Inscriptions {{annee_inscriptions}}",
        "lien": "/inscriptions/"
       },
       {
@@ -386,5 +386,9 @@
   "cea": {
    "brevo": "https://cc3f859c.sibforms.com/v2/serve/MUIFANEzc6npPebHaDIqM0x6sP2RxssKr53vqROjbzK1UAPq--P2QAzIrK00sQkb6Bg7hvD-BS_VvPj-8nM4AR7bwwPwbxl34LqoduOWMdXPZxqlPzSkxtwoHcNamdRhPPQkyMJjikwTBPMCbdlMDbNmi8lP_79LtpsUjUf0LYNkc8TEI5mztcKpHnnhcqG4nS-2T4Mcn15FPP9O"
   }
+ },
+ "inscriptions": {
+  "annee": "2026-2027",
+  "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
  }
 }

@@ -13,7 +13,7 @@
    "boutons": [
     {
      "texte": "Inscrire mon enfant",
-     "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
+     "lien": "{{lien_inscription}}"
     },
     {
      "texte": "Prochaines dates",
@@ -126,7 +126,7 @@
      "titre": "Inscrire mon enfant",
      "texte": "Le formulaire d’inscription de la paroisse, de la maternelle à la terminale.",
      "bouton": "Je l’inscris",
-     "lien": "https://forms.gle/1npvveYG5yXVGFEM6"
+     "lien": "{{lien_inscription}}"
     },
     {
      "titre": "Toutes les inscriptions",
