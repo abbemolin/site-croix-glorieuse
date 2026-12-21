@@ -1,11 +1,149 @@
 {
  "titre": "Confirmation",
  "rubrique": "sacrements",
- "description": "",
+ "description": "La confirmation à la paroisse La Croix glorieuse : jeunes de 6e-5e une année sur deux (Colmar, Strasbourg), adultes chaque année, sept dons du Saint-Esprit, inscriptions.",
+ "ancien": [
+  "/confirmation"
+ ],
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Sacrements",
+   "titre": "La confirmation",
+   "citation": "Dieu lui-même nous a rendus fermes pour le service du Christ, quand nous avons reçu l’onction, quand il nous a marqués de son sceau et a déposé en nos cœurs les premiers dons de l’Esprit.",
+   "reference": "2 Corinthiens 1, 21-22",
+   "texte": "Le sacrement qui achève l’initiation chrétienne. La paroisse prépare les jeunes et les adultes, chacun selon son âge.",
+   "boutons": [
+    {
+     "texte": "Pour les jeunes",
+     "lien": "#jeunes"
+    },
+    {
+     "texte": "Pour les adultes",
+     "lien": "#adultes"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un sacrement",
+   "texte": "Le sens de la confirmation",
+   "ancre": "sens"
+  },
+  {
    "type": "texte",
-   "html": "<p>«Dieu lui-même nous a rendus fermes, et vous aussi, pour le service du Christ, quand nous avons reçu l'onction, quand il nous a marqués de son sceau et a déposé en nos cœurs les premiers dons de l'Esprit». 2 Co 1,21-22</p><p>La confirmation, troisième sacrement de l’initiation chrétienne, permet le passage dans la vie du chrétien adulte. Par la confirmation, le chrétien devient un membre actif de l’Eglise. C'est pourquoi il faut être confirmé pour toute mission dans l'Eglise (pour se marier, pour être prêtre, pour être parrain ou marraine...)</p><p><strong>La confirmation implante en nous les 7 dons du Saint-Esprit, qui nous permettent d'accueillir les inspirations de Dieu :</strong></p><p>1. La force, qui permet de persévérer dans la difficulté</p><p>2. La conseil, qui permet de discerner ce qu'il faut faire dans une situation concrète</p><p>3. La piété, qui nous fait rendre au prochain et à Dieu ce qui lui est dû</p><p>4. La crainte de Dieu, qui nous fait nous éloigner de la tentation de peur d'offenser Dieu</p><p>5. La science, qui nous permet de mettre les réalités du monde en perspective avec la vie éternelle</p><p>6. L'intelligence, qui nous permet de mieux comprendre ce que Dieu nous révèle</p><p>7. La sagesse, qui nous fait expérimenter l'amour de Dieu</p><p>Il est donné habituellement à la fin de la 6e ou de la 5e, après une année de préparation au catéchisme.</p><p>Tout adulte qui n’est pas confirmé peut et est appelé à recevoir également ce sacrement.</p><p>Une préparation de six mois est proposée avec un prêtre. La cérémonie est la même que pour les plus jeunes.</p>"
+   "html": "<p>La confirmation est le troisième sacrement de l’initiation chrétienne, avec le baptême et l’eucharistie. Elle fait passer à la vie de chrétien adulte : par l’onction du saint chrême, l’Esprit Saint est donné en plénitude, et le confirmé devient un membre actif de l’Église, témoin du Christ.</p><p>C’est pourquoi il faut être confirmé pour recevoir certaines missions dans l’Église : se marier, devenir parrain ou marraine, être ordonné prêtre. Tout baptisé qui n’est pas confirmé est appelé à recevoir ce sacrement, à tout âge.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Ce que donne l’Esprit",
+   "texte": "Les sept dons du Saint-Esprit",
+   "ancre": "dons"
+  },
+  {
+   "type": "etapes",
+   "prefixe": "Don",
+   "items": [
+    {
+     "titre": "La sagesse",
+     "texte": "Qui nous fait goûter l’amour de Dieu"
+    },
+    {
+     "titre": "L’intelligence",
+     "texte": "Qui nous fait mieux comprendre ce que Dieu nous révèle"
+    },
+    {
+     "titre": "Le conseil",
+     "texte": "Qui nous aide à discerner ce qu’il faut faire dans une situation concrète"
+    },
+    {
+     "titre": "La force",
+     "texte": "Qui nous fait persévérer dans la difficulté"
+    },
+    {
+     "titre": "La science",
+     "texte": "Qui nous fait regarder les réalités du monde à la lumière de la vie éternelle"
+    },
+    {
+     "titre": "La piété",
+     "texte": "Qui nous fait rendre à Dieu et au prochain ce qui leur est dû"
+    },
+    {
+     "titre": "La crainte de Dieu",
+     "texte": "Qui nous éloigne de la tentation, par peur d’offenser Dieu"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Une année sur deux",
+   "texte": "Les jeunes",
+   "ancre": "jeunes"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Les jeunes sont confirmés habituellement en <strong>6<sup>e</sup> ou en 5<sup>e</sup></strong>, après <strong>une année de préparation au catéchisme</strong>. La préparation a lieu <strong>une année sur deux</strong>, en alternance à Colmar et à Strasbourg.</p>"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "lieu",
+     "titre": "2026-2027 · Colmar",
+     "texte": "Préparation à Colmar, confirmation à l’église Saint-Joseph."
+    },
+    {
+     "icone": "lieu",
+     "titre": "2027-2028 · Strasbourg",
+     "texte": "Préparation à Strasbourg, confirmation à l’église Saint-Louis-en-ville. Familles de Strasbourg : inscrivez-vous dès maintenant."
+    }
+   ]
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "confirmation_jeune",
+   "ancre": "demande-jeune"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Chaque année",
+   "texte": "Les adultes",
+   "ancre": "adultes"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Tout adulte baptisé qui n’est pas confirmé peut recevoir ce sacrement. La préparation est proposée <strong>chaque année</strong> : <strong>six mois avec un prêtre</strong> de la paroisse. Les adultes sont confirmés avec les jeunes de l’année, au cours de la même célébration : à Colmar en 2026-2027, à Strasbourg en 2027-2028.</p>"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "confirmand",
+   "ancre": "demande-adulte"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "5 · Le jour de la confirmation",
+   "texte": "La célébration",
+   "ancre": "celebration"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Mgr Christian Kratz",
+     "texte": "La confirmation est conférée par Mgr Kratz."
+    },
+    {
+     "icone": "horloge",
+     "titre": "Fin janvier, début février",
+     "texte": "La date exacte est donnée dans l’agenda."
+    },
+    {
+     "icone": "lieu",
+     "titre": "Saint-Louis ou Saint-Joseph",
+     "texte": "Saint-Louis-en-ville à Strasbourg ou Saint-Joseph à Colmar, selon l’année."
+    }
+   ]
   },
   {
    "type": "prochaines",
@@ -17,18 +155,24 @@
   },
   {
    "type": "intertitre",
-   "texte": "Inscriptions"
+   "surtitre": "6 · Se préparer",
+   "texte": "Parrain ou marraine, documents",
+   "ancre": "documents"
   },
   {
-   "type": "formulaire",
-   "formulaire": "confirmand",
-   "replie": true,
-   "ancre": "confirmation-adulte",
-   "texte_replie": "Inscription pour la préparation en 2027"
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "gens",
+     "titre": "Un parrain ou une marraine",
+     "texte": "Chaque confirmand choisit un parrain ou une marraine, lui-même confirmé, de préférence celui ou celle de son baptême."
+    },
+    {
+     "icone": "textes",
+     "titre": "Un certificat de baptême",
+     "texte": "Récent, à demander à la paroisse où l’on a été baptisé."
+    }
+   ]
   }
- ],
- "ancien": [
-  "/confirmation"
- ],
- "descriptionAuto": "«Dieu lui-même nous a rendus fermes, et vous aussi, pour le service du Christ, quand nous avons reçu l'onction, quand il nous a marqués de son sceau et a…"
+ ]
 }

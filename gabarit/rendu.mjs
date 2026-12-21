@@ -372,12 +372,12 @@ export const FORMULAIRES = {
     titre: 'Inscrire votre enfant à la première communion', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   profession_foi: { nom: 'Profession de foi', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
     titre: 'Inscrire votre enfant à la profession de foi', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
-  confirmation_jeune: { nom: 'Confirmation (jeunes)', genre: 'demande', icone: 'croix', concerne: 'Prénom du jeune',
+  confirmation_jeune: { nom: 'Confirmation (jeunes)', genre: 'demande', icone: 'croix', concerne: 'Prénom du jeune', paroissien: true,
     titre: 'Inscrire un jeune à la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   cor_unum: { nom: 'Cor Unum', genre: 'demande', icone: 'coeur', cor: true,
     titre: 'S\'inscrire à Cor Unum', intro: 'Laissez-nous vos coordonnées : nous vous proposerons une fraternité.' },
   quarante_heures: { nom: 'Les 40 Heures', genre: 'quarante', icone: 'croix', titre: '', intro: '' },
-  confirmand: { nom: 'Confirmation (adultes)', genre: 'demande', icone: 'croix',
+  confirmand: { nom: 'Confirmation (adultes)', genre: 'demande', icone: 'croix', paroissien: true,
     titre: 'Demander la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
 };
 const PROFILS_COR = ['Catéchumène', 'Confirmand', 'Néophyte', 'Nouveau à la paroisse', 'Recommençant', 'Paroissien'];
