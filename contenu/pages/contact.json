@@ -1,21 +1,65 @@
 {
  "titre": "Contact",
  "rubrique": "paroisse",
- "description": "",
+ "description": "Contacter la paroisse La Croix glorieuse (Strasbourg) : écrire au secrétariat, adresse postale (2 quai Charles Frey, 67000 Strasbourg), église Saint-Louis-en-ville.",
+ "ancien": [
+  "/contactez-nous"
+ ],
  "blocs": [
   {
    "type": "entete",
    "surtitre": "La paroisse",
-   "titre": "Contact",
-   "texte": "Une question, une demande ? Écrivez au secrétariat : votre message arrive directement à la paroisse et nous vous répondons par e-mail."
+   "titre": "Nous contacter",
+   "texte": "Une question, une demande ? Écrivez au secrétariat : votre message arrive directement à la paroisse, et nous vous répondons par e-mail, en général sous quelques jours.",
+   "boutons": [
+    {
+     "texte": "Écrire au secrétariat",
+     "lien": "#ecrire"
+    },
+    {
+     "texte": "Nous trouver",
+     "lien": "#adresses"
+    }
+   ]
   },
   {
-   "type": "formulaire",
-   "formulaire": "contact",
-   "ancre": "ecrire"
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "formulaire",
+       "formulaire": "contact",
+       "ancre": "ecrire"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "encadre",
+       "html": "<h4>Adresse postale</h4><p>Paroisse La Croix glorieuse<br>2 quai Charles Frey<br>67000 Strasbourg</p>"
+      },
+      {
+       "type": "encadre",
+       "couleur": "doux",
+       "html": "<h4>L’église</h4><p>Église Saint-Louis-en-ville<br>11 rue Saint-Louis<br>67000 Strasbourg</p><p><a href=\"/horaires/\">Horaires des messes et agenda</a></p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Nous trouver",
+   "texte": "Le presbytère et l’église",
+   "ancre": "adresses"
+  },
+  {
+   "type": "html",
+   "html": "<figure class=\"ct-carte\"><iframe title=\"Carte : presbytère et église Saint-Louis-en-ville\" src=\"https://www.openstreetmap.org/export/embed.html?bbox=7.7438%2C48.5776%2C7.7481%2C48.5795&amp;layer=mapnik&amp;marker=48.57857%2C7.74595\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></iframe><figcaption><a href=\"https://www.openstreetmap.org/?mlat=48.57857&amp;mlon=7.74595#map=18/48.5785/7.7458\" target=\"_blank\" rel=\"noopener\">Agrandir la carte</a></figcaption></figure>",
+   "css": ".ct-carte{margin:0}.ct-carte iframe{display:block;width:100%;height:320px;border:1px solid var(--ligne-f);border-radius:14px}.ct-carte figcaption{font-size:.85rem;margin-top:6px;text-align:right}"
   }
- ],
- "ancien": [
-  "/contactez-nous"
  ]
 }
