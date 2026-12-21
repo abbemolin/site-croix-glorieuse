@@ -1,0 +1,50 @@
+{
+ "titre": "Le scapulaire de Notre-Dame du Mont-Carmel",
+ "rubrique": "prier",
+ "description": "Saint Claude de la Colombière déclarait : « Je fais profession de servir Marie ; je porte son scapulaire qui est la marque de ma consécration à son service.",
+ "ancien": [
+  "/492-nd-du-mont-carmel"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Juillet",
+   "titre": "Le scapulaire de Notre-Dame du Mont-Carmel",
+   "texte": "Saint Claude de la Colombière déclarait : « Je fais profession de servir Marie ; je porte son scapulaire qui est la marque de ma consécration à son service.",
+   "image": "/images/un-mois-avec-2.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-scapulaire.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Saint Claude de la Colombière déclarait : « Je fais profession de servir Marie ; je porte son scapulaire qui est la marque de ma consécration à son service. »</p><p>Bien qu’elle ne parle que peu du scapulaire lui-même, sainte Thérèse de Lisieux, carmélite, le portait et toute sa spiritualité repose sur l’abandon confiant à Marie et à Jésus, qui constitue l’âme de cette dévotion.</p><p>Padre Pio recommandait souvent les sacramentaux de l’Église et encourageait à une tendre dévotion envers la Sainte Vierge. Une parole souvent rapportée à son sujet est : « Aimez la Madone et faites-la aimer. Récitez toujours le rosaire. »</p><p>Le pape saint Jean-Paul II portait le scapulaire depuis son enfance. Il en parlait souvent avec beaucoup d’affection. Sa devise papale était : « totus tuus ego sum et omnia mea tua sunt » (je suis tout à toi et tout ce que j’ai est à toi). Le scapulaire, associé au chapelet, était le signe visible de sa consécration à Marie. Il affirme : « Le scapulaire est un signe d’alliance et de communion réciproque entre Marie et les fidèles. » Et encore : « Deux vérités sont évoquées par ce signe : la protection continuelle de la Vierge et l’appel à imiter ses vertus. » Il enseignait : « Le scapulaire évoque la protection continuelle de la Très Sainte Vierge, qui accompagne le fidèle tout au long de son existence et jusqu’au moment du passage à la vie éternelle. » Et encore : « Le scapulaire est un signe particulier de l’union avec Jésus et Marie. Pour ceux qui le portent, il est un signe de leur abandon filial à la protection de la Vierge Immaculée. »</p><p>En 2001, pour le 750ᵉ anniversaire de la remise du scapulaire à saint Simon Stock, il écrit : « Le scapulaire est essentiellement un habit. Celui qui le reçoit est agrégé, à un degré plus ou moins intime, à l’Ordre du Carmel, pour le service de la Vierge Marie et le bien de toute l’Église. » Puis il en donne la signification profonde : « Deux vérités sont évoquées par le signe du scapulaire : d’une part, la protection continuelle de la Très Sainte Vierge, non seulement au cours de la vie, mais aussi au moment du passage vers la plénitude de la gloire éternelle ; d’autre part, la conscience que la dévotion envers Marie ne peut se limiter à des prières ou à des hommages occasionnels, mais qu’elle doit devenir un « habit », c’est-à-dire une orientation permanente de la conduite chrétienne. »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-scapulaire.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

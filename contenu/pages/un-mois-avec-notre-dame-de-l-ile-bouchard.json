@@ -1,0 +1,50 @@
+{
+ "titre": "Notre-Dame de l’Île-Bouchard",
+ "rubrique": "prier",
+ "description": "Lorsque la Belle Dame demande aux enfants de prier pour la France, ce 8 décembre 1947, le pays traverse une crise majeure.",
+ "ancien": [
+  "/rosaire-de-lîle-bouchard"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Décembre",
+   "titre": "Notre-Dame de l’Île-Bouchard",
+   "texte": "Lorsque la Belle Dame demande aux enfants de prier pour la France, ce 8 décembre 1947, le pays traverse une crise majeure.",
+   "image": "/images/un-mois-avec-17.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-de-l-ile-bouchard.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Lorsque la Belle Dame demande aux enfants de prier pour la France, ce 8 décembre 1947, le pays traverse une crise majeure. Paralysé par les grandes grèves, miné par une fièvre insurrectionnelle, il est proche de la guerre civile. À L’Ile-Bouchard, la Vierge se fait insistante ; jour après jour, la France reste au cœur de son invitation à prier.</p><p>Dès le 8 décembre 1947, premier jour de sa présence en l’église Saint-Gilles, la Belle Dame fait cette demande : « Dites aux petits enfants de prier pour la France, car elle en a grand besoin. » Le lendemain, elle précise aux fillettes : « Priez pour la France qui, ces jours-ci, est en grand danger. » Et quand on lui demande des miracles, à deux reprises elle répond : « Je ne suis pas venue ici pour faire des miracles, mais pour vous dire de prier pour la France. » C’est à cette première intention que Marie demande aux enfants de prier, les accompagnant jour après jour dans une véritable éducation à la prière.</p><p>Aujourd’hui encore, cette invitation demeure d’actualité. La prière des enfants, et de tous les pèlerins, accompagne celle de la Belle Dame pour la France et pour le Monde.</p><p>Pour en savoir plus</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-de-l-ile-bouchard.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

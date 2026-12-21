@@ -1,0 +1,50 @@
+{
+ "titre": "Notre-Dame du Perpétuel Secours",
+ "rubrique": "prier",
+ "description": "Parmi les titres de gloire de la Mère de Dieu, celui de Notre Dame du Perpétuel Secours suscite et soutient notre confiance en Marie, la toute-puissance d’intercession.",
+ "ancien": [
+  "/notre-dame-du-perpétuel-secourse080ff56"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Juin",
+   "titre": "Notre-Dame du Perpétuel Secours",
+   "texte": "Parmi les titres de gloire de la Mère de Dieu, celui de Notre Dame du Perpétuel Secours suscite et soutient notre confiance en Marie, la toute-puissance d’intercession.",
+   "image": "/images/chapelets-29.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-du-perpetuel-secours.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Parmi les titres de gloire de la Mère de Dieu, celui de Notre Dame du Perpétuel Secours suscite et soutient notre confiance en Marie, la toute-puissance d’intercession.</p><p>En effet, « Perpétuel Secours » signifie que Marie vient à notre aide en tout temps, dans toutes les situations et sans jamais se lasser.</p><p>Elle console les affligés, soutient les malades. Elle se fait le refuge des pauvres pécheurs en leur obtenant la force pour sortir du péché et ne plus y retomber.</p><p>Elle obtient la fidélité dans le service du Seigneur et la persévérance finale.</p><p>Elle soutient notre courage dans la pratique de la vertu, nous protège à l’heure de la mort. Son amour nous poursuit jusque dans l’au-delà car nous éprouvons sa protection jusqu’au purgatoire où elle ne nous abandonne pas non plus.</p><p>Enfin, « Perpétuel Secours » signifie qu’avec Marie rien n’est jamais perdu car elle retourne les situations les plus inextricables pour qu’elles virent au bien de tous.</p><p>Marie est notre secours en tout temps et en toute situation. Sur l’icône de Notre-Dame du Perpétuel Secours, cette idée est suggérée par l’Enfant Jésus, au visage d’adulte, que Marie tient dans ses bras pour le rassurer, et en lequel chacun d’entre nous peut se reconnaitre.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-du-perpetuel-secours.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

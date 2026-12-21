@@ -1,241 +1,412 @@
 {
  "titre": "Un mois avec…",
  "rubrique": "prier",
- "description": "",
+ "description": "Un mois avec… : chaque mois, un livret de méditations quotidiennes à télécharger, au fil de l’année liturgique (Marie, Sacré-Cœur, Rosaire, défunts, saint Joseph…).",
+ "ancien": [
+  "/unmoisavec"
+ ],
  "blocs": [
   {
-   "type": "texte",
-   "html": "<p>Un mois avec...</p>"
+   "type": "entete",
+   "surtitre": "Prier · Dévotions",
+   "titre": "Un mois avec…",
+   "citation": "Marie retenait tous ces événements et les méditait dans son cœur.",
+   "reference": "Luc 2, 19",
+   "texte": "Chaque mois, un thème à méditer jour après jour : un livret avec une méditation et une prière quotidiennes, au fil de l’année liturgique.",
+   "image": "/images/un-mois-avec-29.webp",
+   "boutons": [
+    {
+     "texte": "Le thème du mois",
+     "lien": "#ce-mois"
+    },
+    {
+     "texte": "Toute l’année",
+     "lien": "#annee"
+    }
+   ]
   },
   {
-   "type": "galerie",
-   "images": [
+   "type": "html",
+   "html": "<div id=\"ce-mois\" class=\"ce-mois\" hidden></div>\n<script>document.addEventListener('DOMContentLoaded',function(){var m=new Date().getMonth()+1,s=document.getElementById('mois-'+m),box=document.getElementById('ce-mois');if(!s||!box)return;var t=s.nextElementSibling;if(!t||!t.classList.contains('b-tuiles'))return;var M=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];box.innerHTML='<span class=\"surtitre-s\">Ce mois-ci · '+M[m-1]+'</span><h2 class=\"b-intertitre\">'+s.querySelector('h2').textContent+'</h2>';box.appendChild(t.cloneNode(true));box.hidden=false;});</script>",
+   "css": ".ce-mois{background:var(--creme,#f5ece4);border-radius:18px;padding:28px 28px 8px;margin:8px 0 32px}.ce-mois .b-intertitre{margin-top:4px}"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Une méditation par jour",
+   "texte": "Comment ça marche ?"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Chaque livret propose, pour chaque jour du mois, une courte méditation sur le thème choisi et une prière. On peut l’imprimer, le lire sur son téléphone, le prier seul, en famille ou en groupe. Les thèmes suivent le calendrier de l’Église : Marie en mai, le Sacré-Cœur en juin, le Rosaire en octobre, les défunts en novembre… mais chacun peut être prié à tout moment.</p><p>Textes : L.D.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Au fil des mois",
+   "texte": "Toute l’année",
+   "ancre": "annee"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Janvier",
+   "texte": "L’Enfant Jésus",
+   "ancre": "mois-1"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
-     "src": "/images/un-mois-avec-1.webp",
+     "src": "/images/un-mois-avec-15.webp",
      "alt": "",
-     "lien": "/mois-du-rosaire",
-     "titre": "Octobre, le mois du Rosaire"
-    },
-    {
-     "src": "/images/un-mois-avec-2.webp",
-     "alt": "",
-     "lien": "/492-nd-du-mont-carmel",
-     "titre": "Le Scapulaire brun de Notre-Dame du Mont-Carmel"
-    },
-    {
-     "src": "/images/un-mois-avec-3.webp",
-     "alt": "",
-     "lien": "/73-toutes-les-raisons-d-aimer-marie",
-     "titre": "Toutes les raisons d'aimer et d'honorer la Vierge Marie, Mère de Dieu"
+     "lien": "/un-mois-avec-l-amour-de-jesus/",
+     "titre": "L’amour de Jésus",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de janvier."
     },
     {
      "src": "/images/un-mois-avec-4.webp",
      "alt": "",
-     "lien": "/474-le-signe-de-croix",
-     "titre": "Le Signe de Croix",
-     "texte": "Redécrouvrons la beauté de cette petite prière qui est un condensé de notre foi."
-    },
-    {
-     "src": "/images/un-mois-avec-5.webp",
-     "alt": "",
-     "lien": "/la-parabole-du-fils-prodigue",
-     "titre": "La parabole du fils prodigue",
-     "texte": "Jésus nous fait découvrir l'amour du Père pour chacun de ses enfants"
-    },
-    {
-     "src": "/images/un-mois-avec-6.webp",
-     "alt": "",
-     "lien": "/copie-de-notre-dame-de-lourdes",
-     "titre": "Un mois avec le Corps mystique",
-     "texte": "Prier avec les Saints du Ciel pour les âmes du purgatoire et les besoins de la Sainte Eglise"
-    },
-    {
-     "src": "/images/un-mois-avec-7.webp",
-     "alt": "",
-     "lien": "/communion-des-neuf-premiers-vendredis-du-mois",
-     "titre": "La Communion réparatrice des premiers vendredis du mois",
-     "texte": "Pour obtenir la grâce d'une bonne mort"
-    },
-    {
-     "src": "/images/un-mois-avec-8.webp",
-     "alt": "",
-     "lien": "/rosaire-notre-dame-dakita",
-     "titre": "Notre Dame d'Akita",
-     "texte": "Méditation des appaitions de Marie à Akita au Japon en 1973"
-    },
-    {
-     "src": "/images/un-mois-avec-9.webp",
-     "alt": "",
-     "lien": "/360-mois-du-sacre-coeur-2024",
-     "titre": "Mois du Sacré-Coeur"
-    },
-    {
-     "src": "/images/chapelets-29.webp",
-     "alt": "",
-     "lien": "/notre-dame-du-perpétuel-secourse080ff56",
-     "titre": "Notre Dame du Perpétuel Secours",
-     "texte": "Découvrir ou redécouvrir le message de l'icône présente dans toutes les églises du monde"
+     "lien": "/un-mois-avec-le-signe-de-croix/",
+     "titre": "Le signe de croix",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de janvier."
     },
     {
      "src": "/images/un-mois-avec-1.webp",
      "alt": "",
-     "lien": "/378-jeunes-temoins-de-la-foi",
-     "titre": "Jeunes témoins de la foi"
-    },
+     "lien": "/un-mois-avec-les-jeunes-temoins-de-la-foi/",
+     "titre": "Jeunes témoins de la foi",
+     "texte": "« Il y aura des saints parmi les enfants »"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Février",
+   "texte": "L’amour de Marie",
+   "ancre": "mois-2"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
-     "src": "/images/un-mois-avec-10.webp",
+     "src": "/images/un-mois-avec-3.webp",
      "alt": "",
-     "lien": "/nd-des-douleurs",
-     "titre": "Notre Dame des 7 douleurs",
-     "texte": "Marie a collaboré à la Passion de Jésus en acceptant, qu'il s'offre en sacrifice pour ses frères humains et en s'offrant avec lui."
-    },
-    {
-     "src": "/images/un-mois-avec-11.webp",
-     "alt": "",
-     "lien": "/litanies-de-lorette",
-     "titre": "Les litanies de Lorette",
-     "texte": "Un bouquet de compliments à Notre Dame"
-    },
-    {
-     "src": "/images/un-mois-avec-12.webp",
-     "alt": "",
-     "lien": "/fatima",
-     "titre": "Notre Dame de Fatima",
-     "texte": "Méditation du message de Fatima, qui reste d'une actualité brulante même 100 ans après les apparitions."
-    },
-    {
-     "src": "/images/un-mois-avec-13.webp",
-     "alt": "",
-     "lien": "/394-miracles-eucharistiques",
-     "titre": "Les Miracles Eucharistiques"
-    },
-    {
-     "src": "/images/un-mois-avec-9.webp",
-     "alt": "",
-     "lien": "/56-litanies-du-sacre-coeur-tousch",
-     "titre": "Les litanies du Sacré-Coeur",
-     "texte": "avec l'abbé Nicolas Tousch (+2023)"
+     "lien": "/un-mois-avec-toutes-les-raisons-d-aimer-marie/",
+     "titre": "Toutes les raisons d’aimer Marie",
+     "texte": "« De Mariam numquam satis », disait le grand saint Bernard, le chantre de Notre Dame : « De Marie, on n’en…"
     },
     {
      "src": "/images/un-mois-avec-14.webp",
      "alt": "",
-     "lien": "/etre-marie-pour-jesus",
+     "lien": "/un-mois-avec-etre-marie-pour-jesus/",
      "titre": "Être Marie pour Jésus",
-     "texte": "C'est la devise des Soeurs de Marie Réparatrice. Méditation sur un mois de ce qu'elle implique."
-    },
+     "texte": "Un mois de méditations quotidiennes, pour le mois de février."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mars",
+   "texte": "Saint Joseph et le Carême",
+   "ancre": "mois-3"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
-     "src": "/images/un-mois-avec-15.webp",
+     "src": "/images/un-mois-avec-28.webp",
      "alt": "",
-     "lien": "/amour-de-jesus",
-     "titre": "L'Amour de Jésus",
-     "texte": "Pour se faire une idée de l'amour de Jésus pour chaque âme"
-    },
-    {
-     "src": "/images/un-mois-avec-16.webp",
-     "alt": "",
-     "lien": "/la-passion-du-christ",
-     "titre": "La Passion du Christ, arrêts sur images",
-     "texte": "La Passion de Jésus, déroulée et méditée sur 30 arrêts sur images."
-    },
-    {
-     "src": "/images/un-mois-avec-17.webp",
-     "alt": "",
-     "lien": "/rosaire-de-lîle-bouchard",
-     "titre": "Notre Dame de l'Ile Bouchard",
-     "texte": "Méditation du message de Marie à l'Ile Bouchard en 1947"
-    },
-    {
-     "src": "/images/un-mois-avec-18.webp",
-     "alt": "",
-     "lien": "/le-bon-larron",
-     "titre": "Le Bon Larron",
-     "texte": "« Aujourd’hui même, tu seras avec moi en paradis. » Même un brigand peut aller au CIel. Le Bon Larron nous explique comment faire."
-    },
-    {
-     "src": "/images/un-mois-avec-19.webp",
-     "alt": "",
-     "lien": "/joies-terrestres-de-marie",
-     "titre": "Les joies terrestres de Marie",
-     "texte": "Méditation des joies de Marie durant sa vie terrestre"
-    },
-    {
-     "src": "/images/un-mois-avec-20.webp",
-     "alt": "",
-     "lien": "/femme-revetue-du-soleil",
-     "titre": "Marie, la femme revêtue du soleil",
-     "texte": "Méditation des joies de Marie au paradis"
-    },
-    {
-     "src": "/images/un-mois-avec-21.webp",
-     "alt": "",
-     "lien": "/priere-du-je-vous-salue-marie",
-     "titre": "La prière du \"Je vous salue Marie\"",
-     "texte": "Méditation approfondie de la prière du \"Je Vous Salue Marie\", prière fondamentale du chrétien"
-    },
-    {
-     "src": "/images/un-mois-avec-22.webp",
-     "alt": "",
-     "lien": "/saint-michel",
-     "titre": "L'Archange Saint Michel",
-     "texte": "Un mois pour découvrir les apparitions de Saint Michel à trvers le monde."
-    },
-    {
-     "src": "/images/un-mois-avec-23.webp",
-     "alt": "",
-     "lien": "/nos-défunts",
-     "titre": "Nos défunts",
-     "texte": "N'oublions pas nos défunts qui attendent nos prières. Ne les oublions pas pour ne pas être oubliés à notre tour."
-    },
-    {
-     "src": "/images/un-mois-avec-24.webp",
-     "alt": "",
-     "lien": "/les-vocations",
-     "titre": "Les vocations sacerdotales et religieuses",
-     "texte": "Priez le maître de la moisson d'envoyer des ouvriers dans sa moisson car la moisson est abondante mais les ouvriers peu nombreux."
-    },
-    {
-     "src": "/images/chapelets-41.webp",
-     "alt": "",
-     "lien": "/newpagec9c60d16",
-     "titre": "Le temps de l'Avent et de Noël",
-     "texte": "Pour se préparer à Noël et en prolonger la lumière."
-    },
-    {
-     "src": "/images/un-mois-avec-25.webp",
-     "alt": "",
-     "lien": "/les-joies-de-maria-au-paradis",
-     "titre": "Les joies de Marie au Paradis",
-     "texte": "Pour se faire une idée de la gloire de Marie au paradis"
-    },
-    {
-     "src": "/images/un-mois-avec-26.webp",
-     "alt": "",
-     "lien": "/copie-de-allez-a-joseph",
-     "titre": "Saint Joseph, un homme résolument moderne",
-     "texte": "Tout un mois pour découvrir la brûlante actualité de la dévotion à saint Joseph"
+     "lien": "/un-mois-avec-saint-joseph/",
+     "titre": "Un mois avec saint Joseph",
+     "texte": "Après Jésus et Marie, personne n’est plus digne de notre vénération que Joseph, le juste (Matthieu 1, 19)."
     },
     {
      "src": "/images/un-mois-avec-27.webp",
      "alt": "",
-     "lien": "/10",
-     "titre": "Allez à Joseph"
+     "lien": "/un-mois-avec-allez-a-joseph/",
+     "titre": "Allez à Joseph",
+     "texte": "« Allez à Joseph et faites tout ce qu’il vous dira »"
     },
     {
-     "src": "/images/un-mois-avec-28.webp",
+     "src": "/images/un-mois-avec-26.webp",
      "alt": "",
-     "lien": "/4",
-     "titre": "Un mois avec saint Joseph"
+     "lien": "/un-mois-avec-saint-joseph-un-homme-pour-notre-temps/",
+     "titre": "Saint Joseph, un homme pour notre temps",
+     "texte": "D’aucuns trouveront surprenant d’affirmer que Saint Joseph est un homme pour notre temps."
     },
+    {
+     "src": "/images/un-mois-avec-5.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-fils-prodigue/",
+     "titre": "La parabole du fils prodigue",
+     "texte": "Jésus dit encore : « Un homme avait deux fils."
+    },
+    {
+     "src": "/images/un-mois-avec-18.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-bon-larron/",
+     "titre": "Le bon larron",
+     "texte": "Jésus a été condamné à mort et crucifié en même temps que deux brigands."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Avril",
+   "texte": "La Passion et Pâques",
+   "ancre": "mois-4"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-16.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-la-passion-du-christ/",
+     "titre": "La Passion du Christ, arrêts sur images",
+     "texte": "« Voici l’Agneau de Dieu qui prend sur lui tous les péchés du monde »"
+    },
+    {
+     "src": "/images/un-mois-avec-24.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-vocations/",
+     "titre": "Les vocations sacerdotales et religieuses",
+     "texte": "« Priez le Maître de la moisson d’envoyer des ouvriers dans sa moisson »"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Mai",
+   "texte": "Le mois de Marie",
+   "ancre": "mois-5"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
      "src": "/images/un-mois-avec-29.webp",
      "alt": "",
-     "lien": "/cest-le-mois-de-marie",
-     "titre": "C'est le mois de Marie"
+     "lien": "/un-mois-avec-le-mois-de-marie/",
+     "titre": "C’est le mois de Marie",
+     "texte": "Dédier le mois de mai à Marie est une pratique multiséculaire et chaque génération a rivalisé de délicatesses…"
+    },
+    {
+     "src": "/images/un-mois-avec-11.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-litanies-de-lorette/",
+     "titre": "Les litanies de Lorette",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de mai."
+    },
+    {
+     "src": "/images/un-mois-avec-21.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-je-vous-salue-marie/",
+     "titre": "La prière du Je vous salue Marie",
+     "texte": "Pour parler de Marie et de sa place dans le plan du salut, je vous propose de vous attarder sur la prière…"
+    },
+    {
+     "src": "/images/un-mois-avec-12.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-notre-dame-de-fatima/",
+     "titre": "Notre-Dame de Fatima",
+     "texte": "Quelle importance faut-il accorder aux apparitions de Fatima ?"
+    },
+    {
+     "src": "/images/un-mois-avec-19.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-joies-terrestres-de-marie/",
+     "titre": "Les joies terrestres de Marie",
+     "texte": "Si l’on demandait à Marie, si elle a été heureuse en cette vie, elle répondrait très probablement que « oui »"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Juin",
+   "texte": "Le mois du Sacré-Cœur",
+   "ancre": "mois-6"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-9.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-sacre-coeur/",
+     "titre": "Le mois du Sacré-Cœur",
+     "texte": "Nous voici à nouveau arrivé au mois de juin, le mois dédié au Sacré-Cœur de Jésus."
+    },
+    {
+     "src": "/images/un-mois-avec-9.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-litanies-du-sacre-coeur/",
+     "titre": "Les litanies du Sacré-Cœur, avec l’abbé Nicolas Tousch",
+     "texte": "Nous commençons aujourd’hui à méditer les litanies du Sacré cœur de Jésus."
+    },
+    {
+     "src": "/images/un-mois-avec-7.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-premiers-vendredis/",
+     "titre": "La communion réparatrice des premiers vendredis",
+     "texte": "« Celui qui mange ma chair et qui boit mon sang a la vie éternelle ; et je le ressusciterai au dernier jour »"
+    },
+    {
+     "src": "/images/un-mois-avec-13.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-miracles-eucharistiques/",
+     "titre": "Les miracles eucharistiques",
+     "texte": "La sagesse populaire nous enseigne qu’à celui qui croit en Dieu, aucun signe n’est nécessaire ; à celui qui…"
+    },
+    {
+     "src": "/images/chapelets-29.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-notre-dame-du-perpetuel-secours/",
+     "titre": "Notre-Dame du Perpétuel Secours",
+     "texte": "Parmi les titres de gloire de la Mère de Dieu, celui de Notre Dame du Perpétuel Secours suscite et soutient…"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Juillet",
+   "texte": "Notre-Dame du Mont-Carmel",
+   "ancre": "mois-7"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-2.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-scapulaire/",
+     "titre": "Le scapulaire de Notre-Dame du Mont-Carmel",
+     "texte": "Saint Claude de la Colombière déclarait : « Je fais profession de servir Marie ; je porte son scapulaire qui…"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Août",
+   "texte": "L’Assomption",
+   "ancre": "mois-8"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-25.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-les-joies-de-marie-au-paradis/",
+     "titre": "Les joies de Marie au paradis",
+     "texte": "Dans son Assomption, Dieu a exalté Marie, l’humble servante de Nazareth, comme aucune autre créature."
+    },
+    {
+     "src": "/images/un-mois-avec-20.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-la-femme-revetue-du-soleil/",
+     "titre": "Marie, la femme revêtue du soleil",
+     "texte": "Lorsque saint Jean l’Evangéliste compose le livre de l’Apocalypse, l’Eglise fait face à la persécution de…"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Septembre",
+   "texte": "Notre-Dame des Douleurs et saint Michel",
+   "ancre": "mois-9"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-10.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-notre-dame-des-douleurs/",
+     "titre": "Notre-Dame des Sept Douleurs",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de septembre."
+    },
+    {
+     "src": "/images/un-mois-avec-22.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-saint-michel/",
+     "titre": "Saint Michel archange",
+     "texte": "Saint Michel archange est plus beau et plus noble que tous les plus nobles esprits qui composent la cour céleste."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Octobre",
+   "texte": "Le mois du Rosaire",
+   "ancre": "mois-10"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-1.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-rosaire/",
+     "titre": "Le mois du Rosaire",
+     "texte": "C’est Léon XIII qu’on a surnommé le pape du rosaire qui a fait ajouter aux litanies de Lorette le vocable «…"
+    },
+    {
+     "src": "/images/un-mois-avec-8.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-notre-dame-d-akita/",
+     "titre": "Notre-Dame d’Akita",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de octobre."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Novembre",
+   "texte": "Le mois des défunts",
+   "ancre": "mois-11"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/un-mois-avec-23.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-nos-defunts/",
+     "titre": "Nos défunts",
+     "texte": "Un mois de méditations quotidiennes, pour le mois de novembre."
+    },
+    {
+     "src": "/images/un-mois-avec-6.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-le-corps-mystique/",
+     "titre": "Le Corps mystique",
+     "texte": "De tous les moyens d’aider nos défunts à avancer dans leur cheminement vers le Ciel, la Messe est, sans doute…"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Décembre",
+   "texte": "L’Avent et Noël",
+   "ancre": "mois-12"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
+    {
+     "src": "/images/chapelets-41.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-l-avent-et-noel/",
+     "titre": "Le temps de l’Avent et de Noël",
+     "texte": "Il existe deux généalogies de Jésus ; celle de Matthieu qui part d’Abraham en passant par David pour…"
+    },
+    {
+     "src": "/images/un-mois-avec-17.webp",
+     "alt": "",
+     "lien": "/un-mois-avec-notre-dame-de-l-ile-bouchard/",
+     "titre": "Notre-Dame de l’Île-Bouchard",
+     "texte": "Lorsque la Belle Dame demande aux enfants de prier pour la France, ce 8 décembre 1947, le pays traverse une…"
     }
    ]
   }
- ],
- "ancien": [
-  "/unmoisavec"
  ]
 }

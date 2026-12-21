@@ -1,0 +1,50 @@
+{
+ "titre": "Toutes les raisons d’aimer Marie",
+ "rubrique": "prier",
+ "description": "« De Mariam numquam satis », disait le grand saint Bernard, le chantre de Notre Dame : « De Marie, on n’en dira jamais assez.",
+ "ancien": [
+  "/73-toutes-les-raisons-d-aimer-marie"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Février",
+   "titre": "Toutes les raisons d’aimer Marie",
+   "texte": "« De Mariam numquam satis », disait le grand saint Bernard, le chantre de Notre Dame : « De Marie, on n’en dira jamais assez.",
+   "image": "/images/un-mois-avec-3.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-toutes-les-raisons-d-aimer-marie.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« De Mariam numquam satis », disait le grand saint Bernard, le chantre de Notre Dame : « De Marie, on n’en dira jamais assez. »</p><p>Oui, Marie est une source inépuisable de joie spirituelle. Les raisons de l’aimer et de l’honorer sont si nombreuses qu’on ne parviendra jamais à les énumérer toutes. Chaque fois qu’on en découvre une nouvelle, d’autres surgissent spontanément, comme si c’était sans fin.</p><p>Lorsqu’on pense à Marie, une onde de douceur et de joie nous traverse. On ne se l’explique pas et l’on ne cherche pas à le comprendre : c’est ainsi, et cela nous suffit. Le simple fait d’entendre son nom apaise l’âme et le cœur, ranime l’espérance et éclaire la grisaille du quotidien.</p><p>Tout, en Marie, attire et réchauffe. Elle fait naître en nous ce qu’il y a de meilleur. À son contact, on se sent devenir plus simple, plus vrai. Elle nous élève avec douceur et délicatesse, nous entraînant à nous dépasser dans la joie. Elle réveille les élans les plus purs et les intentions les plus droites. Elle nous apprend la beauté par ce qu’elle est, par son exemple et par tout ce qu’elle inspire.</p><p>Je sais que vous pensez souvent à la Sainte Vierge ; sinon, vous ne seriez pas en train de me lire. Je vous propose un petit exercice : mettez-vous dans la peau d’un artiste et imaginez-vous en train de peindre le visage de Marie. Quels traits allez-vous lui donner ? Chacun lui prête instinctivement les traits d’une personne aimée et idéalement belle. Comme chaque personne est unique — et un monde à elle seule —, les représentations peuvent se ressembler sans jamais être identiques. Pourtant, elles ont toutes un point commun : sur chacune d’elles, Marie affiche un sourire radieux, un sourire qui élève, transporte et réjouit.</p><p>Sainte Bernadette, la voyante de Lourdes, parlait souvent du sourire lumineux de Marie. Elle disait : « Son sourire, je n’en ai jamais vu de pareil. » Pour Bernadette, le sourire de Marie n’était pas seulement beau ; il était profondément personnel et plein de douceur, comme un regard qui parle directement au cœur.</p><p>Oui, nous aimons Marie parce qu’elle nous sourit, à nous pauvres pécheurs qu’elle aime malgré leurs faiblesses, et parce que son sourire nous fait du bien.</p><p>Ô Marie, sourire de Dieu, priez pour nous.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-toutes-les-raisons-d-aimer-marie.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "titre": "Le temps de l’Avent et de Noël",
+ "rubrique": "prier",
+ "description": "Il existe deux généalogies de Jésus ; celle de Matthieu qui part d’Abraham en passant par David pour descendre à Jésus et celle de Luc, qui de Jésus remonte jusqu’à Dieu.",
+ "ancien": [
+  "/newpagec9c60d16"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Décembre",
+   "titre": "Le temps de l’Avent et de Noël",
+   "texte": "Il existe deux généalogies de Jésus ; celle de Matthieu qui part d’Abraham en passant par David pour descendre à Jésus et celle de Luc, qui de Jésus remonte jusqu’à Dieu.",
+   "image": "/images/chapelets-41.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-l-avent-et-noel.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Il existe deux généalogies de Jésus ; celle de Matthieu qui part d’Abraham en passant par David pour descendre à Jésus et celle de Luc, qui de Jésus remonte jusqu’à Dieu. L’une est ascendante, l’autre descendante mais les deux nous renseignent sur les origines humaines et divines de Jésus.</p><p>En effet, dans la généalogie de Matthieu, (généalogie descendante) les origines humaines de Jésus remontent au roi David, fils d’Abraham. Par Joseph, l’époux de Marie, son père aux yeux du monde, Jésus est héritier du roi David et de Jacob. Ainsi se réalise, en partie, ce que l’archange Gabriel dit à Marie : « Le Seigneur Dieu lui donnera le trône de David son père ; il régnera pour toujours sur la maison de Jacob, et son règne n’aura pas de fin. » Jésus est roi, par son origine divine mais aussi parce qu’il est le descendant de David et de Jacob, par Joseph. Il est l’Emmanuel, « Dieu avec nous », qui assume la nature humaine jusqu’à s’inscrire dans une lignée royale.</p><p>La généalogie s’interrompt avec Joseph qui n’a pas engendré Jésus mais qui est « l’époux de Marie, de laquelle fut engendré Jésus. » Par Joseph, Jésus s’inscrit dans une lignée humaine mais selon la chair, il est uniquement Fils de Marie qui L’a conçu du Saint-Esprit. Dans L’Enfance de Jésus, le pape Benoit XVI écrit : « La dernière phrase (de la généalogie de Matthieu) donne une nouvelle formulation de toute la généalogie. Marie est un nouveau commencement. Son enfant ne vient d’aucun homme mais il est une nouvelle création, il a été conçu par l’opération du Saint-Esprit. »</p><p>Jésus est vraiment homme et vraiment Dieu ; les deux natures sont indissociables en lui. Plus encore, comme le démontre la généalogie ascendante de Luc, Jésus, Fils de Dieu, est le nouvel Adam, l’Agneau de Dieu qui prend sur lui les péchés du monde ; par sa Passion, il nous ouvrira les portes de la vie éternelle.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-l-avent-et-noel.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

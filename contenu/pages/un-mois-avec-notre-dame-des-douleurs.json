@@ -1,0 +1,36 @@
+{
+ "titre": "Notre-Dame des Sept Douleurs",
+ "rubrique": "prier",
+ "description": "Un mois de méditations quotidiennes, pour le mois de septembre.",
+ "ancien": [
+  "/nd-des-douleurs"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Septembre",
+   "titre": "Notre-Dame des Sept Douleurs",
+   "texte": "Un mois de méditations quotidiennes, pour le mois de septembre.",
+   "image": "/images/un-mois-avec-10.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-des-douleurs.pdf"
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-des-douleurs.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

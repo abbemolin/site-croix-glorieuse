@@ -1,0 +1,50 @@
+{
+ "titre": "La Passion du Christ, arrêts sur images",
+ "rubrique": "prier",
+ "description": "« Voici l’Agneau de Dieu qui prend sur lui tous les péchés du monde »",
+ "ancien": [
+  "/la-passion-du-christ"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Avril",
+   "titre": "La Passion du Christ, arrêts sur images",
+   "texte": "« Voici l’Agneau de Dieu qui prend sur lui tous les péchés du monde »",
+   "image": "/images/un-mois-avec-16.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-la-passion-du-christ.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« Voici l’Agneau de Dieu qui prend sur lui tous les péchés du monde » a dit Jean-Baptiste de Jésus, il y a trois ans. Et voici l’heure où ces mots trouvent leur accomplissement. Dans son amour pour nous, Jésus prend sur lui tous nos péchés, ceux de l’humanité tout entière, depuis le premier commis par Adam et Eve, jusqu’à ceux de la toute dernière génération.</p><p>Chargé du poids de tous les péchés, Jésus est pris d’une telle angoisse que sa sueur devient comme du sang. Ce phénomène, que la science appelle l’hématidrose, est causé par une situation d’anxiété et de stress d’une particulière intensité.</p><p>De l’extrême détresse de Jésus en ce soir du Jeudi-saint, nous pouvons déduire que : – le péché n’est pas une chose anodine, banale, sans conséquences, mais qu’il constitue une dette personnelle vis-à-vis de Dieu, qui demande à être acquittée : le péché appelle une juste réparation ;</p><p>– le moindre péché étant une offense faite à l’amour infini de Dieu, la dette contractée est si grande et nous si pauvres, que seul Jésus, Dieu fait homme, est en mesure de présenter à son Père cette juste réparation ;</p><p>– que l’amour de Jésus pour son Père et pour nous, est infini car il faut un amour infini pour accepter de prendre sur soi un poids de souffrance incommensurable.</p><p>A plusieurs mystiques, Jésus explique que son agonie au jardin des Oliviers a été le pire moment de toute sa Passion, qu’il y a entrevu toutes les âmes pour lesquelles son sacrifice sera vain et que cette vision a été la cause essentielle de sa terrible agonie. A Josefa Menendez, Jésus dit : « Mon âme triste et désemparée allait souffrir d’une angoisse plus mortelle encore, car sous le poids des iniquités de l’humanité, et en retour de tant de souffrances et de tant d’amour, je ne voyais qu’outrages et ingratitudes. Le Sang qui coulait de tous mes pores et qui jaillirait bientôt de toutes mes blessures resterait inutile pour tant d’âmes… beaucoup se perdraient… d’autres en plus grand nombre m’offenseraient… et des multitudes ne me connaîtraient même pas !… Je répandrais ce Sang pour toutes, et mes mérites seraient offerts à chacune… Sang divin ! Mérites infinis !… inutiles cependant pour tant d’âme !… » (Un appel à l’amour). Sainte Véronique Giuliani écrit à ce sujet : « la terrible agonie au jardin des Oliviers, Notre-Seigneur la subit dans son Cœur jusqu’à son dernier soupir sur la Croix. »</p><p>Dans son agonie, Jésus trouva sa consolation dans la vision de toutes les âmes qui se laisseront racheter par son sacrifice. A sainte Faustine Kowalksa, il dit : « aujourd’hui amène moi les âmes douces et humbles, ainsi que celles des petits enfants et immerge-les dans ma miséricorde. Ces âmes ressemblent le plus à mon Cœur, elles m’ont réconforté dans mon amère agonie ; je les voyais veiller comme des anges terrestres qui veilleront sur mes autels, sur elles je verse des torrents de grâces » (neuvaine à la miséricorde divine).</p><p>Comma Isaac qui s’est couché sur l’autel sachant que son père allait le sacrifier, Jésus s’est donné à son Père pour nous… Et, le Cœur déchiré, comme Abraham, le Père a sacrifié son Fils pour nous… Qui sommes-nous pour que Dieu accepte de payer un tel tribut pour nous ?</p><p>A sainte Angèle de Foligno, Jésus dit : « Ce n’est pas pour rire que je t’ai aimée ; ce n’est pas par grimace que je me suis fait ton serviteur ; ce n’est pas de loin que je t’ai touchée ! »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-la-passion-du-christ.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

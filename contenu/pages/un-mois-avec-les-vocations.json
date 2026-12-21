@@ -1,0 +1,51 @@
+{
+ "titre": "Les vocations sacerdotales et religieuses",
+ "rubrique": "prier",
+ "description": "« Priez le Maître de la moisson d’envoyer des ouvriers dans sa moisson »",
+ "ancien": [
+  "/les-vocations",
+  "/rosaire-vocations/"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Avril",
+   "titre": "Les vocations sacerdotales et religieuses",
+   "texte": "« Priez le Maître de la moisson d’envoyer des ouvriers dans sa moisson »",
+   "image": "/images/un-mois-avec-24.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-les-vocations.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« Priez le Maître de la moisson d’envoyer des ouvriers dans sa moisson » (Mathieu 9, 38). En effet, la moisson est abondante car Dieu a préparé la terre et semé sa Parole ; même sans que l’on s’en rende compte, le Royaume grandit. La Parole, comme la semence, tombe et pousse en donnant 30, 60, 100 pour un ; cela dépend des terrains. Le Christ est venu pour moissonner, pour rendre à son Père la récolte préalablement semée.</p><p>Il appartient à tout serviteur d’entrer dans les soucis du Maître de la moisson, de se sentir personnellement concerné par la vie de l’Eglise et par sa mission dans le monde. Il revient à chacun de se préoccuper que de jeunes adultes de ce temps découvrent l’appel particulier du Seigneur et y répondent.</p><p>« Prier pour les vocations, c’est prier pour une Pentecôte renouvelée sur l’Eglise, afin que le don de l’Esprit étende le Règne à toutes les nations. L’Esprit-Saint n’est jamais refusé à celui qui prie et celui qui prie vraiment l’obtient non pour lui-même mais pour l’Eglise et le monde » (Enzo Bianchi).</p><p>Par Marie, la Reine du clergé, Notre Dame du sacerdoce, demandons avec foi et confiance, un nouveau printemps pour les vocations sacerdotales et religieuses.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-les-vocations.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

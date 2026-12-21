@@ -1,0 +1,50 @@
+{
+ "titre": "Marie, la femme revêtue du soleil",
+ "rubrique": "prier",
+ "description": "Lorsque saint Jean l’Evangéliste compose le livre de l’Apocalypse, l’Eglise fait face à la persécution de Domitien.",
+ "ancien": [
+  "/femme-revetue-du-soleil"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Août",
+   "titre": "Marie, la femme revêtue du soleil",
+   "texte": "Lorsque saint Jean l’Evangéliste compose le livre de l’Apocalypse, l’Eglise fait face à la persécution de Domitien.",
+   "image": "/images/un-mois-avec-20.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-la-femme-revetue-du-soleil.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Lorsque saint Jean l’Evangéliste compose le livre de l’Apocalypse, l’Eglise fait face à la persécution de Domitien. Saint Jean, lui-même, se trouve prisonnier sur l’île de Patmos dans la mer Egée où les Romains déportent leurs prisonniers et les tuent à la tâche dans les mines de fer. Un travail, des conditions de vie si pénibles qu’elles amènent les prisonniers à envier les morts, qu’ils ne tardent d’ailleurs pas à rejoindre.</p><p>C’est dans ce contexte de persécution que saint Jean rédige le dernier livre de la Bible, appelé « L’Apocalypse » ou « Révélation » afin de soutenir l’espérance de ceux qui souffrent en raison de leur appartenance au Christ, et les assurer que la victoire finale sur le mal appartient à l’Agneau sans tache dont le règne inaugurera une ère nouvelle de justice et de paix.</p><p>Dans le chapitre 12, saint Jean présente la figure d’une femme vêtue du soleil qui crie dans les douleurs de l’enfantement. Cette femme majestueuse est une allégorie de l’Eglise en butte à la persécution qui dans la douleur enfante les croyants à la vie divine. Saint Jean traduit par une image ce que Tertullien exprimera plus tard dans une sentence bien connue : « le sang des martyrs est semence de chrétiens. » Dans le même ordre d’idée, le pape saint Paul VI répond un jour à un journaliste qui lui demande « comment se porte l’Eglise » : « elle souffre donc elle va bien ! »</p><p>En cette femme en butte à la persécution, l’Eglise s’est toujours reconnue elle-même en même temps qu’elle y a vu Marie, la Mère de Dieu, dans la conviction que c’est par elle que viendra sa victoire finale. En effet, Marie est la Mère et la figure de l’Eglise, son expression idéale et l’image de ce qu’elle sera une fois que la Rédemption aura été pleinement consommée. Par ailleurs, Marie est la femme dont il est dit dans le livre de la Genèse : « elle t’écrasera la tête et tu la mordras au talon » (Genèse 3, 15).</p><p>« Marie est la raison de toute mon espérance » nous dit le grand saint Bernard. En effet, en Marie, pleinement rachetée, élevée corps et âme au Ciel, à la droite de la Très Sainte Trinité, l’Eglise contemple déjà sa victoire finale qui lui est promise par le Christ lui-même : « les portes de l’enfer ne prévaudront pas contre elle » (Mathieu 16, 18).</p><p>Dans le contexte actuel où tout nous invite au découragement, levons les yeux vers le Ciel d’où nous vient le Salut et contemplons ce signe grandiose qui nous est donné comme la garantie du triomphe final de l’Eglise que Marie confirme elle-même le 13 juillet 1917 à Fatima : « à la fin mon Cœur immaculé triomphera. »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-la-femme-revetue-du-soleil.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

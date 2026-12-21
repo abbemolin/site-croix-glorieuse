@@ -1,0 +1,50 @@
+{
+ "titre": "Allez à Joseph",
+ "rubrique": "prier",
+ "description": "« Allez à Joseph et faites tout ce qu’il vous dira »",
+ "ancien": [
+  "/10"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Mars",
+   "titre": "Allez à Joseph",
+   "texte": "« Allez à Joseph et faites tout ce qu’il vous dira »",
+   "image": "/images/un-mois-avec-27.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-allez-a-joseph.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« Allez à Joseph et faites tout ce qu’il vous dira » (Genèse 41, 55) Telles sont les paroles de pharaon à son peuple qui, en temps de famine, vient lui réclamer du pain. Et pharaon est bien inspiré de confier les destinées de son peuple à Joseph, fils de Jacob : sa gestion avisée permettra de constituer de telles réserves de blé, que tout le peuple pourra traverser sans encombre sept années de disette.</p><p>Ces paroles qui concernent le Joseph du livre de la Genèse, l’Eglise les applique avec bonheur à Joseph, l’humble charpentier de Nazareth, le père nourricier de Jésus, l’époux de Marie. Dans la voix de Pharaon, nous entendons alors résonner celle de Dieu-même qui nous confie aux bons soins « du serviteur prudent et fidèle à qui Il remet sa maison. »</p><p>« Allez à Joseph et faites tout ce qu’il vous dira », dit le Père éternel, « car je lui ai confié ce que j’ai de plus précieux, mon propre Fils et avec Lui tout mon plan de salut pour l’humanité entière. »</p><p>« Allez à Joseph et faites tout ce qu’il vous dira », dit Jésus, « car je m’en suis remis à lui en toute confiance et lui ai obéi comme au Père éternel Lui-même. »</p><p>« Allez à Joseph et faites tout ce qu’il vous dira », dit l’Esprit-Saint, « je lui ai confié, Marie, mon épouse mystique en qui j’ai conçu votre Sauveur. »</p><p>« Allez à Joseph et faites tout ce qu’il vous dira », dit Marie, « je lui ai confié ma destinée, ma vie même ; il m’a aimée plus que sa propre vie et je l’aime en retour de tout l’amour dont Dieu m’ a rendue capable. »</p><p>« Allez à Joseph et faites tout ce qu’il vous dira », dit l’Eglise, « il m’a sauvée des griffes d’Hérode, m’a nourrie, m’a aimée ; sans lui, rien n’aurait été fait de ce qui fut fait par Dieu pour votre salut. »</p><p>Pendant ce mois qui s’ouvre, honorons Joseph, puisque c’est la volonté de Dieu, de Marie, de l’Eglise ; écoutons ce qu’il a à nous dire de Dieu-même et de son plan de salut.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-allez-a-joseph.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

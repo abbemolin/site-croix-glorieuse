@@ -1,0 +1,50 @@
+{
+ "titre": "Le signe de croix",
+ "rubrique": "prier",
+ "description": "Un mois de méditations quotidiennes, pour le mois de janvier.",
+ "ancien": [
+  "/474-le-signe-de-croix"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Janvier",
+   "titre": "Le signe de croix",
+   "texte": "Un mois de méditations quotidiennes, pour le mois de janvier.",
+   "image": "/images/un-mois-avec-4.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-signe-de-croix.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Redécouvrons la beauté cachée d’un geste que nous faisons souvent sans y prêter attention, sans penser à sa signification, souvent machinalement ou distraitement : le Signe de Croix.</p><p>C’est un geste si simple, si sobre qu’il ne prend que quelques secondes. Pourtant il renferme en lui un pouvoir immense, une protection surnaturelle et résume, à lui seul, tout le mystère de notre foi. Bien fait et en toute conscience, il a le pouvoir de transformer notre vie.</p><p>Si seulement nous pouvions réaliser, ne serait-ce que de manière approchante, le trésor que nous tenons entre nos mains par ce petit geste ! Si seulement nous pouvions comprendre quelle arme puissante le Ciel nous a donnée à travers ce geste si ancien et toujours actuel.</p><p>Le Signe de Croix est un acte spirituel riche de sens. Les Saints l’ont vu comme un moyen d’implorer le Ciel, de nous protéger du mal, de rester unis à Dieu à travers le sacrifice du Christ. Dans son journal, mère Teresa de Calcutta écrit : « Le Signe de Croix est un rappel constant de l’amour de Dieu pour nous. Faites-le lentement et avec foi, car il sanctifie tout ce que vous faites. »</p><p>Avant elle, saint Francois de Sales écrivait déjà dans son Introduction à la Vie Dévote : « Ne faites jamais le Signe de Croix avec négligence. Faites-le avec une grande dévotion, car il marque la croix du Christ en vous et vous rend participant à sa souffrance et à sa gloire. »</p><p>Ensemble, avec Marie, réapprenons à bien faire le Signe de Croix afin qu’il transforme nos vies, déclenche en nous une grande soif de sainteté et l’apaise par des torrents d’eau vive. Comme elle le fit avec Berandette à Lourdes en 1858 et les petits voyants de L’île Bouchard en 1947, laissons-la nous enseigner à bien faire le Signe de Croix afin qu’il déploie en nous toute sa puissance salvifique et fasse naitre en nous l’homme nouveau, la femme nouvelle, « nés de l’eau et de l’Esprit-Saint » (Jean 3, 4).</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-signe-de-croix.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

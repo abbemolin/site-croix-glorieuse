@@ -1,0 +1,36 @@
+{
+ "titre": "Notre-Dame d’Akita",
+ "rubrique": "prier",
+ "description": "Un mois de méditations quotidiennes, pour le mois de octobre.",
+ "ancien": [
+  "/rosaire-notre-dame-dakita"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Octobre",
+   "titre": "Notre-Dame d’Akita",
+   "texte": "Un mois de méditations quotidiennes, pour le mois de octobre.",
+   "image": "/images/un-mois-avec-8.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-d-akita.pdf"
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-notre-dame-d-akita.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

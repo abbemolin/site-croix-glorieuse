@@ -1,0 +1,57 @@
+{
+ "titre": "Les litanies du Sacré-Cœur, avec l’abbé Nicolas Tousch",
+ "rubrique": "prier",
+ "description": "Nous commençons aujourd’hui à méditer les litanies du Sacré cœur de Jésus.",
+ "ancien": [
+  "/56-litanies-du-sacre-coeur-tousch"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Juin",
+   "titre": "Les litanies du Sacré-Cœur, avec l’abbé Nicolas Tousch",
+   "texte": "Nous commençons aujourd’hui à méditer les litanies du Sacré cœur de Jésus.",
+   "image": "/images/un-mois-avec-9.webp",
+   "boutons": [
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "En vidéo",
+   "texte": "Regarder",
+   "ancre": "videos"
+  },
+  {
+   "type": "video",
+   "src": "https://www.youtube.com/embed/videoseries?list=PLipPCcg064LBUoffWDSvAG-bBzSONkii-",
+   "titre": "Les litanies du Sacré-Cœur, avec l’abbé Nicolas Tousch"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Nous commençons aujourd’hui à méditer les litanies du Sacré cœur de Jésus. Les litanies sont une forma particulière de prière où l’on reprend des titres attribués à une personne avec l’invocation « ayez pitié de nous » ou « priez pour nous ». Elles constituent une prière méditative répétant les caractéristiques, les qualités d’une personne que l’on aime. Ainsi elle est très efficace pour nous faire entrer dans la contemplation de Dieu qui est tellement grand, bon et infini que nous n’aurons jamais fini de découvrir sa beauté.</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p>Textes : L.D.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

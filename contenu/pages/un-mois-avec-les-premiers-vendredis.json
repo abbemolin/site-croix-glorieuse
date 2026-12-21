@@ -1,0 +1,50 @@
+{
+ "titre": "La communion réparatrice des premiers vendredis",
+ "rubrique": "prier",
+ "description": "« Celui qui mange ma chair et qui boit mon sang a la vie éternelle ; et je le ressusciterai au dernier jour »",
+ "ancien": [
+  "/communion-des-neuf-premiers-vendredis-du-mois"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Juin",
+   "titre": "La communion réparatrice des premiers vendredis",
+   "texte": "« Celui qui mange ma chair et qui boit mon sang a la vie éternelle ; et je le ressusciterai au dernier jour »",
+   "image": "/images/un-mois-avec-7.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-les-premiers-vendredis.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>« Celui qui mange ma chair et qui boit mon sang a la vie éternelle ; et je le ressusciterai au dernier jour » (Jn 6, 54)</p><p>La dévotion au Sacré-Cœur de Jésus, enseignée par le Christ Lui-même à saint Marguerite-Marie, consiste à recevoir la Sainte Eucharistie le premier vendredi du mois pendant neuf mois consécutifs, sans interruption. Cette dévotion doit être faite en esprit de réparation des outrages faits à Jésus-Christ par les hommes qui le rejettent. La promesse principale de Jésus faite à ceux qui offriront cette dévotion est la pénitence finale et l’assurance de mourir en état de grâce.</p><p>Les douze promesses de Jésus pour la dévotion au Sacré-Coeur : Les conditions :</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-les-premiers-vendredis.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

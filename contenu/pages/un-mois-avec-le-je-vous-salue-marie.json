@@ -1,0 +1,62 @@
+{
+ "titre": "La prière du Je vous salue Marie",
+ "rubrique": "prier",
+ "description": "Pour parler de Marie et de sa place dans le plan du salut, je vous propose de vous attarder sur la prière mariale par excellence : le « Je vous salue Marie ».",
+ "ancien": [
+  "/priere-du-je-vous-salue-marie"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Mai",
+   "titre": "La prière du Je vous salue Marie",
+   "texte": "Pour parler de Marie et de sa place dans le plan du salut, je vous propose de vous attarder sur la prière mariale par excellence : le « Je vous salue Marie ».",
+   "image": "/images/un-mois-avec-21.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-je-vous-salue-marie.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Jour après jour",
+   "texte": "Écouter",
+   "ancre": "ecouter"
+  },
+  {
+   "type": "audio",
+   "serie": "un-mois-avec-le-je-vous-salue-marie",
+   "titre": "",
+   "nombre": 31
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Pour parler de Marie et de sa place dans le plan du salut, je vous propose de vous attarder sur la prière mariale par excellence : le « Je vous salue Marie ». Vous la dites certainement tous les jours et, à force de la répéter, vous n’en goutez plus la saveur. Aussi, ensemble, redisons-la, lentement, en insistant sur chaque mot afin d’en saisir toute la profondeur et renouveler ainsi notre dévotion mariale.</p><p>Je vous salue Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes et Jésus, le fruit de vos entrailles, est béni.</p><p>Sainte Marie, Mère de Dieu, priez pour nous pauvres pécheurs maintenant et à l’heure de notre mort. Amen.</p><p>***</p><p>La prière du « Je vous salue » commence par les mots mêmes du message que Dieu adresse à Marie par l’entremise de l’Archange Gabriel lors de l’Annonciation. Dieu, si grand, s’adresse à Marie, si petite (toute sainte qu’elle est !) en la saluant respectueusement et même, joyeusement. Ce n’est pas la salutation d’un Dieu vengeur, sévère, terrifiant mais celle d’un Dieu d’une grande délicatesse, on pourrait presque dire d’une extrême politesse ! Dieu, créateur de l’univers visible et invisible, ne s’impose pas à Marie mais il se communique à elle ; il la respecte dans sa personne tout entière. Il salue cette jeune-fille de Nazareth comme si elle était une grande dame ; probablement que c’était la première fois que quelqu’un se sera adressé à Marie avec une telle déférence, d’où aussi son bouleversement relaté dans l’Evangile. Marie réalise, par ces premiers mots de la salutation de l’Ange, qu’elle a du prix aux yeux de Dieu, qu’elle est une créature aimée de Lui, même si cet amour de Dieu la dépasse complètement ; car, qui est-elle pour faire l’objet d’un tel amour de la part de Dieu ? C’est un mystère insondable !</p><p>En disant : « Je vous salue », nous acceptons l’idée que nous aussi, nous sommes aimés de Dieu ! A travers Marie, cette salutation est adressée à toute l’humanité et à chaque personne en particulier. Je suis, tu es, nous sommes aimés de Dieu ! Je suis, tu es, nous sommes respectés de Lui dans toute l’intégrité de notre personne ! Chacun de nous a du prix aux yeux de Dieu. Avez-vous jamais réalisé que ces trois petits mots constituent un message qui vous est adressé personnellement ? Pensez-y et vous ne direz plus cette prière de la même manière.</p><p>Marie est toute imprégnée des sentiments de Dieu à notre égard. A Lourdes, les premières paroles de Marie à Bernadette furent : « voulez-vous me faire la grâce de venir ici pendant quinze jours ? » Jamais personne auparavant n’avait vouvoyé Bernadette. Personne ne lui avait jamais parlé avec autant d’égards, en ne lui imposant rien mais en sollicitant son bon-vouloir. Elle, si pauvre, si insignifiante ! Bernadette dira : « elle me parlait comme à une personne ». C’était la première fois de sa vie qu’elle se sentait une personne et c’est Dieu, par Marie, qui lui a fait réaliser sa dignité !</p><p>En disant « je vous salue », prenons conscience de notre dignité d’enfant de Dieu. En disant « Marie » laissons-la nous mener à son « oui. »</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-le-je-vous-salue-marie.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

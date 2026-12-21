@@ -1,0 +1,50 @@
+{
+ "titre": "L’amour de Jésus",
+ "rubrique": "prier",
+ "description": "Un mois de méditations quotidiennes, pour le mois de janvier.",
+ "ancien": [
+  "/amour-de-jesus"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Janvier",
+   "titre": "L’amour de Jésus",
+   "texte": "Un mois de méditations quotidiennes, pour le mois de janvier.",
+   "image": "/images/un-mois-avec-15.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-l-amour-de-jesus.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Traiter de l’amour de Jésus est un sujet dérangeant à bien des égards, parce qu’il nous range souvent dans le camp des naïfs, parce qu’il ne donne pas l’occasion de développements théologiques brillants, parce que le sujet peut sembler éculé, parce que notre monde s’accommode mal de l’amour au sens chrétien du terme.</p><p>Pourtant, tout le message de Jésus peut se résumer et se réduire à ce seul mot, l’amour, celui de Dieu pour les hommes, celui des hommes pour Dieu, celui des hommes entre eux pour l’amour de Dieu. Saint Jean nous dit bien : « Dieu est amour » (1 Jean 4, 8) et dans son Evangile, saint Marc nous rapporte les paroles de Jésus : « Le premier commandement, c’est : ‘Ecoute Israël ! Le Seigneur notre Dieu est l’Unique Seigneur ; et tu aimeras le Seigneur ton Dieu de tout ton cœur, de toute ton âme, de tout ton esprit et de toute ta force !’ Voici le second : ‘Tu aimeras ton prochain comme toi-même’. Il n’y a pas de commandement plus grand que ceux-là’ » (Marc 12, 29-31).</p><p>C’est l’amour qui doit embrasser notre relation à Dieu et à notre prochain. Lorsque nous nous trouverons devant Jésus le jour du jugement particulier, nous serons jugés moins sur ce que nous aurons faits que sur l’amour qui l’a motivé. Jean de la Croix nous en avertit : « au soir de notre vie, nous serons jugés sur l’amour » (Maximes et Sentences spirituelles, § 56).</p><p>« Dieu a tant aimé le monde qu’il a donné son fils unique pour que quiconque croit en lui ne périsse pas mais qu’il ait la vie éternelle » (Jean 3, 16). C’est dans un acte d’amour infini que Dieu nous a donné Jésus afin de racheter, par amour, ceux qui étaient perdus et qu’il avait créés. Jésus est la preuve suprême de l’amour de Dieu pour chacun d’entre nous parce qu’il est l’amour, parce qu’il est Dieu, parce qu’Il rend visible le Père qui est amour, parce que, pour nous, « il s’est anéanti, prenant la condition de serviteur, devenant semblable aux hommes. Reconnu homme à son aspect, il s’est abaissé, devenant obéissant jusqu’à la mort, et la mort de la croix » (Philip 2, 7-8).</p><p>En tout, Jésus, nous a devancés par l’exemple. Il n’a pas seulement enseigné ce qu’est le véritable amour de Dieu et du prochain. Il l’a vécu afin que nous trouvions en lui le chemin du véritable amour. L’Incarnation, la Rédemption, la fondation de l’Eglise, les sacrements, les enseignements, sont autant de preuves de l’amour de Jésus pour chacun d’entre nous.</p><p>Pendant ce mois dédié au Sacré-Coeur, le symbole même de l’amour de Dieu, méditons les preuves de son amour que nous donne Jésus jusqu’aux plus extrêmes dans sa Passion. Pourvu qu’un mois suffise !</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-l-amour-de-jesus.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}

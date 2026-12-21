@@ -1,0 +1,50 @@
+{
+ "titre": "Saint Joseph, un homme pour notre temps",
+ "rubrique": "prier",
+ "description": "D’aucuns trouveront surprenant d’affirmer que Saint Joseph est un homme pour notre temps.",
+ "ancien": [
+  "/copie-de-allez-a-joseph"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Un mois avec… · Mars",
+   "titre": "Saint Joseph, un homme pour notre temps",
+   "texte": "D’aucuns trouveront surprenant d’affirmer que Saint Joseph est un homme pour notre temps.",
+   "image": "/images/un-mois-avec-26.webp",
+   "boutons": [
+    {
+     "texte": "Télécharger le livret (PDF)",
+     "lien": "https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-saint-joseph-un-homme-pour-notre-temps.pdf"
+    },
+    {
+     "texte": "Lire la présentation",
+     "lien": "#presentation"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Pour commencer",
+   "texte": "Présentation",
+   "ancre": "presentation"
+  },
+  {
+   "type": "texte",
+   "html": "<p>D’aucuns trouveront surprenant d’affirmer que Saint Joseph est un homme pour notre temps. Il a vécu il y a 2000 ans dans l’effacement, l’oubli de soi, selon des valeurs qui ne sont plus celles d’aujourd’hui. Les artistes l’ont souvent représenté en vieillard. Aux yeux du monde, il n’a posé aucun acte qui pourrait le distinguer et le faire sortir du lot.</p><p>Et pourtant, personne, hormis Jésus et Marie, n’a été plus moderne que lui pour son époque et pour chaque génération jusqu’à la dernière.</p><p>Parmi les raisons qui nous font affirmer qu’il est un homme pour notre temps et que nous développerons pendant ce mois, citons la principale : il a toujours vécu à l’heure de Dieu, qui contemple toute notre histoire dans un éternel présent.</p><p>Parce que Joseph est tout donné à Dieu, tout fondu en lui, parce qu’il est toujours prêt à accomplir sa volonté sur l’heure et en tout point, il est une illustration parfaite des préceptes de l’Évangile, qui valent pour l’éternité.</p><p>Le message que nous délivre Joseph brille d’une telle clarté qu’il illumine chaque époque, la vie de chaque homme, chaque femme, confronté aux difficultés de la vie.</p><p>Joseph, un homme résolument moderne : vous en conviendrez, vous verrez...</p>"
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Le livret du mois</strong><br>Une méditation et une prière pour chaque jour du mois, à imprimer ou à lire sur son téléphone. Textes : L.D.</p><p><a class=\"btn btn-plein\" href=\"https://abbemolin.github.io/sons-croix-glorieuse/un-mois-avec/un-mois-avec-saint-joseph-un-homme-pour-notre-temps.pdf\">Télécharger le livret (PDF)</a></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les « Un mois avec… »",
+     "lien": "/un-mois-avec/"
+    }
+   ]
+  }
+ ]
+}
