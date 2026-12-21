@@ -1,21 +1,110 @@
 {
  "titre": "Baptême",
  "rubrique": "sacrements",
- "description": "",
+ "description": "Faire baptiser son enfant à la paroisse La Croix glorieuse (Strasbourg) : sens du baptême, parrain et marraine, célébration, documents, demande en ligne au moins deux mois avant.",
+ "ancien": [
+  "/baptême"
+ ],
  "blocs": [
   {
+   "type": "entete",
+   "surtitre": "Sacrements",
+   "titre": "Le baptême d’un enfant",
+   "citation": "Allez ! De toutes les nations faites des disciples : baptisez-les au nom du Père, et du Fils, et du Saint-Esprit.",
+   "reference": "Matthieu 28, 19",
+   "texte": "Vous souhaitez faire baptiser votre enfant ? Prenez contact avec la paroisse au moins deux mois avant la date envisagée : un prêtre vous accompagnera dans la préparation.",
+   "boutons": [
+    {
+     "texte": "Demander le baptême",
+     "lien": "#demande"
+    },
+    {
+     "texte": "Parrain et marraine",
+     "lien": "#parrain"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un sacrement",
+   "texte": "Le sens du baptême",
+   "ancre": "sens"
+  },
+  {
    "type": "texte",
-   "html": "<p><em>«Par le baptême, [...] nous pouvons vivre une vie nouvelle, non plus à la merci du mal, du péché et de la mort, mais dans la communion avec Dieu et avec nos frères» Pape François</em></p><p>Le baptême permet à tout être humain de devenir enfant de Dieu. Il efface la faute originelle et fait entrer dans l’Église.</p><h2>Baptême d'un enfant</h2><p><em>Trois temps sont nécessaires :</em></p><h3>L’inscription</h3><p>Quand vous avez choisi une date de baptême, il faut s’inscrire au moins deux mois avant la cérémonie en contactant la paroisse.</p><p>Il faut avoir déjà réfléchi au choix du parrain et de la marraine qui doivent être baptisés, confirmés et avoir plus de 16 ans (au moins l'un des deux).</p><h3>La préparation</h3><p>Elle consiste en plusieurs rendez-vous (au moins deux) avec un prêtre de la paroisse, pour comprendre ce qu’est le baptême et ce à quoi s’engagent les parents. C’est aussi le moment où l’on prépare la cérémonie.</p><h3>La célébration</h3><p>Elle a lieu en général le samedi en fin de matinée ou le dimanche après la messe. Elle dure environ trois quarts d'heure.</p><p>L’enfant devra revêtir au cours de la célébration un vêtement blanc.</p><p>Il est d'usage de faire une offrande d'un montant libre.</p><h2></h2><p></p>"
+   "html": "<p>Le baptême est la porte de la vie chrétienne. Par l’eau et l’Esprit Saint, l’enfant devient enfant de Dieu : il est lavé du péché originel, uni au Christ mort et ressuscité, et entre dans la grande famille de l’Église.</p><p>En demandant le baptême, les parents s’engagent à éduquer leur enfant dans la foi, à lui apprendre à prier et à l’accompagner jusqu’aux autres sacrements. La préparation, avec un prêtre de la paroisse, en au moins deux rendez-vous, aide à comprendre ce don et cet engagement, et à préparer la célébration.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Accompagner l’enfant",
+   "texte": "Parrain et marraine",
+   "ancre": "parrain"
+  },
+  {
+   "type": "encadre",
+   "html": "<p>Le parrain et la marraine aident les parents à transmettre la foi à l’enfant, tout au long de sa vie. C’est pourquoi l’Église demande qu’ils soient eux-mêmes <strong>baptisés et confirmés</strong>, et qu’au moins l’un des deux ait <strong>plus de 16 ans</strong>. Pensez à les choisir avant de vous inscrire.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Le jour du baptême",
+   "texte": "La célébration",
+   "ancre": "celebration"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "horloge",
+     "titre": "Quand ?",
+     "texte": "En général le samedi en fin de matinée, ou le dimanche après la messe."
+    },
+    {
+     "icone": "eau",
+     "titre": "Combien de temps ?",
+     "texte": "Environ trois quarts d’heure."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Le vêtement blanc",
+     "texte": "L’enfant revêt un vêtement blanc au cours de la célébration."
+    },
+    {
+     "icone": "main",
+     "titre": "L’offrande",
+     "texte": "Il est d’usage de faire une offrande, d’un montant libre."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Le dossier",
+   "texte": "Les documents à fournir",
+   "ancre": "documents"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "textes",
+     "titre": "Pour l’enfant",
+     "texte": "Le livret de famille ou un extrait d’acte de naissance."
+    },
+    {
+     "icone": "gens",
+     "titre": "Pour le parrain et la marraine",
+     "texte": "Un certificat de baptême et de confirmation, à demander à leur paroisse de baptême."
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Le baptême aura lieu dans une autre paroisse ?</strong> Si vous habitez ou fréquentez La Croix glorieuse mais que le baptême est célébré ailleurs, l’accord du curé est nécessaire : demandez-le au <a href=\"/contact/\">secrétariat</a>.</p>"
   },
   {
    "type": "formulaire",
    "formulaire": "bapteme",
    "ancre": "demande"
   }
- ],
- "ancien": [
-  "/baptême"
- ],
- "descriptionAuto": "«Par le baptême, [...] nous pouvons vivre une vie nouvelle, non plus à la merci du mal, du péché et de la mort, mais dans la communion avec Dieu et avec…",
- "chapeau": ""
+ ]
 }

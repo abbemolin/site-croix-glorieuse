@@ -362,7 +362,7 @@ export const FORMULAIRES = {
     intro: 'Un prêtre de la paroisse vous répond personnellement, en général sous quelques jours.' },
   contact: { nom: 'Écrire au secrétariat', genre: 'contact', icone: 'courrier', titre: 'Écrire au secrétariat',
     intro: 'Le secrétariat vous répond par e-mail, en général sous quelques jours.' },
-  bapteme: { nom: 'Baptême d\'un enfant', genre: 'demande', icone: 'eau', concerne: 'Prénom de l\'enfant', date: true,
+  bapteme: { nom: 'Baptême d\'un enfant', genre: 'demande', icone: 'eau', concerne: 'Prénom de l\'enfant', date: true, paroissien: true,
     titre: 'Demander le baptême de votre enfant', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
   catechumene: { nom: 'Baptême d\'un adulte', genre: 'demande', icone: 'eau',
     titre: 'Demander le baptême', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet, puis un prêtre vous recontactera.' },
