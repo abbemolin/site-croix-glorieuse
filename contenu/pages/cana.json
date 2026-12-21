@@ -129,6 +129,14 @@
    "recherche": "Cana"
   },
   {
+   "type": "appel",
+   "titre": "En famille, cet été",
+   "texte": "Le camp Caritas : quelques jours au bord de la mer pour les couples et les familles, avec des activités pour les enfants.",
+   "bouton": "Camps et retraites",
+   "lien": "/camps-et-retraites/#familles",
+   "icone": "lieu"
+  },
+  {
    "type": "intertitre",
    "surtitre": "5 · Nous rejoindre",
    "texte": "Rejoindre ou créer une équipe",

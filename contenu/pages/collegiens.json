@@ -115,6 +115,14 @@
    "lien": "{{lien_inscription}}"
   },
   {
+   "type": "appel",
+   "titre": "Cet été : les camps",
+   "texte": "Pour les garçons, les camps Saint-Michel (8–12 ans) et Jean-Paul II (13–17 ans) : deux semaines sous tente, avec les Missionnaires de la Miséricorde Divine.",
+   "bouton": "Camps et retraites",
+   "lien": "/camps-et-retraites/#garcons",
+   "icone": "lieu"
+  },
+  {
    "type": "boutons",
    "boutons": [
     {

@@ -61,7 +61,7 @@
     {
      "icone": "lieu",
      "titre": "Camps d’été",
-     "texte": "En août, les camps des Missionnaires de la Miséricorde Divine : formation, prière et mission, pour les jeunes, les familles et les célibataires."
+     "texte": "En été, les camps de formation et de mission des Missionnaires de la Miséricorde Divine : Spes et Troubadours pour les jeunes, Caritas pour les familles."
     }
    ]
   },
@@ -82,7 +82,7 @@
     },
     {
      "texte": "Les camps d’été",
-     "lien": "https://misericordedivine.fr"
+     "lien": "/camps-et-retraites/#jeunes"
     }
    ]
   },

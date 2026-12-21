@@ -117,6 +117,14 @@
    "recherche": "aumônerie"
   },
   {
+   "type": "appel",
+   "titre": "Cet été : les camps",
+   "texte": "Pour les garçons de 13 à 17 ans, le camp Jean-Paul II ; dès 17 ans, les retraites de saint Ignace.",
+   "bouton": "Camps et retraites",
+   "lien": "/camps-et-retraites/",
+   "icone": "lieu"
+  },
+  {
    "type": "bandeau",
    "surtitre": "Inscriptions 2026-2027",
    "titre": "Rejoindre l’aumônerie",

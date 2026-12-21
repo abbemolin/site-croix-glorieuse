@@ -112,6 +112,18 @@
        "lien": "/cor-unum/"
       }
      ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camps et retraites",
+       "texte": "Cet été, les camps Spes et Troubadours ; toute l’année, les retraites de saint Ignace.",
+       "bouton": "Découvrir",
+       "lien": "/camps-et-retraites/#jeunes",
+       "icone": "lieu"
+      }
+     ]
     }
    ]
   },

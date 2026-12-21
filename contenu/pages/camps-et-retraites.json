@@ -1,0 +1,200 @@
+{
+ "titre": "Camps et retraites",
+ "rubrique": "former",
+ "description": "Camps d’été des Missionnaires de la Miséricorde Divine pour les garçons (Saint-Michel, Jean-Paul II), les jeunes (Spes, Troubadours) et les familles (Caritas), et retraites de saint Ignace.",
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Pour tous",
+   "titre": "Camps et retraites",
+   "citation": "Venez à l’écart dans un endroit désert, et reposez-vous un peu.",
+   "reference": "Marc 6, 31",
+   "texte": "Chaque été, et plusieurs fois dans l’année, les Missionnaires de la Miséricorde Divine, qui servent notre paroisse, proposent des camps pour tous les âges et des retraites spirituelles.",
+   "boutons": [
+    {
+     "texte": "Les camps",
+     "lien": "#garcons"
+    },
+    {
+     "texte": "Les retraites",
+     "lien": "#retraites"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "8–17 ans",
+     "texte": "camps pour les garçons"
+    },
+    {
+     "valeur": "18 ans et +",
+     "texte": "camps pour les jeunes"
+    },
+    {
+     "valeur": "Familles",
+     "texte": "un camp pour tous"
+    },
+    {
+     "valeur": "5 jours",
+     "texte": "de retraite en silence"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pour les garçons",
+   "texte": "Camps sous tente, en juillet",
+   "ancre": "garcons"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Deux semaines de vie en plein air, de jeux, de sport et de vie d’équipe, rythmées par la messe quotidienne et la prière, autour d’un grand thème qui change chaque année.</p>"
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camp Saint-Michel",
+       "texte": "Garçons de 8 à 12 ans · 16 jours sous tente, dans le Centre-Ouest de la France · grands jeux, tournois, veillées et spectacle de fin de camp.",
+       "bouton": "Découvrir le camp Saint-Michel",
+       "lien": "https://misericordedivine.fr/activites/camp-st-michel/",
+       "icone": "lieu"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camp Jean-Paul II",
+       "texte": "Garçons de 13 à 17 ans · 16 jours sous tente, près de l’abbaye de Fontgombault · sport, vie d’équipe, veillées et chapelet.",
+       "bouton": "Découvrir le camp Jean-Paul II",
+       "lien": "https://misericordedivine.fr/activites/camp-jp2/",
+       "icone": "lieu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Pour les jeunes",
+   "texte": "Se former et annoncer le Christ",
+   "ancre": "jeunes"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Pour les étudiants et les jeunes professionnels : des camps de formation et de mission, dans la joie de la vie fraternelle et la beauté de la liturgie.</p>"
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camp Spes",
+       "texte": "À partir de 18 ans · une semaine en août, près de Toulon · formation le matin, mission sur les plages l’après-midi, louange et conférences le soir.",
+       "bouton": "Découvrir le camp Spes",
+       "lien": "https://misericordedivine.fr/activites/camp-spes/",
+       "icone": "lieu"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camp des Troubadours",
+       "texte": "De 18 à 24 ans · une dizaine de jours en Alsace, fin juillet · un spectacle chanté et joué sur les parvis des églises, et la mission de rue.",
+       "bouton": "Découvrir le camp des Troubadours",
+       "lien": "https://misericordedivine.fr/activites/camp-des-troubadours/",
+       "icone": "lieu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Pour les familles",
+   "texte": "Le camp Caritas",
+   "ancre": "familles"
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Pour les couples, les familles avec leurs enfants (accueillis de 0 à 17 ans, avec des activités adaptées) et les célibataires de plus de 25 ans : quelques jours en août au bord de la mer, près de Toulon, pour se former, prier et aller annoncer le Christ ensemble.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "appel",
+       "titre": "Camp Caritas",
+       "texte": "Familles, couples et célibataires · fin août, à La Seyne-sur-Mer.",
+       "bouton": "Découvrir le camp Caritas",
+       "lien": "https://misericordedivine.fr/activites/camp-caritas/",
+       "icone": "lieu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Pour tous",
+   "texte": "Les retraites de saint Ignace",
+   "ancre": "retraites"
+  },
+  {
+   "type": "colonnes",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Cinq jours <strong>en silence</strong> pour suivre les <strong>Exercices spirituels de saint Ignace</strong> : approfondir sa foi, faire le point sur sa vie et l’orienter à la suite du Christ. Elles sont prêchées par des prêtres de la communauté, dans des maisons religieuses ou des abbayes, plusieurs fois par an. Certaines sessions sont réservées aux jeunes hommes.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "html",
+       "css": ".rt-dates{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);padding:18px 20px;box-shadow:var(--ombre)}.rt-dates h3{margin:0 0 .6em}.rt-dates ol{list-style:none;margin:0 0 1em;padding:0}.rt-dates li{display:grid;gap:2px;padding:10px 0;border-top:1px solid var(--ligne)}.rt-dates li:first-child{border-top:0;padding-top:0}.rt-dates li[hidden]{display:none}.rt-dates strong{color:var(--bordeaux)}.rt-dates span{font-size:.92rem}.rt-dates em{font-style:normal;font-size:.8rem;color:var(--or-f);font-weight:600}",
+       "html": "<div class=\"rt-dates\"><h3>Prochaines retraites</h3><ol><li data-fin=\"2026-12-30\"><strong>26 – 30 décembre 2026</strong><span>Saint-Prix (Val-d’Oise)</span><em>Pour tous, dès 17 ans</em></li><li data-fin=\"2027-04-23\"><strong>19 – 23 avril 2027</strong><span>Rochefort-du-Gard, près d’Avignon</span><em>Pour tous, dès 17 ans</em></li><li data-fin=\"2027-07-09\"><strong>5 – 9 juillet 2027</strong><span>Rochefort-du-Gard, près d’Avignon</span><em>Pour tous, dès 17 ans</em></li><li data-fin=\"2027-07-30\"><strong>26 – 30 juillet 2027</strong><span>Abbaye de Fontgombault (Indre)</span><em>Jeunes hommes de 17 à 35 ans</em></li><li data-fin=\"2027-08-20\"><strong>16 – 20 août 2027</strong><span>Abbaye de Bellefontaine (Maine-et-Loire)</span><em>Jeunes hommes, dès 17 ans</em></li></ol><p class=\"rt-vide\" hidden>Les prochaines dates seront bientôt annoncées.</p><p><a class=\"btn btn-plein\" href=\"https://misericordedivine.fr/activites/retraites-st-ignace/\">Dates et inscriptions</a></p></div>\n<script>(function(){var d=new Date(),a=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),s=document.currentScript.previousElementSibling,n=0;s.querySelectorAll('[data-fin]').forEach(function(l){if(l.dataset.fin<a)l.hidden=true;else n++});if(!n)s.querySelector('.rt-vide').hidden=false})();</script>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "html": "<p><strong>Inscriptions.</strong> Les dates, les tarifs et les inscriptions de chaque camp et retraite sont sur le site des Missionnaires de la Miséricorde Divine. Les places partent vite : mieux vaut s’inscrire dès l’ouverture, au printemps. Pour toute question, vous pouvez aussi écrire au secrétariat.</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Toutes les activités des Missionnaires",
+     "lien": "https://misericordedivine.fr"
+    },
+    {
+     "texte": "Écrire au secrétariat",
+     "lien": "/contact/"
+    }
+   ]
+  }
+ ]
+}
