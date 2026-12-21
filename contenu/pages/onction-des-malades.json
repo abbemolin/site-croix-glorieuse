@@ -1,7 +1,7 @@
 {
  "titre": "Onction des malades",
  "rubrique": "sacrements",
- "description": "L’onction des malades à la paroisse La Croix glorieuse (Strasbourg) : sens du sacrement, qui peut le recevoir, demander la visite d’un prêtre à domicile, à l’hôpital ou en EHPAD.",
+ "description": "L’onction des malades à la paroisse La Croix glorieuse (Strasbourg) : un sacrement pour les malades gravement atteints ; demander la visite d’un prêtre à domicile, à l’hôpital ou en EHPAD.",
  "ancien": [
   "/onction-des-malades"
  ],
@@ -12,7 +12,7 @@
    "titre": "L’onction des malades",
    "citation": "Si l’un de vous est malade, qu’il appelle ceux qui exercent dans l’Église la fonction d’Anciens : ils prieront sur lui après lui avoir fait une onction d’huile au nom du Seigneur.",
    "reference": "Jacques 5, 14",
-   "texte": "Le sacrement que le Christ offre à ceux qui sont éprouvés par la maladie ou le grand âge. Un prêtre de la paroisse peut venir vous le donner.",
+   "texte": "Le sacrement que le Christ offre à ceux qui sont atteints d’une maladie grave. Un prêtre de la paroisse peut venir vous le donner.",
    "boutons": [
     {
      "texte": "Demander la visite d’un prêtre",
@@ -45,23 +45,18 @@
    "items": [
     {
      "icone": "coeur",
-     "titre": "Les malades",
-     "texte": "Toute personne dont la santé est gravement atteinte par la maladie."
-    },
-    {
-     "icone": "gens",
-     "titre": "Les personnes âgées",
-     "texte": "Celles dont les forces déclinent, même sans maladie grave."
+     "titre": "Une maladie grave",
+     "texte": "L’onction est donnée à ceux dont la santé est gravement atteinte par la maladie."
     },
     {
      "icone": "croix",
-     "titre": "Avant une opération",
-     "texte": "Quand une intervention importante se prépare."
+     "titre": "Avant une opération grave",
+     "texte": "Quand une intervention importante est rendue nécessaire par une maladie grave."
     },
     {
      "icone": "etoile",
      "titre": "Plusieurs fois",
-     "texte": "On peut le recevoir de nouveau si la maladie s’aggrave ou lors d’une nouvelle maladie."
+     "texte": "On peut la recevoir de nouveau si la maladie s’aggrave, ou lors d’une nouvelle maladie grave."
     }
    ]
   },
