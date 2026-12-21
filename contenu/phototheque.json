@@ -537,11 +537,6 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-10.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-11.webp": {
   "etiquettes": [
    "Art sacré"
@@ -572,11 +567,6 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-3.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-4.webp": {
   "etiquettes": [
    "Art sacré"
@@ -603,6 +593,11 @@
   ]
  },
  "/images/saint-joseph-9.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-10.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -850,6 +845,118 @@
  "/images/un-mois-avec-toutes-les-raisons-d-aimer-marie-1.webp": {
   "etiquettes": [
    "Art sacré"
+  ]
+ },
+ "/images/photo-1.webp": {
+  "alt": "M7A9596",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy",
+   "Église Saint-Louis",
+   "Messes"
+  ]
+ },
+ "/images/photo-2.webp": {
+  "alt": "M7A9588",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-3.webp": {
+  "alt": "M7A9577",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy",
+   "Messes",
+   "Église Saint-Louis"
+  ]
+ },
+ "/images/photo-4.webp": {
+  "alt": "M7A9575",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Église Saint-Louis",
+   "Messes",
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-5.webp": {
+  "alt": "M7A9567",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy",
+   "Messes"
+  ]
+ },
+ "/images/photo-6.webp": {
+  "alt": "M7A9565",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Église Saint-Louis",
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-7.webp": {
+  "alt": "M7A9562",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Église Saint-Louis",
+   "Messes"
+  ]
+ },
+ "/images/photo-8.webp": {
+  "alt": "M7A9562 2",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/photo-9.webp": {
+  "alt": "M7A9557",
+  "le": "2026-12-21"
+ },
+ "/images/photo-10.webp": {
+  "alt": "M7A9554",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-11-2880b.webp": {
+  "alt": "M7A9545",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-11-0da5a.webp": {
+  "alt": "M7A9543",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Église Saint-Louis",
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-11-fc39e.webp": {
+  "alt": "M7A9511",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-11-e019d.webp": {
+  "alt": "M7A9492",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
+  ]
+ },
+ "/images/photo-11-b931a.webp": {
+  "alt": "M7A9478",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mgr Delannoy"
   ]
  }
 }
