@@ -61,7 +61,22 @@
     let vu = false; try { vu = localStorage.getItem(cle) === '1'; } catch (e) { /* rien */ }
     if (!vu) {
       const fermerPop = () => { pop.hidden = true; document.body.style.overflow = ''; try { localStorage.setItem(cle, '1'); } catch (e) { /* rien */ } };
-      setTimeout(() => { pop.hidden = false; document.body.style.overflow = 'hidden'; $('.popup-fermer', pop).focus(); }, 600);
+      const ouvrirPop = () => { pop.hidden = false; document.body.style.overflow = 'hidden'; $('.popup-fermer', pop).focus(); };
+      const cadre = $('iframe[data-code]', pop);
+      if (!cadre) setTimeout(ouvrirPop, 600);
+      else {
+        // HTML collé : chargé seulement si la fenêtre doit s'afficher, montré une fois sa hauteur connue (4 s au plus)
+        let ouvert = false, h = 0;
+        const montrerPop = () => { if (ouvert) return; ouvert = true; pop.classList.remove('popup-attend'); ouvrirPop(); };
+        addEventListener('message', (e) => {
+          const m = e.data; if (e.source !== cadre.contentWindow || !m || !m.popup) return;
+          if (m.fermer) fermerPop();
+          if (m.vu) { try { localStorage.setItem(cle, '1'); } catch (x) { /* rien */ } }
+          // Après la première mesure, la hauteur ne fait que grandir (pas de va-et-vient avec les hauteurs en « vh »)
+          if (m.hauteur > 0) { if (m.hauteur > h) { h = m.hauteur; cadre.style.height = h + 'px'; } montrerPop(); }
+        });
+        setTimeout(() => { pop.classList.add('popup-attend'); pop.hidden = false; cadre.srcdoc = cadre.dataset.code; setTimeout(montrerPop, 4000); }, 600);
+      }
       $('.popup-fermer', pop).addEventListener('click', fermerPop);
       pop.addEventListener('click', (e) => { if (e.target === pop) fermerPop(); });
       $$('.popup-btn', pop).forEach((b) => b.addEventListener('click', () => { try { localStorage.setItem(cle, '1'); } catch (e) { /* rien */ } }));
