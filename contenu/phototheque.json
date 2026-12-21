@@ -537,11 +537,6 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-11.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-12.webp": {
   "etiquettes": [
    "Art sacré"
@@ -563,11 +558,6 @@
   ]
  },
  "/images/saint-joseph-2.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
- "/images/saint-joseph-4.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -598,6 +588,11 @@
   ]
  },
  "/images/saint-joseph-10.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-11.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -958,5 +953,75 @@
   "etiquettes": [
    "Mgr Delannoy"
   ]
+ },
+ "/images/40-heures-1.webp": {
+  "alt": "Exaltación de la Eucaristía, Iglesia de Santa María Magdalena (Sevilla)",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Adoration",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Jl FilpoC",
+   "licence": "CC BY-SA 4.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Exaltaci%C3%B3n_de_la_Eucarist%C3%ADa,_Iglesia_de_Santa_Mar%C3%ADa_Magdalena_(Sevilla).jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/laudes-et-vepres-1.webp": {
+  "alt": "Graduale Aboense 2",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Messes",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Auteur inconnu",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Graduale_Aboense_2.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/chapelet-1.webp": {
+  "alt": "St Valentine receiving a rosary from the hands of the Virginlabel QS:Len,\"St Valentine receiving a rosary from the hands",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Art sacré",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "David Teniers III",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:St-Valentine-Kneeling-In-Supplication.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/neuvaines-7.webp": {
+  "alt": "Duerer-Prayer",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Art sacré",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Auteur inconnu",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Duerer-Prayer.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/lettres-a-marie-1.webp": {
+  "alt": "Madonna and Child with Donor label QS:Lit,\"Madonna con bambino e donatore\" label QS:Lfr,\"Vierge à l'enfant avec un donat",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Art sacré",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Master of the View of Saint Gudula",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:03gudulf.jpg",
+   "source": "Wikimedia Commons"
+  }
  }
 }
