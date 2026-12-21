@@ -78,8 +78,17 @@
    "ancre": "profession"
   },
   {
+   "type": "evenement",
+   "surtitre": "Prochaine profession de foi",
+   "titre": "Profession de foi",
+   "icone": "coeur",
+   "sinon": "Date annoncée prochainement",
+   "agenda": "Profession de foi",
+   "veille": "Retraite de profession de foi"
+  },
+  {
    "type": "texte",
-   "html": "<p>Ces deux années au collège préparent les jeunes à la <strong>profession de foi</strong>, célébrée à la fin de la 3e : devant la communauté, ils redisent personnellement la foi de leur baptême. La date de la célébration est donnée dans l’agenda.</p>"
+   "html": "<p>Ces deux années au collège préparent les jeunes à la <strong>profession de foi</strong>, célébrée à la fin de la 3e : devant la communauté, ils redisent personnellement la foi de leur baptême.</p>"
   },
   {
    "type": "encadre",

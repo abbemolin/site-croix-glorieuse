@@ -155,6 +155,23 @@
    "html": "<p>Pour demander l’un de ces sacrements, il suffit de le cocher dans le formulaire d’inscription : le dossier est ouvert pour vous.</p>"
   },
   {
+   "type": "evenement",
+   "surtitre": "Prochaine première communion",
+   "titre": "Première communion",
+   "icone": "croix",
+   "sinon": "Date annoncée prochainement",
+   "agenda": "Première communion"
+  },
+  {
+   "type": "evenement",
+   "surtitre": "Prochaine profession de foi",
+   "titre": "Profession de foi",
+   "icone": "coeur",
+   "sinon": "Date annoncée prochainement",
+   "agenda": "Profession de foi",
+   "veille": "Retraite de profession de foi"
+  },
+  {
    "type": "encadre",
    "couleur": "doux",
    "html": "<p><strong>Le catéchisme est ouvert à tous les enfants</strong>, paroissiens ou non. En revanche, <strong>la première communion, la profession de foi et la confirmation des enfants sont réservées aux paroissiens</strong> de La Croix glorieuse, c’est-à-dire les familles qui participent habituellement à la messe et à la vie de la paroisse. Les autres familles sont invitées à recevoir ces sacrements dans leur paroisse.</p>"

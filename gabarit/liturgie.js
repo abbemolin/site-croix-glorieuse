@@ -620,6 +620,31 @@
     fetes().then(function(){ if(couvert[a1]) faire(); });
   }
 
+  /* =================== Encart « prochaine date » (profession de foi, première communion, confirmation…) =================== */
+  var evts=document.querySelectorAll("[data-evenement]");
+  if(evts.length){
+    var e1=cleJour(new Date());
+    var premier=function(re,debut,fin){
+      var r=null; joursEntre(debut,fin).some(function(j){ var c=cache[j]||{heures:[],fetes:[]};
+        return (c.heures||[]).some(function(h){ if(h.k.annule||h.k.alerte||!re.test(norm(h.t))) return false; r=[j,h]; return true; }) ||
+          (c.fetes||[]).some(function(t){ if(!re.test(norm(t))) return false; r=[j,{t:t,journee:true,lieu:"",k:{}}]; return true; }); }); return r;
+    };
+    var quand=function(x){ var j=x[0], h=x[1]; return maj(dateLongue(j,true))+(h.journee?"":" à "+heure(h.d)); };
+    charger(e1,ajout(e1,400)).then(function(){
+      evts.forEach(function(z){
+        var d={}; try{ d=JSON.parse(z.dataset.evenement); }catch(e){}
+        if(!d.m) return;
+        var x=premier(new RegExp(d.m),e1,ajout(e1,400)); if(!x) return;
+        z.querySelector(".evt-date").innerHTML="<strong>"+esc(quand(x))+"</strong>"+(x[1].lieu?"<br>"+esc(x[1].lieu):x[1].journee?"<br>"+esc(x[1].t):"");
+        z.classList.add("evt-ok");
+        if(d.a){
+          var y=premier(new RegExp(d.a),ajout(x[0],-30),x[0]), p=z.querySelector(".evt-annexe");
+          if(y){ p.innerHTML=esc(d.at||y[1].t)+" : "+esc(quand(y))+(y[1].lieu?", "+esc(y[1].lieu):""); p.hidden=false; }
+        }
+      });
+    },function(){});
+  }
+
   /* =================== Ouverture de l'église (bénévoles + offices de l'agenda) =================== */
   var ouvs=document.querySelectorAll("[data-ouverture]");
   if(ouvs.length){

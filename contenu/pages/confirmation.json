@@ -126,6 +126,14 @@
    "ancre": "celebration"
   },
   {
+   "type": "evenement",
+   "surtitre": "Prochaine confirmation",
+   "titre": "Confirmation",
+   "icone": "etoile",
+   "sinon": "Date annoncée prochainement",
+   "agenda": "Confirmation"
+  },
+  {
    "type": "pictos",
    "items": [
     {

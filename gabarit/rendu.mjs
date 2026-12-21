@@ -48,6 +48,8 @@ let DIMS = {}, PHOTOS = {}, PAGES = {};
 // Valeurs écrites une seule fois (site.json → inscriptions) et reprises partout par des jetons :
 // {{annee_inscriptions}} (ex. 2026-2027) et {{lien_inscription}} (formulaire d'inscription au catéchisme).
 let JETONS = {};
+// « Profession de foi » → ^professions? des? fois? (sans accents, singulier ou pluriel, en début de titre)
+export const motifAgenda = (t) => { const n = String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, "'").trim(); return n ? '^' + n.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/s$/, '') + 's?').join('\\s+') : ''; };
 export const jetons = (t) => String(t ?? '').replace(/\{\{(annee_inscriptions|lien_inscription)\}\}/g, (m) => (JETONS[m] !== undefined ? JETONS[m] : m));
 export function preparer(ctx) {
   DIMS = ctx.dims || {}; PHOTOS = ctx.photos || {}; PAGES = ctx.pages || {};
@@ -189,6 +191,13 @@ export function bloc(b, ctx) {
       return formulaire(b, ctx);
     case 'appel':
       return appel(b);
+    case 'evenement': {
+      // b.agenda / b.veille : titres de l'agenda en clair (éditeur) ; b.motif / b.annexe : expressions régulières.
+      // Encart « prochaine date » lu dans l'agenda Google (liturgie.js) : premier événement dont le titre commence par b.motif ;
+      // b.annexe : un second événement à signaler (ex. la retraite), cherché dans les 30 jours avant.
+      const d = attr(JSON.stringify({ m: b.motif || motifAgenda(b.agenda), a: b.annexe || motifAgenda(b.veille), at: b.annexe_titre || b.veille || '' }));
+      return `<section class="b-evt" data-evenement="${d}"${b.ancre ? ` id="${attr(b.ancre)}"` : ''}><span class="evt-ic">${icone(b.icone || 'horloge', 24)}</span><div class="evt-corps"><span class="surtitre-s">${inl(b.surtitre || 'Prochaine date')}</span><h3>${inl(b.titre || '')}</h3><p class="evt-date">${inl(b.sinon || 'Date annoncée prochainement')}</p><p class="evt-annexe" hidden></p></div></section>`;
+    }
     case 'prochaines': {
       const q = b.recherche || (b.motifs || [])[0] || '';
       return `<section class="b-prochaines" data-prochaines="${attr(JSON.stringify(b.motifs || []))}" hidden aria-label="${attr(b.titre || 'Prochaines dates')}">${b.titre === '' ? '' : `<h2>${inl(b.titre || 'Prochaines dates')}</h2>`}${b.note ? `<p class="pd-note">${inl(b.note)}</p>` : ''}<div class="pd-jours"></div><div class="pd-pied"><button type="button" class="btn pd-plus" hidden>Afficher plus</button>${lien('/horaires/?q=' + encodeURIComponent(q.replace(/[\^$\\]|\\b/g, '')), 'Voir tout dans l\'agenda →')}</div></section>`;
@@ -537,7 +546,7 @@ ${og ? `<meta property="og:image" content="${attr(site.url + og)}">` : ''}
 <link rel="stylesheet" href="/statique/style.css?v=${site.version || 1}">
 <script src="/statique/lecteur.js?v=${site.version || 1}" defer></script>
 <script src="/statique/site.js?v=${site.version || 1}" defer></script>
-${/data-(aujourdhui|agenda|textes-jour|prochaines|ouverture)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
+${/data-(aujourdhui|agenda|textes-jour|prochaines|ouverture|evenement)/.test(corps) ? `<script src="/statique/liturgie.js?v=${site.version || 1}" defer></script>` : ''}
 ${/data-quarante/.test(corps) ? `<script src="/statique/quarante.js?v=${site.version || 1}" defer></script>` : ''}
 ${scripts}
 </head>
