@@ -748,7 +748,7 @@ ${listeArticles(liste, ctx, { parPage: 12 })}
   return gabarit({ site: ctx.site, titre: 'Actualités', description: 'Les articles de la paroisse La Croix glorieuse : enseignements, vie de la paroisse, saints et dévotions.', chemin: ctx.chemin, corps, actif: 'paroisse' });
 }
 export function pageArticle(a, ctx) {
-  const corps = `<article class="conteneur etroit">
+  const corps = `<article class="conteneur etroit" data-visionneuse>
 <nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › ${lien('/actualites/', 'Actualités')} › <span aria-current="page">${inl(a.titre)}</span></nav>
 <p class="a-meta">${a.rubrique ? `<span class="puce">${inl(a.rubrique)}</span> ` : ''}<time datetime="${a.date}">${dateLongue(a.date)}</time>${a.auteur ? ` · ${inl(a.auteur)}` : ''}</p>
 <h1>${inl(a.titre)}</h1>

@@ -85,24 +85,55 @@
   }
 
   /* ---------- galerie / visionneuse ---------- */
+  // Plein écran, flèches, glisser du doigt, compteur et légende ; pas de téléchargement (clic droit, glisser, appui long bloqués)
   let vision = null;
-  const fermerVision = () => { if (vision) { vision.el.remove(); vision.retour?.focus(); vision = null; document.body.style.overflow = ''; } };
+  const fermerVision = () => {
+    if (!vision) return;
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    vision.el.remove(); vision.retour?.focus(); vision = null; document.body.style.overflow = '';
+  };
   const montrer = (imgs, n, retour) => {
     fermerVision();
-    const el = document.createElement('div'); el.className = 'visionneuse'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Photo agrandie');
-    el.innerHTML = '<img alt=""><button class="v-fermer" aria-label="Fermer">×</button><button class="v-prec" aria-label="Photo précédente">‹</button><button class="v-suiv" aria-label="Photo suivante">›</button>';
-    const img = $('img', el);
-    const aller = (k) => { n = (k + imgs.length) % imgs.length; img.src = imgs[n].src; img.alt = imgs[n].alt; };
+    const el = document.createElement('div'); el.className = 'visionneuse'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Photo agrandie'); el.tabIndex = -1;
+    el.innerHTML = '<figure class="v-cadre"><img alt="" draggable="false"><span class="v-voile" aria-hidden="true"></span></figure><p class="v-legende" aria-live="polite"></p><span class="v-compte"></span>'
+      + '<button class="v-ecran" aria-label="Plein écran" title="Plein écran"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>'
+      + '<button class="v-fermer" aria-label="Fermer" title="Fermer (Échap)">×</button><button class="v-prec" aria-label="Photo précédente">‹</button><button class="v-suiv" aria-label="Photo suivante">›</button>';
+    const img = $('img', el), leg = $('.v-legende', el), cpt = $('.v-compte', el);
+    const legende = (i) => i.closest('figure')?.querySelector('figcaption')?.textContent.trim() || i.alt || '';
+    const aller = (k) => {
+      n = (k + imgs.length) % imgs.length; const i = imgs[n];
+      img.classList.remove('v-pret'); img.src = i.currentSrc || i.src; img.alt = i.alt;
+      leg.textContent = legende(i); leg.hidden = !leg.textContent; cpt.textContent = imgs.length > 1 ? (n + 1) + ' / ' + imgs.length : '';
+      [n + 1, n - 1].forEach((j) => { const x = imgs[(j + imgs.length) % imgs.length]; if (x) new Image().src = x.currentSrc || x.src; });   // préchargement
+    };
+    img.addEventListener('load', () => img.classList.add('v-pret'));
     $('.v-fermer', el).onclick = fermerVision; $('.v-prec', el).onclick = () => aller(n - 1); $('.v-suiv', el).onclick = () => aller(n + 1);
-    el.addEventListener('click', (e) => { if (e.target === el) fermerVision(); });
-    el.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') aller(n - 1); if (e.key === 'ArrowRight') aller(n + 1); });
-    let x0; el.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-    el.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) aller(n + (d < 0 ? 1 : -1)); });
+    const ecran = $('.v-ecran', el);
+    if (!el.requestFullscreen) ecran.hidden = true;
+    ecran.onclick = () => (document.fullscreenElement ? document.exitFullscreen() : el.requestFullscreen()).catch(() => {});
+    el.addEventListener('click', (e) => { if (e.target === el || e.target.classList.contains('v-cadre')) fermerVision(); });
+    el.addEventListener('contextmenu', (e) => e.preventDefault());
+    el.addEventListener('dragstart', (e) => e.preventDefault());
+    el.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') aller(n - 1); if (e.key === 'ArrowRight') aller(n + 1); if (e.key === 'Tab') { e.preventDefault(); const b = $$('button:not([hidden])', el); b[(b.indexOf(document.activeElement) + (e.shiftKey ? -1 : 1) + b.length) % b.length].focus(); } });
+    let x0, y0; el.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    el.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) aller(n + (dx < 0 ? 1 : -1)); else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) fermerVision(); });
     if (imgs.length < 2) { $('.v-prec', el).hidden = true; $('.v-suiv', el).hidden = true; }
     document.body.append(el); document.body.style.overflow = 'hidden'; aller(n); $('.v-fermer', el).focus();
     vision = { el, retour };
   };
+  // Articles : toutes les photos (en-tête, photos, galeries, photos dans le texte) s'ouvrent dans une même visionneuse
+  $$('[data-visionneuse]').forEach((art) => {
+    const imgs = $$('img', art).filter((i) => !i.closest('a') && !i.closest('.b-tuiles') && (i.naturalWidth || +i.getAttribute('width') || 300) >= 200);
+    imgs.forEach((i, k) => {
+      const cible = i.closest('.g-item') || i;
+      cible.classList.add('v-agrandir');
+      if (cible === i) { i.tabIndex = 0; i.setAttribute('role', 'button'); i.setAttribute('aria-label', 'Agrandir la photo' + (i.alt ? ' : ' + i.alt : '')); }
+      cible.addEventListener('click', () => montrer(imgs, k, cible));
+      cible.addEventListener('keydown', (e) => { if (cible === i && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); montrer(imgs, k, cible); } });
+    });
+  });
   $$('[data-galerie]').forEach((g) => {
+    if (g.closest('[data-visionneuse]')) return;
     const imgs = $$('img', g);
     $$('.g-item', g).forEach((b) => b.addEventListener('click', () => montrer(imgs, +b.dataset.n, b)));
   });
