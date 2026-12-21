@@ -1,0 +1,37 @@
+{
+ "titre": "Avec les enfants de l’école Herrade de Landsberg",
+ "rubrique": "prier",
+ "description": "Le chemin de croix prié et lu par les enfants de l’école.",
+ "image": "/images/chemin-de-croix-2.webp",
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Chemin de Croix",
+   "titre": "Avec les enfants de l’école Herrade de Landsberg",
+   "texte": "Le chemin de croix prié et lu par les enfants de l’école.",
+   "image": "/images/chemin-de-croix-2.webp",
+   "boutons": []
+  },
+  {
+   "type": "intertitre",
+   "texte": "En vidéo"
+  },
+  {
+   "type": "video",
+   "src": "https://www.youtube.com/embed/vWPhWQ7hL9s",
+   "titre": "Avec les enfants de l’école Herrade de Landsberg"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les chemins de croix",
+     "lien": "/chemin-de-croix/"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/419-cdc-herrade-de-landsberg"
+ ]
+}

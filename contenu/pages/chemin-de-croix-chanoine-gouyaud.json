@@ -1,0 +1,37 @@
+{
+ "titre": "Avec le chanoine Christian Gouyaud",
+ "rubrique": "prier",
+ "description": "Chemin de croix médité par le chanoine Christian Gouyaud.",
+ "image": "/images/chemin-de-croix-14.webp",
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Chemin de Croix",
+   "titre": "Avec le chanoine Christian Gouyaud",
+   "texte": "Chemin de croix médité par le chanoine Christian Gouyaud.",
+   "image": "/images/chemin-de-croix-14.webp",
+   "boutons": []
+  },
+  {
+   "type": "intertitre",
+   "texte": "En vidéo"
+  },
+  {
+   "type": "video",
+   "src": "https://www.youtube.com/embed/z0udxTdtzxM",
+   "titre": "Avec le chanoine Christian Gouyaud"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Tous les chemins de croix",
+     "lien": "/chemin-de-croix/"
+    }
+   ]
+  }
+ ],
+ "ancien": [
+  "/72-cdc-gouyaud"
+ ]
+}
