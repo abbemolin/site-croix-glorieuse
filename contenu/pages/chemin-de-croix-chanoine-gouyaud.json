@@ -10,7 +10,24 @@
    "titre": "Avec le chanoine Christian Gouyaud",
    "texte": "Chemin de croix médité par le chanoine Christian Gouyaud.",
    "image": "/images/chemin-de-croix-14.webp",
-   "boutons": []
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Station par station"
+  },
+  {
+   "type": "audio",
+   "serie": "chemin-de-croix-chanoine-gouyaud",
+   "titre": "",
+   "nombre": 15
   },
   {
    "type": "intertitre",

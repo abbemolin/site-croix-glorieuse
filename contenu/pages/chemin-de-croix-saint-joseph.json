@@ -12,10 +12,26 @@
    "image": "/images/chemin-de-croix-9.webp",
    "boutons": [
     {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
      "texte": "Lire les stations",
      "lien": "#stations"
     }
    ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Station par station"
+  },
+  {
+   "type": "audio",
+   "serie": "chemin-de-croix-saint-joseph",
+   "titre": "",
+   "nombre": 15
   },
   {
    "type": "intertitre",

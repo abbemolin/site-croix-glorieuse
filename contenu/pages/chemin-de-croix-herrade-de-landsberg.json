@@ -10,7 +10,24 @@
    "titre": "Avec les enfants de l’école Herrade de Landsberg",
    "texte": "Le chemin de croix prié et lu par les enfants de l’école.",
    "image": "/images/chemin-de-croix-2.webp",
-   "boutons": []
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Station par station"
+  },
+  {
+   "type": "audio",
+   "serie": "chemin-de-croix-herrade-de-landsberg",
+   "titre": "",
+   "nombre": 15
   },
   {
    "type": "intertitre",

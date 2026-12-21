@@ -10,7 +10,24 @@
    "titre": "Avec Mgr Vincent Dollmann",
    "texte": "Chemin de croix médité par Mgr Vincent Dollmann.",
    "image": "/images/chemin-de-croix-13.webp",
-   "boutons": []
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Station par station"
+  },
+  {
+   "type": "audio",
+   "serie": "chemin-de-croix-mgr-dollmann",
+   "titre": "",
+   "nombre": 15
   },
   {
    "type": "boutons",
