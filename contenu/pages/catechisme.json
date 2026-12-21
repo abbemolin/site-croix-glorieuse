@@ -123,17 +123,17 @@
     {
      "icone": "croix",
      "titre": "La première communion",
-     "texte": "Préparée en grande section et CP."
+     "texte": "Préparée en grande section et CP. Réservée aux paroissiens."
     },
     {
      "icone": "etoile",
      "titre": "La confirmation",
-     "texte": "En 6e ou en 5e, une année sur deux, en alternance à Colmar et à Strasbourg."
+     "texte": "En 6e ou en 5e, une année sur deux, en alternance à Colmar et à Strasbourg. Réservée aux paroissiens."
     },
     {
      "icone": "coeur",
      "titre": "La profession de foi",
-     "texte": "À la fin de la 3e, après deux années au groupe Charles de Foucauld."
+     "texte": "À la fin de la 3e, après deux années au groupe Charles de Foucauld. Réservée aux paroissiens."
     }
    ]
   },
@@ -153,6 +153,11 @@
   {
    "type": "texte",
    "html": "<p>Pour demander l’un de ces sacrements, il suffit de le cocher dans le formulaire d’inscription : le dossier est ouvert pour vous.</p>"
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Réservé aux paroissiens.</strong> La première communion, la profession de foi et la confirmation des enfants sont réservées aux paroissiens de La Croix glorieuse, c’est-à-dire les familles qui participent habituellement à la messe et à la vie de la paroisse. Les autres familles sont invitées à s’adresser à leur paroisse.</p>"
   },
   {
    "type": "intertitre",

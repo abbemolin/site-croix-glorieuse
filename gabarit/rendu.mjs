@@ -382,6 +382,7 @@ export const FORMULAIRES = {
   profession_foi: { nom: 'Profession de foi', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
     titre: 'Inscrire votre enfant à la profession de foi', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   confirmation_jeune: { nom: 'Confirmation (jeunes)', genre: 'demande', icone: 'croix', concerne: 'Prénom du jeune', paroissien: true,
+    reserve: 'La confirmation des jeunes est réservée aux paroissiens de La Croix glorieuse. Pour toute question, écrivez au secrétariat.',
     titre: 'Inscrire un jeune à la confirmation', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   cor_unum: { nom: 'Cor Unum', genre: 'demande', icone: 'coeur', cor: true,
     titre: 'S\'inscrire à Cor Unum', intro: 'Laissez-nous vos coordonnées : nous vous proposerons une fraternité.' },
@@ -430,7 +431,7 @@ ${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoy
 function formulaireDemande(f, b, site) {
   const id = 'fs' + (++nFs);
   const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
-  return `<form class="fs fs-demande" data-fs="demande" data-formulaire="${attr(b.formulaire)}" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
+  return `<form class="fs fs-demande" data-fs="demande" data-formulaire="${attr(b.formulaire)}"${f.reserve ? ` data-reserve="${attr(f.reserve)}"` : ''} data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
 <div class="fs-tete">${icone(f.icone || 'formulaire', 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
 <div class="fs-champs"><div class="fs-grille">
 ${f.cor ? `<fieldset class="fs-large fs-choix"><legend>Je souhaite <span class="fs-req">*</span></legend><label><input type="radio" name="role" value="membre" checked> <span><strong>Rejoindre une fraternité</strong>comme membre</span></label><label><input type="radio" name="role" value="chef"> <span><strong>Être chef de fraternité</strong>accueillir et accompagner une fraternité</span></label></fieldset>

@@ -82,7 +82,7 @@
   },
   {
    "type": "texte",
-   "html": "<p>Les jeunes sont confirmés habituellement en <strong>6<sup>e</sup> ou en 5<sup>e</sup></strong>, après <strong>une année de préparation au catéchisme</strong>. La préparation a lieu <strong>une année sur deux</strong>, en alternance à Colmar et à Strasbourg.</p>"
+   "html": "<p><span class=\"reserve-p\">Réservé aux paroissiens</span></p><p>Les jeunes sont confirmés habituellement en <strong>6<sup>e</sup> ou en 5<sup>e</sup></strong>, après <strong>une année de préparation au catéchisme</strong>. La préparation a lieu <strong>une année sur deux</strong>, en alternance à Colmar et à Strasbourg.</p><p>La confirmation des jeunes est réservée aux paroissiens de La Croix glorieuse, c’est-à-dire les familles qui participent habituellement à la messe et à la vie de la paroisse. Les autres familles sont invitées à s’adresser à leur paroisse.</p>"
   },
   {
    "type": "pictos",
@@ -112,7 +112,7 @@
   },
   {
    "type": "texte",
-   "html": "<p>Tout adulte baptisé qui n’est pas confirmé peut recevoir ce sacrement. La préparation est proposée <strong>chaque année</strong> : <strong>six mois avec un prêtre</strong> de la paroisse. Les adultes sont confirmés avec les jeunes de l’année, au cours de la même célébration : à Colmar en 2026-2027, à Strasbourg en 2027-2028.</p>"
+   "html": "<p>La préparation des adultes est ouverte à tous. Tout adulte baptisé qui n’est pas confirmé peut recevoir ce sacrement. La préparation est proposée <strong>chaque année</strong> : <strong>six mois avec un prêtre</strong> de la paroisse. Les adultes sont confirmés avec les jeunes de l’année, au cours de la même célébration : à Colmar en 2026-2027, à Strasbourg en 2027-2028.</p>"
   },
   {
    "type": "formulaire",

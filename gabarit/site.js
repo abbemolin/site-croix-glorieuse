@@ -198,6 +198,7 @@
           const par = f.querySelector('[name=paroissien]');
           const parV = (f.querySelector('[name=paroissien]:checked') || {}).value || '';
           if (par && !parV) { par.focus(); throw new Error('Merci d\'indiquer si vous êtes paroissiens de La Croix glorieuse.'); }
+          if (parV === 'Non' && f.dataset.reserve) throw new Error(f.dataset.reserve);
           const msgD = (parV ? 'Paroissiens de La Croix glorieuse : ' + parV + (v('message') ? '\n\n' : '') : '') + v('message');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: msgD, consentement: true, site_web: v('site_web'), page: location.pathname } }) });
