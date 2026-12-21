@@ -16,8 +16,10 @@
       [/^maraude/, "/maraudes/", "page"],
       [/^quete chauffage/, "https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/10", "don"]
     ],
-    // Autres agendas lus en plus de celui de la paroisse ; leurs titres sont retirés de l'agenda de la paroisse (pas de doublon)
-    autres : [ { id:"fd6f9c5c6a33fecae3b033a0afe37d921599f3f106aedb51546a5feeaa9278cf@group.calendar.google.com", remplace:/^maraude/ } ],
+    // Autres agendas lus en plus de celui de la paroisse ; leurs titres sont retirés de l'agenda de la paroisse (pas de doublon).
+    // Vide : tout vient de l'agenda de la paroisse (les maraudes aussi, depuis décembre 2026).
+    // Exemple : { id:"…@group.calendar.google.com", remplace:/^maraude/ }
+    autres : [],
     changements : [ /^pas de / ],
     reguliers : [
       /^laudes$/, /^vepres/, /^adoration$/, /^confessions?$/, /^pas de messe/,
