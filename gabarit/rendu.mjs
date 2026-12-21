@@ -713,7 +713,8 @@ ${blocs(p.blocs, ctx)}
 export function pageRubrique(r, ctx) {
   const vignette = (l) => {
     const p = ctx.pages[l.lien.replace(/^\/|\/$/g, '')];
-    const img = p && (p.image || (p.blocs || []).flatMap((b) => b.type === 'image' ? [b.src] : b.type === 'galerie' ? [b.images[0].src] : [])[0]) || (p && p.images && p.images.hero);
+    // Photo de la carte : celle choisie dans les réglages de la page, sinon la première photo de la page (même dans une colonne), sinon la photo de partage
+    const img = p && (p.image || (p.blocs || []).flatMap((b) => b.type === 'image' ? [b.src] : b.type === 'galerie' ? [b.images[0].src] : [])[0] || (JSON.stringify(p.blocs || []).match(/\/images\/[A-Za-z0-9._-]+\.(?:webp|jpe?g|png)/) || [])[0] || (p.seo && p.seo.image)) || (p && p.images && p.images.hero);
     return lien(l.lien, `${img ? image(img, '', { dims: ctx.dims }) : `<span class="r-sans">${icone('croix', 34)}</span>`}<span class="r-corps"><strong>${inl(l.titre)}</strong>${p && p.description ? `<span>${inl(p.description)}</span>` : ''}</span>`, 'r-carte');
   };
   const corps = `<div class="conteneur">
