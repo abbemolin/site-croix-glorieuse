@@ -1,15 +1,87 @@
 {
  "titre": "Onction des malades",
  "rubrique": "sacrements",
- "description": "",
- "blocs": [
-  {
-   "type": "texte",
-   "html": "<p><strong>«Si l'un de vous est malade, qu'il appelle ceux qui exercent dans l'Église la fonction d'Anciens : ils prieront sur lui après lui avoir fait une onction d'huile au nom du Seigneur» Jc 5,14.</strong></p><p><strong>Le sacrement de la guérison</strong></p><p>Pour ceux qui sont malades ou à la veille d’une opération, le sacrement des malades est proposé. Ce sacrement est source de guérison, de paix et de consolation. Il offre aussi le pardon des péchés.</p><p>Souvent, les malades se sentent isolés et désirent recevoir l’onction des malades, ainsi que la communion. Il est bénéfique de leur proposer la venue d’un prêtre qui peut se rendre disponible pour venir à domicile.</p><p>Il est aussi possible de recevoir ce sacrement à la paroisse en demandant au préalable à un prêtre de la paroisse.</p><h2>Le Service de l'Evangile aux Malades (SEM)</h2><p>Les prêtres de la paroisse célèbrent régulièrement à l’EHPAD Sainte-Elisabeth, à l’EHPAD Emmaüs centre-ville et aux Jardins d’Alsace et visitent les personnes qu’on leur signale.</p><p>Une équipe de visiteurs de personnes âgées ou malades à domicile, en EHPAD ou à l'hôpital, s'est constituée.</p>"
-  }
- ],
+ "description": "L’onction des malades à la paroisse La Croix glorieuse (Strasbourg) : sens du sacrement, qui peut le recevoir, demander la visite d’un prêtre à domicile, à l’hôpital ou en EHPAD.",
  "ancien": [
   "/onction-des-malades"
  ],
- "descriptionAuto": "«Si l'un de vous est malade, qu'il appelle ceux qui exercent dans l'Église la fonction d'Anciens : ils prieront sur lui après lui avoir fait une onction…"
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Sacrements",
+   "titre": "L’onction des malades",
+   "citation": "Si l’un de vous est malade, qu’il appelle ceux qui exercent dans l’Église la fonction d’Anciens : ils prieront sur lui après lui avoir fait une onction d’huile au nom du Seigneur.",
+   "reference": "Jacques 5, 14",
+   "texte": "Le sacrement que le Christ offre à ceux qui sont éprouvés par la maladie ou le grand âge. Un prêtre de la paroisse peut venir vous le donner.",
+   "boutons": [
+    {
+     "texte": "Demander la visite d’un prêtre",
+     "lien": "#demande"
+    },
+    {
+     "texte": "Qui peut le recevoir ?",
+     "lien": "#qui"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un sacrement",
+   "texte": "Le sens de l’onction",
+   "ancre": "sens"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Le Christ s’est penché sur les malades et les a guéris. Par l’onction des malades, il continue de venir à leur rencontre : le prêtre impose les mains et fait une onction d’huile sainte sur le front et sur les mains, en priant pour le malade.</p><p>Ce sacrement donne la paix, le courage et la force de l’Esprit Saint pour traverser l’épreuve ; il unit le malade à la Passion du Christ et lui offre le pardon de ses péchés. Il peut aussi, si Dieu le veut, rendre la santé du corps.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Pour qui ?",
+   "texte": "Qui peut le recevoir ?",
+   "ancre": "qui"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "coeur",
+     "titre": "Les malades",
+     "texte": "Toute personne dont la santé est gravement atteinte par la maladie."
+    },
+    {
+     "icone": "gens",
+     "titre": "Les personnes âgées",
+     "texte": "Celles dont les forces déclinent, même sans maladie grave."
+    },
+    {
+     "icone": "croix",
+     "titre": "Avant une opération",
+     "texte": "Quand une intervention importante se prépare."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Plusieurs fois",
+     "texte": "On peut le recevoir de nouveau si la maladie s’aggrave ou lors d’une nouvelle maladie."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Le demander",
+   "texte": "Comment faire ?",
+   "ancre": "comment"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Il n’est pas nécessaire d’attendre les derniers moments : l’onction se reçoit de préférence quand la personne peut encore y participer. Un prêtre peut venir <strong>à domicile, à l’hôpital ou en EHPAD</strong> ; il est aussi possible de recevoir le sacrement <strong>à l’église</strong>, après avoir pris rendez-vous. Souvent, le malade peut aussi se confesser et recevoir la communion.</p><p>Vous pouvez faire la demande pour vous-même ou pour un proche : indiquez le nom de la personne, le lieu où elle se trouve et un numéro où vous joindre.</p>"
+  },
+  {
+   "type": "formulaire",
+   "formulaire": "contact",
+   "objet": "Rendez-vous avec un prêtre",
+   "titre": "Demander la visite d’un prêtre",
+   "intro": "Votre message arrive au secrétariat, qui transmet à un prêtre de la paroisse.",
+   "ancre": "demande"
+  }
+ ]
 }
