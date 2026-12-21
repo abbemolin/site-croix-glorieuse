@@ -45,5 +45,7 @@
  "ancien": [
   "/proposer-vos-services",
   "/proposer-un-service"
- ]
+ ],
+ "descriptionAuto": "Vous souhaitez rendre service de façon ponctuelle ou plus régulière sur l’année ? Merci pour votre aide !",
+ "masquee": true
 }
