@@ -1712,24 +1712,33 @@
      "date": "2026-12-21"
     },
     {
-     "id": "neuvaine-misericorde-divine-10",
+     "id": "neuvaine-misericorde-divine-12",
+     "titre": "Prière pour les prêtres",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/12.mp3",
+     "duree": 78,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "chapelet-de-la-misericorde",
+   "titre": "Chapelet de la Miséricorde",
+   "description": "Le chapelet enseigné par Jésus à sainte Faustine, prié avec les prêtres et les fidèles de la paroisse.",
+   "image": "/images/neuvaines-7.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "chapelet-de-la-misericorde-01",
      "titre": "Chapelet de la Miséricorde, avec l’abbé Florent Molin",
      "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/10.mp3",
      "duree": 931,
      "date": "2026-12-21"
     },
     {
-     "id": "neuvaine-misericorde-divine-11",
+     "id": "chapelet-de-la-misericorde-02",
      "titre": "Chapelet de la Miséricorde, avec l’abbé Alain Moster",
      "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/11.mp3",
      "duree": 1130,
-     "date": "2026-12-21"
-    },
-    {
-     "id": "neuvaine-misericorde-divine-12",
-     "titre": "Prière pour les prêtres",
-     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/12.mp3",
-     "duree": 78,
      "date": "2026-12-21"
     }
    ]
