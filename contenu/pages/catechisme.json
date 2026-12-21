@@ -1,8 +1,195 @@
 {
  "titre": "Catéchisme",
  "rubrique": "former",
- "description": "",
+ "description": "Le catéchisme à la paroisse La Croix glorieuse (Strasbourg) : de la grande section à la terminale, groupes et horaires, sacrements, inscription en ligne.",
+ "ancien": [
+  "/catéchisme"
+ ],
  "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Enfants et adolescents",
+   "titre": "Le catéchisme",
+   "citation": "Les fleurs de la foi et de la piété ne poussent pas dans les espaces désertiques d’une catéchèse sans mémoire.",
+   "reference": "Saint Jean-Paul II",
+   "texte": "De la grande section à la terminale, les prêtres et les catéchistes de la paroisse transmettent aux enfants toute la foi de l’Église, selon leur âge.",
+   "boutons": [
+    {
+     "texte": "Inscrire mon enfant",
+     "lien": "{{lien_inscription}}"
+    },
+    {
+     "texte": "Les groupes",
+     "lien": "#groupes"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "GS → Tle",
+     "texte": "de la grande section à la terminale"
+    },
+    {
+     "valeur": "Mercredi",
+     "texte": "au presbytère, hors vacances scolaires"
+    },
+    {
+     "valeur": "Prêtres",
+     "texte": "et catéchistes de la paroisse"
+    },
+    {
+     "valeur": "{{annee_inscriptions}}",
+     "texte": "inscriptions ouvertes"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Notre pédagogie",
+   "texte": "Transmettre toute la foi",
+   "ancre": "pedagogie"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Notre catéchèse veut transmettre, de façon ordonnée, tout le contenu de la foi, pour conduire chaque enfant, avec la grâce de Dieu, à s’attacher personnellement au Christ et à son Évangile. Rien n’est mis de côté : tout le mystère chrétien est présenté, à la mesure de l’âge de chacun.</p><p>Le catéchisme est donné notamment par les prêtres, à partir des meilleurs ouvrages. On y apprend par cœur, et les connaissances sont vérifiées régulièrement.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Par niveau",
+   "texte": "Les groupes",
+   "ancre": "groupes"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "etoile",
+     "titre": "Grande section et CP",
+     "texte": "Éveil à la foi et préparation à la première communion. Le mercredi de 10 h 30 à 11 h 30, au presbytère."
+    },
+    {
+     "icone": "livre",
+     "titre": "CE1 et CE2",
+     "texte": "L’histoire sainte. Le mercredi de 10 h 30 à 11 h 30, au presbytère."
+    },
+    {
+     "icone": "croix",
+     "titre": "CM1 et CM2",
+     "texte": "Le Credo. Le mercredi de 10 h 30 à 11 h 30, au presbytère."
+    },
+    {
+     "icone": "textes",
+     "titre": "6e et 5e",
+     "texte": "La foi, et la préparation à la confirmation. Le mercredi de 17 h à 18 h, au presbytère."
+    }
+   ]
+  },
+  {
+   "type": "bandeau",
+   "surtitre": "Après la 5e",
+   "titre": "Collégiens et lycéens",
+   "texte": "Les plus grands continuent leur chemin dans leurs propres groupes.",
+   "choix": [
+    {
+     "titre": "4e et 3e",
+     "texte": "Le groupe Charles de Foucauld, le samedi matin : deux années de préparation à la profession de foi.",
+     "bouton": "Les collégiens",
+     "lien": "/collegiens/"
+    },
+    {
+     "titre": "Lycée",
+     "texte": "L’aumônerie des lycéens, le vendredi soir.",
+     "bouton": "Les lycéens",
+     "lien": "/lyceens/"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Les sacrements",
+   "texte": "Grandir dans la vie chrétienne",
+   "ancre": "sacrements"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "eau",
+     "titre": "Le baptême",
+     "texte": "Un enfant qui n’est pas encore baptisé peut s’y préparer pendant l’année de catéchisme."
+    },
+    {
+     "icone": "croix",
+     "titre": "La première communion",
+     "texte": "Préparée en grande section et CP."
+    },
+    {
+     "icone": "etoile",
+     "titre": "La confirmation",
+     "texte": "En 6e ou en 5e, une année sur deux, en alternance à Colmar et à Strasbourg."
+    },
+    {
+     "icone": "coeur",
+     "titre": "La profession de foi",
+     "texte": "À la fin de la 3e, après deux années au groupe Charles de Foucauld."
+    }
+   ]
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "La confirmation",
+     "lien": "/confirmation/"
+    },
+    {
+     "texte": "Le baptême",
+     "lien": "/bapteme/"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "html": "<p>Pour demander l’un de ces sacrements, il suffit de le cocher dans le formulaire d’inscription : le dossier est ouvert pour vous.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · S’inscrire",
+   "texte": "Inscriptions {{annee_inscriptions}}",
+   "ancre": "inscription"
+  },
+  {
+   "type": "etapes",
+   "items": [
+    {
+     "titre": "Le formulaire",
+     "texte": "Un formulaire en ligne par enfant : classe, coordonnées, sacrement demandé, livres."
+    },
+    {
+     "titre": "Le récapitulatif",
+     "texte": "Vous recevez par e-mail le récapitulatif : la cotisation et les livres choisis."
+    },
+    {
+     "titre": "Le paiement",
+     "texte": "En ligne, avec le lien reçu par e-mail, ou par chèque ou en espèces au secrétariat."
+    }
+   ]
+  },
+  {
+   "type": "appel",
+   "icone": "formulaire",
+   "titre": "Inscrire mon enfant au catéchisme",
+   "texte": "Année {{annee_inscriptions}} : de la grande section à la terminale.",
+   "bouton": "J’inscris mon enfant",
+   "lien": "{{lien_inscription}}"
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Les livres</strong> sont indiqués avec leur prix dans le formulaire ; vous pouvez aussi en commander d’autres dans la boutique de la paroisse. <strong>Le prix ne doit empêcher aucun enfant de venir</strong> : en cas de difficulté, parlez-en au <a href=\"/contact/\">secrétariat</a>.</p>"
+  },
   {
    "type": "prochaines",
    "titre": "Prochaines dates",
@@ -14,33 +201,6 @@
     "professions? de foi"
    ],
    "recherche": "catéchisme"
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>« les fleurs de la foi et de la piété ne poussent pas dans les espaces désertiques d’une catéchèse sans mémoire » St Jean-Paul II</strong></p><p>La catéchèse que nous proposons se caractérise par le souci de transmettre de façon articulée le contenu révélé en vue de susciter, avec la grâce de Dieu, une adhésion personnelle de tout notre être au Christ et à son Évangile. La pédagogie mise en œuvre vise non pas à sélectionner parmi les articles de foi entre ceux qui seraient recevables par la mentalité moderne et ceux qui ne le seraient pas mais à présenter l’ensemble du mystère chrétien de façon proportionnée à l’aptitude des enfants selon leur âge scolaire.</p><p>Le catéchisme est donné entre autres par les prêtres sur la base des meilleurs ouvrages, l'apprentissage est requis et les connaissances sont testées régulièrement.</p><p><strong>PRIMAIRE</strong></p><ul><li>Grande Section et CP – éveil à la foi et préparation à la première communion</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><ul><li>Ce1 et Ce2 – Histoire sainte</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><ul><li>Cm1 et Cm2 – Le Credo</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 10h30 à 11h30</p><p><strong>COLLEGE</strong></p><ul><li>6e et 5e – La Foi</li></ul><p>Tous les mercredis, hors vacances scolaires, au presbytère de 17h à 18h</p><ul><li>4e et 3e - Aumônerie</li></ul><p>Tous les samedis, hors vacances scolaires, de 9h30 à 11h30</p><p><strong>LYCEE</strong></p><p>Aumônerie tous les vendredis, hors vacances scolaires, de 19h30 à 21h30.</p>"
-  },
-  {
-   "type": "intertitre",
-   "texte": "Inscriptions"
-  },
-  {
-   "type": "formulaire",
-   "formulaire": "premiere_communion",
-   "replie": true,
-   "ancre": "premiere-communion",
-   "titre_replie": "Inscription à la première communion",
-   "texte_replie": "À la paroisse ou dans l'école de votre enfant."
-  },
-  {
-   "type": "formulaire",
-   "formulaire": "profession_foi",
-   "replie": true,
-   "ancre": "profession-de-foi",
-   "titre_replie": "Inscription à la profession de foi",
-   "texte_replie": "Pour les jeunes en 3e."
   }
- ],
- "ancien": [
-  "/catéchisme"
  ]
 }
