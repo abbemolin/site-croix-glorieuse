@@ -145,14 +145,15 @@
   },
   {
    "type": "texte",
-   "html": "<p><strong>La veille orante est coordonnée par le curé de la paroisse.</strong> Pour vous porter volontaire, écrivez-lui d’abord : il vous expliquera le fonctionnement et vous proposera des créneaux.</p>"
+   "html": "<p><strong>La veille orante est coordonnée par le curé de la paroisse.</strong> Proposez ci-dessous vos créneaux : il vous recontactera pour vous expliquer le fonctionnement et fixer avec vous vos heures de veille.</p>"
   },
   {
    "type": "formulaire",
    "formulaire": "contact",
    "objet": "Veille orante",
    "titre": "Je souhaite rejoindre la veille orante",
-   "intro": "Votre message arrive au secrétariat, qui le transmet au curé."
+   "intro": "Indiquez les demi-journées où vous pourriez veiller : votre proposition arrive au secrétariat, qui la transmet au curé.",
+   "veille": true
   }
  ],
  "ancien": [

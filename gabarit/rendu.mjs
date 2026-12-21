@@ -420,18 +420,34 @@ ${PIEGE('email_address_check')}<p class="fs-msg" role="status" hidden></p></form
 <p class="fs-note">Désinscription en un clic à tout moment. Votre adresse est transmise à Brevo, le service qui envoie nos e-mails.</p></div>
 ${PIEGE('email_address_check')}<p class="fs-msg" role="status" hidden></p></form>`;
 }
+const VEILLE_JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+const VEILLE_MOMENTS = [['matin', 'Matin', 8 * 60, 12 * 60], ['apres-midi', 'Après-midi', 14 * 60, 18 * 60 + 30]];
+const VEILLE_FREQ = ['Chaque semaine', 'Toutes les deux semaines', 'Une fois par mois', 'Ponctuellement'];
+// Grille « Mes créneaux de veille » : une demi-journée où l'église est ouverte moins d'1 h est signalée « Besoin ».
+function grilleVeille(b) {
+  const min = (h) => { const [a, c] = h.split(':').map(Number); return a * 60 + c; };
+  const plages = plagesOuverture({});
+  const besoin = (j, d, fi) => plages.filter((x) => x.jour === j).reduce((t, x) => t + Math.max(0, Math.min(fi, min(x.fin)) - Math.max(d, min(x.debut))), 0) < 60;
+  const cap = (j) => j[0].toUpperCase() + j.slice(1);
+  let n = 0;
+  const cases = VEILLE_MOMENTS.map(([k, l, d, fi]) => `<tr><th scope="row">${l}</th>${VEILLE_JOURS.map((j) => { const bz = besoin(j, d, fi); if (bz) n++; return `<td><label class="vg-case${bz ? ' vg-besoin' : ''}"><input type="checkbox" name="creneau" value="${cap(j)} ${l.toLowerCase()}"><span class="vg-sr">${cap(j)} ${l.toLowerCase()}</span>${bz ? '<em>Besoin</em>' : ''}</label></td>`; }).join('')}</tr>`).join('');
+  return `<fieldset class="fs-large fs-veille"><legend>Mes créneaux de veille <span class="fs-req">*</span></legend>
+<p class="fs-aide">Cochez les demi-journées où vous pourriez veiller (matin : 8 h – 12 h ; après-midi : 14 h – 18 h 30).${n ? ' Les cases marquées <strong>Besoin</strong> sont celles où l’église est aujourd’hui fermée.' : ''}</p>
+<div class="vg-defile"><table class="vg"><thead><tr><td></td>${VEILLE_JOURS.map((j) => `<th scope="col"><span class="vg-long">${cap(j)}</span><span class="vg-court">${cap(j).slice(0, 3)}.</span></th>`).join('')}</tr></thead><tbody>${cases}</tbody></table></div></fieldset>
+<fieldset class="fs-large fs-choix fs-freq"><legend>À quelle fréquence ? <span class="fs-req">*</span></legend>${VEILLE_FREQ.map((x) => `<label><input type="radio" name="frequence" value="${x}"> <span><strong>${x}</strong></span></label>`).join('')}</fieldset>`;
+}
 function formulaireContact(f, b, site) {
   const id = 'fs' + (++nFs), objet = b.objet || '';
   const objets = OBJETS_CONTACT.includes(objet) || !objet ? OBJETS_CONTACT : [objet, ...OBJETS_CONTACT];
   const titre = b.titre ?? f.titre, intro = b.intro ?? f.intro;
-  return `<form class="fs fs-contact" data-fs="contact" data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
+  return `<form class="fs fs-contact" data-fs="contact"${b.veille ? ' data-veille' : ''} data-url="${attr((site.secretariat || {}).script || '')}" novalidate>
 <div class="fs-tete">${icone(f.icone, 26)}<div>${titre ? `<h2>${inl(titre)}</h2>` : ''}${intro ? `<p class="fs-intro">${inl(intro)}</p>` : ''}</div></div>
 <div class="fs-champs"><div class="fs-grille">
 <div><label for="${id}n">Nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>
 <div><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
 <div><label for="${id}t">Téléphone <span class="fs-opt">(facultatif)</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel"></div>
 <div><label for="${id}o">Objet <span class="fs-req">*</span></label><select id="${id}o" name="objet" required><option value="">Choisir…</option>${objets.map((o) => `<option${o === objet ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></div>
-<div class="fs-large"><label for="${id}m">Message <span class="fs-req">*</span></label><textarea id="${id}m" name="message" rows="6" required></textarea></div>
+${b.veille ? grilleVeille(b) : ''}<div class="fs-large"><label for="${id}m">Message ${b.veille ? '<span class="fs-opt">(facultatif)</span>' : '<span class="fs-req">*</span>'}</label><textarea id="${id}m" name="message" rows="${b.veille ? 4 : 6}"${b.veille ? '' : ' required'}></textarea></div>
 </div>
 <label class="fs-case"><input type="checkbox" name="consentement" required> <span>J'accepte que la paroisse La Croix glorieuse utilise ces informations uniquement pour répondre à mon message. <span class="fs-req">*</span></span></label>
 ${PIEGE('site_web')}<button class="btn btn-plein fs-envoyer" type="submit">Envoyer le message</button></div>

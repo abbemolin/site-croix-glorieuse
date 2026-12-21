@@ -1168,3 +1168,17 @@ body.avec-lecteur{padding-bottom:var(--h-lecteur,72px)}
 .b-evt .evt-date{margin:0;font-size:1.05rem}
 .b-evt .evt-date strong{font-size:1.15rem}
 .b-evt .evt-annexe{margin:8px 0 0;font-size:.95rem;color:var(--texte-doux,#5b4b47)}
+
+/* Grille des créneaux de veille (formulaire Veille orante) */
+.fs-veille{border:0;padding:0;margin:0;min-width:0}.fs-veille legend{font:700 .9rem/1.3 var(--texte);margin-bottom:4px;padding:0}
+.fs-aide{font-size:.86rem;color:var(--gris-f);margin:0 0 10px}
+.vg-defile{overflow-x:auto}.vg{border-collapse:separate;border-spacing:6px;width:calc(100% + 12px);min-width:300px;margin:0 -6px;table-layout:fixed}.vg thead td,.vg tbody th{width:92px}
+.vg th{font:700 .8rem/1.2 var(--texte);color:var(--bordeaux);text-align:center;padding:2px}.vg tbody th{text-align:left;white-space:nowrap;padding-right:6px}
+.vg td{padding:0}.fs .vg-case{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;border:1px solid var(--ligne-f);border-radius:10px;background:var(--ivoire);cursor:pointer;margin:0;font-weight:400}
+.vg-case input{accent-color:var(--bordeaux);width:18px;height:18px;margin:0}
+.vg-case em{font:700 .62rem/1 var(--texte);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--bordeaux)}
+.fs .vg-besoin{background:var(--doux);border-style:dashed;border-color:var(--bordeaux)}
+.fs .vg-case:has(input:checked){border-color:var(--bordeaux);border-style:solid;box-shadow:0 0 0 1px var(--bordeaux);background:var(--doux)}
+.vg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.vg-court{display:none}
+@media (max-width:640px){.vg-long{display:none}.vg-court{display:inline}.vg{border-spacing:3px;margin:0 -3px;width:calc(100% + 6px)}.vg thead td,.vg tbody th{width:64px}.vg tbody th{font-size:.72rem;white-space:normal}.vg-case em{font-size:.5rem;letter-spacing:0}}
+.fs-freq{margin-top:6px}

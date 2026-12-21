@@ -209,8 +209,16 @@
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
           const reponse = (f.querySelector('[name=reponse]:checked') || {}).value || '';
           if (f.dataset.fs === 'question' && reponse === 'telephone' && !v('telephone')) { const t = f.elements.telephone; t.setAttribute('aria-invalid', 'true'); t.focus(); throw new Error('Merci d\'indiquer votre numéro de téléphone.'); }
+          let message = v('message');
+          if ('veille' in f.dataset) {
+            const ordre = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'], cr = [...f.querySelectorAll('[name=creneau]:checked')].map((x) => x.value).sort((a, b) => ordre.indexOf(a.slice(0, 3)) - ordre.indexOf(b.slice(0, 3)) || (a < b ? 1 : -1));
+            const fq = (f.querySelector('[name=frequence]:checked') || {}).value || '';
+            if (!cr.length) { f.querySelector('[name=creneau]').focus(); throw new Error('Merci de cocher au moins un créneau de veille.'); }
+            if (!fq) { f.querySelector('[name=frequence]').focus(); throw new Error('Merci d\'indiquer à quelle fréquence vous pourriez veiller.'); }
+            message = 'Créneaux de veille proposés : ' + cr.join(', ') + '\nFréquence : ' + fq + (message ? '\n\n' + message : '');
+          }
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ action: 'public.contact', payload: { type: f.dataset.fs === 'question' ? 'question' : '', reponse, nom: v('nom'), email: v('email'), telephone: v('telephone'), objet: v('objet'), message: v('message'), consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+            body: JSON.stringify({ action: 'public.contact', payload: { type: f.dataset.fs === 'question' ? 'question' : '', reponse, nom: v('nom'), email: v('email'), telephone: v('telephone'), objet: v('objet'), message, consentement: true, site_web: v('site_web'), page: location.pathname } }) });
           const j = await r.json();
           if (!j.ok) throw new Error(j.message || '');
           f.classList.add('fs-fini'); dire(f.dataset.fs === 'question' ? (reponse === 'telephone' ? 'Merci ! Votre question a bien été transmise : un prêtre vous rappellera.' : 'Merci ! Votre question a bien été transmise : un prêtre vous répondra par e-mail.') : 'Merci ! Votre message a bien été envoyé au secrétariat. Nous vous répondrons par e-mail.', true);
