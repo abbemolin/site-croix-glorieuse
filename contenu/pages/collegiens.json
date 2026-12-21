@@ -1,28 +1,122 @@
 {
  "titre": "Collégiens",
  "rubrique": "former",
- "description": "",
+ "description": "Les collégiens (4e-3e) à la paroisse La Croix glorieuse : le samedi de 9 h 30 à 11 h 30 au presbytère, trois thèmes sur trois ans, préparation à la profession de foi.",
+ "ancien": [
+  "/newpage"
+ ],
  "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Se former · Enfants et adolescents",
+   "titre": "Les collégiens",
+   "citation": "Soyez toujours prêts à rendre compte de l’espérance qui est en vous.",
+   "reference": "1 Pierre 3, 15",
+   "texte": "Chaque samedi matin, les jeunes de 4e et de 3e approfondissent leur foi avec les abbés de la paroisse, et se préparent à la profession de foi.",
+   "boutons": [
+    {
+     "texte": "Inscrire mon enfant",
+     "lien": "{{lien_inscription}}"
+    },
+    {
+     "texte": "Les thèmes",
+     "lien": "#themes"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "4e – 3e",
+     "texte": "collégiens"
+    },
+    {
+     "valeur": "Samedi",
+     "texte": "de 9 h 30 à 11 h 30, hors vacances scolaires"
+    },
+    {
+     "valeur": "Presbytère",
+     "texte": "2 quai Charles Frey, avec les abbés"
+    },
+    {
+     "valeur": "2 ans",
+     "texte": "de préparation à la profession de foi"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Un thème par année, en alternance",
+   "texte": "Mieux connaître et défendre sa foi",
+   "ancre": "themes"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Année A · Le Credo",
+     "texte": "Approfondir le « Je crois en Dieu » à partir des questions d’aujourd’hui : « Si Dieu est tout-puissant, pourquoi le mal ? », « Jésus a-t-il vraiment dit qu’il était Dieu ? »"
+    },
+    {
+     "icone": "coeur",
+     "titre": "Année B · Vive la morale !",
+     "texte": "Mieux comprendre les exigences du Christ dans l’Évangile, et de l’Église à sa suite : « Faut-il vraiment aller à la messe chaque dimanche ? », « La position de l’Église sur la sexualité est-elle ringarde ? »"
+    },
+    {
+     "icone": "livre",
+     "titre": "Année C · Défendre sa foi",
+     "texte": "Des éléments de réponse aux objections faites à l’Église depuis deux mille ans : « Toutes les religions se valent-elles ? », « Que penser des croisades et de l’Inquisition ? »"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · À la fin de la 3e",
+   "texte": "La profession de foi",
+   "ancre": "profession"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Ces deux années au collège préparent les jeunes à la <strong>profession de foi</strong>, célébrée à la fin de la 3e : devant la communauté, ils redisent personnellement la foi de leur baptême. La date de la célébration est donnée dans l’agenda.</p>"
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Les rencontres sont ouvertes à tous les collégiens.</strong> En revanche, <strong>la profession de foi est réservée aux paroissiens</strong> de La Croix glorieuse, c’est-à-dire les familles qui participent habituellement à la messe et à la vie de la paroisse. Les autres familles sont invitées à la vivre dans leur paroisse.</p>"
+  },
   {
    "type": "prochaines",
    "titre": "Prochaines dates",
    "motifs": [
     "college",
-    "collegiens"
+    "collegiens",
+    "profession de foi",
+    "professions de foi"
    ],
    "recherche": "collège"
   },
   {
-   "type": "texte",
-   "html": "<p>Pour les collégiens en 4e et 3e, tous les samedis de 9h30 à 10h30 avec les abbés.</p><p>Le groupe Bx Charles de Foucauld prépare les jeunes pendant 2 années à la profession de foi qui est vécue à la fin de la 3e.</p><p>La cérémonie des professions de foi a lieu le dimanche 25 mai 2025 à 10h30 (récollection la veille à Ebersmunster)</p><p>Chaque année a un thème de formation :</p><p>Année A : Approfondissement du \"Je crois en Dieu\" à partir de questions actuelles (\"Si Dieu est tout puissant, pourquoi le mal ?\" ou \"Est-ce que Jésus a vraiment dit qu'il était Dieu ?\"...)</p><p>Année B : Vive la morale ! Il s'agit de mieux comprendre les exigences du Christ dans l'Evangile et de l'Eglise à sa suite (\"Faut-il vraiment aller à la messe chaque dimanche ?\" ou \"La position de l'Eglise sur la sexualité est-elle ringarde ?\"...)</p><p>Année C : Mieux défendre les bases de sa foi. Il s'agit de donner des éléments de réponse aux objections posées à l'Eglise depuis 2000 ans (\"Toutes les religions ne se valent-elles pas finalement ?\" ou \"Que penser des croisades, de l'inquisition\"...)</p>"
+   "type": "appel",
+   "icone": "formulaire",
+   "titre": "Inscrire mon enfant",
+   "texte": "L’inscription se fait avec le formulaire du catéchisme, année {{annee_inscriptions}}.",
+   "bouton": "J’inscris mon enfant",
+   "lien": "{{lien_inscription}}"
   },
   {
-   "type": "encadre",
-   "couleur": "doux",
-   "html": "<p><strong>Le groupe est ouvert à tous les collégiens.</strong> En revanche, <strong>la profession de foi est réservée aux paroissiens</strong> de La Croix glorieuse, c’est-à-dire les familles qui participent habituellement à la messe et à la vie de la paroisse. Les autres familles sont invitées à la vivre dans leur paroisse.</p>"
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Le catéchisme",
+     "lien": "/catechisme/"
+    },
+    {
+     "texte": "Les lycéens",
+     "lien": "/lyceens/"
+    }
+   ]
   }
- ],
- "ancien": [
-  "/newpage"
  ]
 }

@@ -94,7 +94,7 @@
    "choix": [
     {
      "titre": "4e et 3e",
-     "texte": "Le groupe Charles de Foucauld, le samedi matin : deux années de préparation à la profession de foi.",
+     "texte": "Le samedi de 9 h 30 à 11 h 30 : deux années de préparation à la profession de foi.",
      "bouton": "Les collégiens",
      "lien": "/collegiens/"
     },
@@ -133,7 +133,7 @@
     {
      "icone": "coeur",
      "titre": "La profession de foi",
-     "texte": "À la fin de la 3e, après deux années au groupe Charles de Foucauld. Réservée aux paroissiens."
+     "texte": "À la fin de la 3e, après deux années de préparation au collège. Réservée aux paroissiens."
     }
    ]
   },
