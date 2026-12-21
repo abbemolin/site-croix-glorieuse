@@ -92,8 +92,7 @@
   "debut": "",
   "fin": "",
   "mode": "html",
-  "html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"max-width:600px;margin:0 auto;border-collapse:separate\">\n<tr><td style=\"background:#fbf7f2;border:1px solid #e6dcd3;border-radius:14px;overflow:hidden\">\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\n<tr><td height=\"300\" style=\"height:300px;background-color:#8a1f18;background-image:url('https://himmelsweg.fr/cadeau/pelerine.jpg');background-size:cover;background-position:center 40%;border-radius:14px 14px 0 0\">&nbsp;</td></tr>\n<tr><td style=\"border-top:5px solid #b32d24;padding:26px 30px 30px;text-align:center;font-family:Georgia,'Times New Roman',serif;color:#231c18\">\n<p style=\"margin:0;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#b32d24\">Carte cadeau</p>\n<p style=\"margin:10px 0 4px;font-size:31px;line-height:1.2;color:#8a1f18\">Pèlerinage Himmelsweg</p>\n<p style=\"margin:0 0 10px;font-size:20px;line-height:1.3;font-style:italic;color:#8a1f18\">Pour Noël, offrez le pèlerinage</p>\n<p style=\"margin:0 0 16px;font-size:15px;color:#5d544d\">Trois jours de marche et de prière, de Scherwiller à Colmar, les 7, 8 et 9 mai 2027.</p>\n<p style=\"margin:0 0 22px;font-size:16px;line-height:1.6\">Un cadeau qui ne s’use pas : offrez à un proche sa place au pèlerinage Himmelsweg. Vous recevez aussitôt une belle carte cadeau, à imprimer ou à envoyer, avec un code personnel. Il ne reste plus qu’à s’inscrire.</p>\n<a href=\"https://himmelsweg.fr/offrir/\" style=\"display:inline-block;background:#b32d24;color:#ffffff;border:2px solid #b32d24;padding:13px 28px;border-radius:30px;font-family:Georgia,'Times New Roman',serif;font-size:16px;font-weight:bold;text-decoration:none\">Offrir le pèlerinage</a>\n<p style=\"margin:24px 0 0;padding-top:14px;border-top:1px solid #e6dcd3;font-size:12px;line-height:1.5;color:#5d544d\">Le Pèlerinage Himmelsweg est organisé par la Paroisse personnelle La Croix glorieuse en Alsace</p>\n</td></tr></table></td></tr></table>",
-  "taille": "petite"
+  "html": "<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"max-width:600px;margin:0 auto;border-collapse:separate\">\n<tr><td style=\"background:#fbf7f2;border:1px solid #e6dcd3;border-radius:14px;overflow:hidden\">\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\n<tr><td height=\"300\" style=\"height:300px;background-color:#8a1f18;background-image:url('https://himmelsweg.fr/cadeau/pelerine.jpg');background-size:cover;background-position:center 40%;border-radius:14px 14px 0 0\">&nbsp;</td></tr>\n<tr><td style=\"border-top:5px solid #b32d24;padding:26px 30px 30px;text-align:center;font-family:Georgia,'Times New Roman',serif;color:#231c18\">\n<p style=\"margin:0;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#b32d24\">Carte cadeau</p>\n<p style=\"margin:10px 0 4px;font-size:31px;line-height:1.2;color:#8a1f18\">Pèlerinage Himmelsweg</p>\n<p style=\"margin:0 0 10px;font-size:20px;line-height:1.3;font-style:italic;color:#8a1f18\">Pour Noël, offrez le pèlerinage</p>\n<p style=\"margin:0 0 16px;font-size:15px;color:#5d544d\">Trois jours de marche et de prière, de Scherwiller à Colmar, les 7, 8 et 9 mai 2027.</p>\n<p style=\"margin:0 0 22px;font-size:16px;line-height:1.6\">Un cadeau qui ne s’use pas : offrez à un proche sa place au pèlerinage Himmelsweg. Vous recevez aussitôt une belle carte cadeau, à imprimer ou à envoyer, avec un code personnel. Il ne reste plus qu’à s’inscrire.</p>\n<a href=\"https://himmelsweg.fr/offrir/\" style=\"display:inline-block;background:#b32d24;color:#ffffff;border:2px solid #b32d24;padding:13px 28px;border-radius:30px;font-family:Georgia,'Times New Roman',serif;font-size:16px;font-weight:bold;text-decoration:none\">Offrir le pèlerinage</a>\n<p style=\"margin:24px 0 0;padding-top:14px;border-top:1px solid #e6dcd3;font-size:12px;line-height:1.5;color:#5d544d\">Le Pèlerinage Himmelsweg est organisé par la Paroisse personnelle La Croix glorieuse en Alsace</p>\n</td></tr></table></td></tr></table>"
  },
  "sections": [
   {
@@ -109,11 +108,11 @@
    "type": "actions"
   },
   {
-   "type": "annonces"
-  },
-  {
    "type": "actualites",
    "titre": "Articles"
+  },
+  {
+   "type": "annonces"
   },
   {
    "type": "blocs",
