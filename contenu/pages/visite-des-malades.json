@@ -1,24 +1,95 @@
 {
  "titre": "Visite des malades",
  "rubrique": "engager",
- "description": "",
+ "description": "Visite des malades et des personnes âgées ou isolées à la paroisse La Croix glorieuse : recevoir une visite ou rejoindre l’équipe des visiteurs.",
+ "ancien": [
+  "/visite-des-malades"
+ ],
  "blocs": [
   {
-   "type": "texte",
-   "html": "<h2>Vous voulez visiter des malades ou des personnes âgées ?</h2><h2>Vous connaissez des personnes qui voudraient être visitées ?</h2><h2>Vous souhaitez recevoir une visite ?</h2><h3>Rejoignez l'équipe des visiteurs de la paroisse !</h3>"
+   "type": "entete",
+   "surtitre": "S’engager · Servir les autres",
+   "titre": "Visite des malades",
+   "citation": "J’étais malade, et vous m’avez visité.",
+   "reference": "Matthieu 25, 36",
+   "texte": "Une visite, un moment d’écoute, une prière partagée : la paroisse rejoint les personnes malades, âgées ou isolées qui le souhaitent.",
+   "boutons": [
+    {
+     "texte": "Recevoir une visite",
+     "lien": "#contact"
+    },
+    {
+     "texte": "Devenir visiteur",
+     "lien": "#contact"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Une œuvre de miséricorde",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p>Visiter les malades est l’une des œuvres de miséricorde que le Christ a lui-même désignées : en chacun d’eux, c’est lui que nous rencontrons. La maladie, l’âge ou la solitude éloignent parfois de la vie de la paroisse ; une visite fraternelle redit à chacun qu’il en fait toujours partie.</p><p>Le visiteur n’apporte rien d’autre que sa présence : un sourire, du temps, une oreille attentive et, si la personne le désire, un moment de prière.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait.",
+       "auteur": "Matthieu 25, 40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Pour qui",
+   "texte": "Recevoir ou rendre visite",
+   "ancre": "pour-qui"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "maison",
+     "titre": "Recevoir une visite",
+     "texte": "Vous êtes malade, âgé ou isolé, et vous aimeriez recevoir la visite d’un paroissien : écrivez-nous, ou demandez à un proche de le faire."
+    },
+    {
+     "icone": "gens",
+     "titre": "Devenir visiteur",
+     "texte": "Vous souhaitez donner un peu de votre temps aux personnes malades ou âgées : rejoignez l’équipe des visiteurs de la paroisse."
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "html": "<p>Pour une personne gravement malade qui souhaite recevoir un sacrement, voyez la page <a href=\"/onction-des-malades/\">Onction des malades</a>.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Nous écrire",
+   "texte": "Prendre contact",
+   "ancre": "contact"
   },
   {
    "type": "formulaire",
-   "champs": [
-    "Nom :",
-    "Email:",
-    "Téléphone:",
-    "Message:"
-   ],
-   "a_revoir": true
+   "formulaire": "contact",
+   "objet": "Visite des malades",
+   "titre": "Visite des malades",
+   "intro": "Dites-nous si vous souhaitez recevoir une visite ou devenir visiteur : votre message arrive au secrétariat, qui le transmet à l’équipe."
   }
- ],
- "ancien": [
-  "/visite-des-malades"
  ]
 }
