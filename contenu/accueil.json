@@ -73,11 +73,11 @@
   }
  ],
  "bandeau": {
-  "actif": false,
-  "texte": "",
-  "lien": "",
-  "debut": "",
-  "fin": ""
+  "actif": true,
+  "texte": "Horaires de Noël 2026",
+  "lien": "/actualites/nouvel-article/",
+  "debut": "2026-12-21T10:10:00.000Z",
+  "fin": "2026-12-26T10:10:00.000Z"
  },
  "popup": {
   "actif": false,
@@ -114,9 +114,6 @@
   },
   {
    "type": "visite"
-  },
-  {
-   "type": "avenir"
   },
   {
    "type": "lettre"
