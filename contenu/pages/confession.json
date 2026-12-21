@@ -206,5 +206,6 @@
  "ancien": [
   "/confession"
  ],
- "descriptionAuto": "Les prochaines confessions Le dimanche , un prêtre confesse pendant la messe de 10 h 30, s'il est disponible. En dehors de ces horaires , vous pouvez…"
+ "descriptionAuto": "Les prochaines confessions Le dimanche , un prêtre confesse pendant la messe de 10 h 30, s'il est disponible. En dehors de ces horaires , vous pouvez…",
+ "image": "/images/confession-1.webp"
 }

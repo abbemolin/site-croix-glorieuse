@@ -197,9 +197,18 @@
   ]
  },
  "/images/lettre-a-marie-annonciation-1.webp": {
+  "alt": "Madonna and Child with Donor label QS:Lit,\"Madonna con bambino e donatore\" label QS:Lfr,\"Vierge à l'enfant avec un donat",
+  "le": "2026-12-21",
   "etiquettes": [
-   "Art sacré"
-  ]
+   "Art sacré",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Master of the View of Saint Gudula",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:03gudulf.jpg",
+   "source": "Wikimedia Commons"
+  }
  },
  "/images/lettre-a-marie-dimanche-de-la-misericorde-1.webp": {
   "etiquettes": [
@@ -222,9 +231,18 @@
   ]
  },
  "/images/misericorde-divine-1.webp": {
+  "alt": "Duerer-Prayer",
+  "le": "2026-12-21",
   "etiquettes": [
-   "Art sacré"
-  ]
+   "Art sacré",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Auteur inconnu",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Duerer-Prayer.jpg",
+   "source": "Wikimedia Commons"
+  }
  },
  "/images/misericordiae-1.webp": {
   "etiquettes": [
@@ -537,11 +555,6 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-12.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-13.webp": {
   "etiquettes": [
    "Art sacré"
@@ -558,11 +571,6 @@
   ]
  },
  "/images/saint-joseph-2.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
- "/images/saint-joseph-5.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -593,6 +601,11 @@
   ]
  },
  "/images/saint-joseph-11.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-12.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -996,31 +1009,91 @@
    "source": "Wikimedia Commons"
   }
  },
- "/images/neuvaines-7.webp": {
-  "alt": "Duerer-Prayer",
+ "/images/bapteme-1.webp": {
+  "alt": "Parents Presenting the Child - Study for Baptism In Scotland",
   "le": "2026-12-21",
   "etiquettes": [
-   "Art sacré",
+   "Baptêmes",
    "Web (libre de droits)"
   ],
   "credit": {
-   "auteur": "Auteur inconnu",
+   "auteur": "John Phillip",
    "licence": "Domaine public",
-   "lien": "https://commons.wikimedia.org/wiki/File:Duerer-Prayer.jpg",
+   "lien": "https://commons.wikimedia.org/wiki/File:Parents_Presenting_the_Child_-_Study_for_Baptism_In_Scotland_-_John_Phillip_-_ABDAG004204.jpg",
    "source": "Wikimedia Commons"
   }
  },
- "/images/lettres-a-marie-1.webp": {
-  "alt": "Madonna and Child with Donor label QS:Lit,\"Madonna con bambino e donatore\" label QS:Lfr,\"Vierge à l'enfant avec un donat",
+ "/images/bapteme-adulte-1.webp": {
+  "alt": "Mithchurchcrypt2",
   "le": "2026-12-21",
   "etiquettes": [
-   "Art sacré",
+   "Baptêmes",
    "Web (libre de droits)"
   ],
   "credit": {
-   "auteur": "Master of the View of Saint Gudula",
+   "auteur": "Unknown authorUnknown author",
    "licence": "Domaine public",
-   "lien": "https://commons.wikimedia.org/wiki/File:03gudulf.jpg",
+   "lien": "https://commons.wikimedia.org/wiki/File:Mithchurchcrypt2.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/confirmation-1.webp": {
+  "alt": "IMG",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Confirmations"
+  ]
+ },
+ "/images/confession-1.webp": {
+  "alt": "Italian: La Confessione The Confessionlabel QS:Lit,\"La confessione\"label QS:Len,\"The Confession\"",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Giuseppe Molteni",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Artgate_Fondazione_Cariplo_-_Molteni_Giuseppe,_La_confessione.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/mariage-1.webp": {
+  "alt": "Redemptorist Catholic KC (Wedding of Joseph and Mary) Emil Frei and Associates",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Mariages",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "NateBergin",
+   "licence": "CC BY 4.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Redemptorist_Catholic_KC_(Wedding_of_Joseph_and_Mary)_Emil_Frei_and_Associates.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/onction-des-malades-1.webp": {
+  "alt": "Extreme Unction",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Rogier van der Weyden",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Extreme_Unction_Rogier_Van_der_Weyden.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/funerailles-1.webp": {
+  "alt": "French: la résurection du ChristThe Resurrectiontitle QS:P1476,fr:\"la résurection du Christ\"label QS:Lfr,\"la résurection",
+  "le": "2026-12-21",
+  "etiquettes": [
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Louis Finson",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Finsonius-resurrection.jpg",
    "source": "Wikimedia Commons"
   }
  }
