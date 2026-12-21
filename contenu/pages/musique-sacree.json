@@ -1,105 +1,135 @@
 {
  "titre": "Musique sacrée",
  "rubrique": "engager",
- "description": "",
+ "description": "La musique sacrée à la paroisse La Croix glorieuse : le chœur Laudem gloriae, dirigé par Étienne Stoffel, chante le grégorien et la polyphonie à la messe. Le chœur recherche ténors et basses, tous niveaux.",
  "blocs": [
   {
-   "type": "boutons",
+   "type": "entete",
+   "surtitre": "S’engager · Servir la liturgie",
+   "titre": "Musique sacrée",
+   "citation": "Chantez au Seigneur un cantique nouveau ; que sa louange retentisse dans l’assemblée des saints.",
+   "reference": "Psaume 149, 1",
+   "texte": "Du chant grégorien aux grandes œuvres polyphoniques, la paroisse veut sauvegarder et transmettre le patrimoine musical de l’Église, et le faire résonner là où il est né : dans la liturgie.",
    "boutons": [
     {
-     "texte": "Contactez le chef de choeur",
-     "lien": "tel:06 08 64 80 86"
-    }
-   ]
-  },
-  {
-   "type": "galerie",
-   "images": [
-    {
-     "src": "/images/musique-sacree-1.webp",
-     "alt": "",
-     "lien": "/musique-sacree/",
-     "titre": "Présentation"
+     "texte": "Rejoindre le chœur",
+     "lien": "#rejoindre"
     },
     {
-     "src": "/images/musique-sacree-2.webp",
-     "alt": "",
-     "lien": "/musique-sacree/",
-     "titre": "Extraits musicaux"
+     "texte": "Le chœur Laudem gloriae",
+     "lien": "#choeur"
     }
-   ]
+   ],
+   "image": "/images/musique-sacree-1.webp",
+   "alt": "Le chœur Laudem gloriae pendant une messe à l’église Saint-Louis"
   },
   {
-   "type": "texte",
-   "html": "<h2>Présentation</h2>"
-  },
-  {
-   "type": "texte",
-   "html": "<h3><em>La paroisse La Croix Glorieuse a inscrit dans ses objectifs principaux la beauté de la Liturgie ainsi que la sauvegarde et la transmission du patrimoine musical suscité par l’Eglise depuis plus d’un millénaire, allant du chant grégorien aux grandes œuvres polyphoniques. Le répertoire de la musique sacrée n’a pas été composé pour le concert, mais bel et bien pour la Liturgie.</em></h3><h3><em><br></em></h3><h3><em>La paroisse La Croix Glorieuse souhaite ainsi replacer véritablement ces œuvres autant que possible dans le contexte original de leur création, à savoir la liturgie. Pour ce faire, elle s'appuie sur le chœur Laudem gloriae et ses organistes.</em><br></h3>"
-  },
-  {
-   "type": "boutons",
-   "boutons": [
+   "type": "chiffres",
+   "items": [
     {
-     "texte": "Contactez le chef de choeur",
-     "lien": "tel:06 08 64 80 86"
+     "valeur": "1994",
+     "texte": "fondation du chœur Laudem gloriae"
+    },
+    {
+     "valeur": "15",
+     "texte": "choristes environ"
+    },
+    {
+     "valeur": "Jeudi",
+     "texte": "répétition chaque semaine"
+    },
+    {
+     "valeur": "Ténors et basses",
+     "texte": "recherchés, tous niveaux"
     }
    ]
   },
   {
-   "type": "texte",
-   "html": "<h2>Le chœur « Laudem gloriae »</h2>"
+   "type": "intertitre",
+   "surtitre": "1 · Pourquoi",
+   "texte": "Une musique faite pour la liturgie",
+   "ancre": "pourquoi"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "texte",
+       "html": "<p><strong>La paroisse La Croix glorieuse a inscrit parmi ses objectifs principaux la beauté de la liturgie</strong>, ainsi que la sauvegarde et la transmission du patrimoine musical suscité par l’Église depuis plus d’un millénaire, du chant grégorien aux grandes œuvres polyphoniques.</p><p>Ce répertoire n’a pas été composé pour le concert, mais pour la liturgie. La paroisse souhaite donc replacer ces œuvres, autant que possible, dans le cadre de leur création : la messe et les offices. Elle s’appuie pour cela sur le chœur Laudem gloriae et ses organistes.</p>"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "citation",
+       "texte": "Qui bene cantat, bis orat.",
+       "auteur": "Celui qui chante bien prie deux fois — adage attribué à saint Augustin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · Le chœur",
+   "texte": "Laudem gloriae",
+   "ancre": "choeur"
   },
   {
    "type": "texte",
-   "html": "<p>Le chœur <em>Laudem gloriae</em> est la chorale de la paroisse La Croix Glorieuse de Strasbourg, qui est sise à l'église St Louis (centre ville).</p><p>Créé en 1994 et dirigé par Etienne STOFFEL, c'est une chorale mixte actuellement composée d'une quinzaine de choristes. Il assure la partie musicale des célébrations selon la forme extraordinaire du rite romain.</p><p>Son répertoire se compose de parties distinctes et complémentaires :</p><ul><li>le chant grégorien des dimanches et fêtes, qui est partie intégrante des célébrations dans la forme extraordinaire tout au long de l'année liturgique ;</li><li>de diverses formes de musique sacrée polyphonique : messes et motets de toutes époques depuis la fin du Moyen-Age et la Renaissance jusqu'au XXème siècle, en passant par l'époque baroque, Bach, Mozart, Haydn, Liszt, Franck, Duruflé, etc...</li></ul><p>Les répétitions sont hebdomadaires sauf en périodes de vacances. Elles ont lieu généralement le jeudi à 19h30 ou 20h30 selon les cas et durent en moyenne 1h45. La chorale répète dans une salle du presbytère paroissial, et si nécessaire à l'église St Louis.</p><p>A l'occasion de grandes fêtes et de circonstances exceptionnelles, le chœur peut être complété par des solistes pour l’interprétation d'œuvres pour solistes, chœur et instruments.</p>"
+   "html": "<p><strong>Le chœur Laudem gloriae est la chorale de la paroisse La Croix glorieuse</strong>, à l’église Saint-Louis-en-ville, au centre de Strasbourg. Créé en 1994 et dirigé par Étienne Stoffel, c’est un chœur mixte d’une quinzaine de choristes, qui assure la partie musicale des célébrations selon le missel traditionnel. Pour les grandes fêtes, il peut être complété par des solistes et des instruments.</p>"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "livre",
+     "titre": "Le chant grégorien",
+     "texte": "Le propre des dimanches et des fêtes, partie intégrante de la liturgie tout au long de l’année."
+    },
+    {
+     "icone": "etoile",
+     "titre": "La polyphonie",
+     "texte": "Messes et motets de toutes les époques : Renaissance, baroque, Bach, Mozart, Haydn, Liszt, Franck, Duruflé…"
+    },
+    {
+     "icone": "horloge",
+     "titre": "Les répétitions",
+     "texte": "Chaque semaine hors vacances, le jeudi à 19 h 30 ou 20 h 30 selon les cas, pendant 1 h 45 environ, au presbytère ou à l’église."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · Nos musiciens",
+   "texte": "Maître de chapelle : Étienne Stoffel",
+   "ancre": "musiciens"
   },
   {
    "type": "texte",
-   "html": "<h2>Nos musiciens</h2>"
+   "html": "<p>Violoncelliste et chef de chœur, Chevalier de l’ordre des Arts et des Lettres, titulaire de premiers prix du Conservatoire national supérieur de musique de Paris, <strong>Étienne Stoffel</strong> a enseigné le violoncelle, la musique de chambre et le chant grégorien aux conservatoires de Metz et de Colmar de 1972 à 1985, puis au conservatoire de Strasbourg et à la Haute École des arts du Rhin jusqu’en 2014.</p><p>En 1975, il a fondé le Centre d’études grégoriennes de Metz, puis en 1996 l’ensemble Trecanum, groupe vocal de musique sacrée médiévale invité dans toute l’Europe, dont il est le directeur artistique. Maître de chapelle de la paroisse, il dirige le chœur Laudem gloriae, fondé en 1994 dans le cadre de la communauté traditionnelle Saint-Arbogast avant de devenir la chorale paroissiale de La Croix glorieuse.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Rejoindre le chœur",
+   "texte": "Ténors et basses, nous vous attendons",
+   "ancre": "rejoindre-intro"
   },
   {
    "type": "texte",
-   "html": "<h3>MAÎTRE DE CHAPELLE : ETIENNE STOFFEL</h3>"
-  },
-  {
-   "type": "texte",
-   "html": "<p>Violoncelliste et chef de chœur, <em>Chevalier de l’Ordre des Arts et des Lettres</em>, titulaire de 1ers prix du Conservatoire National Supérieur de Musique de Paris, Etienne Stoffel a enseigné le violoncelle, la musique de chambre et le chant grégorien aux Conservatoires de Metz et de Colmar entre 1972 et 1985, puis au Conservatoire de Strasbourg et la Haute Ecole des Arts du Rhin jusqu’en 2014.</p><p>En 1975, il a fondé le <em>Centre d’Etudes Grégoriennes de Metz</em>, puis en 1996 l'<em>Ensemble Trecanum</em>, groupe vocal de musique sacrée médiévale qui est invité à chanter dans toute l’Europe, et dont il est le directeur artistique.</p><p>Maître de Chapelle à la Paroisse La Croix Glorieuse de Strasbourg, Etienne Stoffel y dirige le Chœur <em>Laudem Gloriae</em>, fondé en 1994 dans le cadre de la Communauté traditionnelle St Arbogast, avant de devenir la chorale paroissiale de La Croix Glorieuse à Strasbourg.</p>"
+   "html": "<p><strong>Le chœur recherche des ténors et des basses.</strong> Tous les niveaux sont les bienvenus : il n’est pas nécessaire d’être un chanteur confirmé pour servir la liturgie par le chant.</p>"
   },
   {
    "type": "formulaire",
    "formulaire": "contact",
    "objet": "Musique sacrée",
    "titre": "Rejoindre le chœur",
-   "intro": "Vous chantez et souhaitez rejoindre le chœur Laudem gloriae ? Laissez-nous un message : le chef de chœur vous recontactera."
-  },
-  {
-   "type": "texte",
-   "html": "<h2>Extraits musicaux</h2>"
-  },
-  {
-   "type": "texte",
-   "html": "<h3>motet <strong>Laetatus sum, Bernard LIENHARDT</strong></h3>"
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>Enregistrement du motet lors du concert du 8 mai 2014</strong>, offert pour le 25e anniversaire de la paroisse</p>"
-  },
-  {
-   "type": "html",
-   "html": "<iframe frameborder=\"0\" height=\"102px\" scrolling=\"no\" src=\"https://anchor.fm/florent-molin/embed/episodes/Laetatus-sum---Bernard-Lienhardt-e1ta85v\" title=\"Embedded content\" width=\"400px\"></iframe>"
-  },
-  {
-   "type": "texte",
-   "html": "<h3>Ténèbres du vendredi Saint</h3>"
-  },
-  {
-   "type": "texte",
-   "html": "<p><strong>Enregistrement 2022</strong></p>"
-  },
-  {
-   "type": "html",
-   "html": "<iframe frameborder=\"0\" height=\"102px\" scrolling=\"no\" src=\"https://anchor.fm/florent-molin/embed/episodes/Tnbres-du-Vendredi-Saint-e1ta8d3\" title=\"Embedded content\" width=\"400px\"></iframe>"
+   "intro": "Vous chantez et souhaitez rejoindre le chœur Laudem gloriae ? Laissez-nous un message : le chef de chœur vous recontactera.",
+   "ancre": "rejoindre"
   }
  ],
  "ancien": [
