@@ -5,7 +5,9 @@ on:
     paths-ignore: ['images/**', 'fichiers/**']   # photos et fichiers envoyés par l'éditeur : publiés avec la page qui les utilise
   schedule:
     - cron: '7 * * * *'   # chaque heure : pages et articles programmés
-    - cron: '59 22 24 12 *'   # 24 décembre, 23 h 59 (heure de Paris) : conte de Noël
+    - cron: '1 22 24 12 *'   # 24 décembre, 23 h (heure de Paris) : conte de Noël
+    - cron: '25 22 24 12 *'   # 23 h 25 : second passage, au cas où GitHub aurait manqué le premier
+    - cron: '45 22 24 12 *'   # 23 h 45 : dernier passage avant le mail de minuit
   workflow_dispatch:
 permissions:
   contents: read
