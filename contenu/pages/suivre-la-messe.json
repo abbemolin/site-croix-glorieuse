@@ -28,10 +28,10 @@
   "fin": "Les prêtres sont à votre disposition à la sortie de la messe. Vous pouvez aussi écrire au secrétariat : secretariat@croix-glorieuse.org."
  },
  "images": {
-  "hero": "/images/messe/hero.webp",
-  "missel": "/images/messe/missel.webp",
-  "barroux": "/images/messe/barroux.webp",
-  "communion": "/images/messe/communion.webp"
+  "hero": "/images/notre-histoire-1.webp",
+  "missel": "/images/suivre-la-messe-1.webp",
+  "barroux": "/images/suivre-la-messe-2.webp",
+  "communion": "/images/suivre-la-messe-3.webp"
  },
  "moments": [
   {
@@ -43,7 +43,7 @@
    "grande": "Debout",
    "commentaire": "On se lève quand le prêtre et les servants entrent dans le chœur.",
    "resume": "Le prêtre et les servants entrent : on se lève.",
-   "image": "/images/messe/g1.webp"
+   "image": "/images/suivre-la-messe-4.webp"
   },
   {
    "id": "g2",
@@ -54,7 +54,7 @@
    "grande": "Debout",
    "commentaire": "Le dimanche, avant la grand'messe, le prêtre asperge les fidèles d'eau bénite : on fait le signe de croix quand l'eau nous atteint.",
    "resume": "Le dimanche, le prêtre bénit l'assemblée avec l'eau bénite.",
-   "image": "/images/messe/g2.webp"
+   "image": "/images/suivre-la-messe-5.webp"
   },
   {
    "id": "g3",
@@ -65,7 +65,7 @@
    "grande": "Debout, la chorale chante l'introït",
    "commentaire": "Au pied de l'autel, le prêtre récite le psaume 42 et le Confiteor : il se reconnaît pécheur avant de monter à l'autel.",
    "resume": "Au pied de l'autel, le prêtre se prépare et demande pardon.",
-   "image": "/images/messe/g3.webp"
+   "image": "/images/suivre-la-messe-6.webp"
   },
   {
    "id": "g4",
@@ -76,7 +76,7 @@
    "grande": "Debout",
    "commentaire": "Au Gloria, on incline la tête au nom de Jésus.",
    "resume": "Le chant d'entrée, puis on implore et on loue Dieu.",
-   "image": "/images/messe/g4.webp"
+   "image": "/images/suivre-la-messe-7.webp"
   },
   {
    "id": "g5",
@@ -87,7 +87,7 @@
    "grande": "Debout",
    "commentaire": "La prière du jour, que le prêtre dit au nom de tous. On répond Amen.",
    "resume": "La prière du jour, dite au nom de tous.",
-   "image": "/images/messe/g5.webp"
+   "image": "/images/suivre-la-messe-8.webp"
   },
   {
    "id": "g6",
@@ -98,7 +98,7 @@
    "grande": "Assis",
    "commentaire": "Lecture d'une lettre des Apôtres, puis chant du graduel.",
    "resume": "On écoute une lettre des Apôtres.",
-   "image": "/images/messe/g6.webp"
+   "image": "/images/suivre-la-messe-9.webp"
   },
   {
    "id": "g7",
@@ -109,7 +109,7 @@
    "grande": "Debout",
    "commentaire": "Avec le prêtre, on trace trois petites croix avec le pouce : sur le front, sur les lèvres et sur le cœur.",
    "resume": "On se lève pour écouter la parole du Christ.",
-   "image": "/images/messe/g7.webp"
+   "image": "/images/suivre-la-messe-10.webp"
   },
   {
    "id": "g8",
@@ -120,7 +120,7 @@
    "grande": "Assis",
    "commentaire": "Le prêtre commente les textes du jour.",
    "resume": "Le prêtre explique les textes du jour.",
-   "image": "/images/messe/g8.webp"
+   "image": "/images/suivre-la-messe-11.webp"
   },
   {
    "id": "g9",
@@ -131,7 +131,7 @@
    "grande": "Debout",
    "commentaire": "Le Credo est prié aux grandes fêtes et le dimanche. On fait la génuflexion à « Et incarnatus est ».",
    "resume": "Ensemble, on proclame la foi de l'Église.",
-   "image": "/images/messe/g9.webp"
+   "image": "/images/suivre-la-messe-12.webp"
   },
   {
    "id": "g10",
@@ -142,7 +142,7 @@
    "grande": "Assis (debout pour l'encensement)",
    "commentaire": "Le prêtre offre le pain et le vin.",
    "resume": "Le prêtre offre le pain et le vin.",
-   "image": "/images/messe/g10.webp"
+   "image": "/images/suivre-la-messe-13.webp"
   },
   {
    "id": "g11",
@@ -153,7 +153,7 @@
    "grande": "Debout, on se met à genoux à la fin du Sanctus",
    "commentaire": "La préface est un chant d'action de grâce ; elle s'achève par le Sanctus. Le servant sonne trois fois les cloches.",
    "resume": "Une prière d'action de grâce, qui s'achève par le Sanctus.",
-   "image": "/images/messe/g11.webp"
+   "image": "/images/suivre-la-messe-14.webp"
   },
   {
    "id": "g12",
@@ -164,7 +164,7 @@
    "grande": "À genoux",
    "commentaire": "Le cœur de la messe. À l'élévation, la clochette sonne : regardez l'hostie puis le calice, et inclinez-vous.",
    "resume": "Le cœur de la messe : le pain et le vin deviennent le Corps et le Sang du Christ.",
-   "image": "/images/messe/g12.webp"
+   "image": "/images/suivre-la-messe-15.webp"
   },
   {
    "id": "g13",
@@ -175,7 +175,7 @@
    "grande": "Debout",
    "commentaire": "On prie le Notre Père avec le prêtre.",
    "resume": "On prie le Notre Père et l'on se prépare à communier.",
-   "image": "/images/messe/g13.webp"
+   "image": "/images/suivre-la-messe-16.webp"
   },
   {
    "id": "g14",
@@ -186,7 +186,7 @@
    "grande": "À genoux",
    "commentaire": "",
    "resume": "Les fidèles reçoivent le Corps du Christ.",
-   "image": "/images/messe/g14.webp"
+   "image": "/images/suivre-la-messe-17.webp"
   },
   {
    "id": "g15",
@@ -197,7 +197,7 @@
    "grande": "Debout",
    "commentaire": "Dernière oraison, puis renvoi : on répond « Deo gratias ».",
    "resume": "Une dernière prière, puis l'envoi.",
-   "image": "/images/messe/g15.webp"
+   "image": "/images/suivre-la-messe-18.webp"
   },
   {
    "id": "g16",
@@ -208,7 +208,7 @@
    "grande": "À genoux",
    "commentaire": "On fait le signe de croix.",
    "resume": "Le prêtre bénit l'assemblée.",
-   "image": "/images/messe/g16.webp"
+   "image": "/images/suivre-la-messe-19.webp"
   },
   {
    "id": "g17",
@@ -219,7 +219,7 @@
    "grande": "Debout. Le Dernier Évangile est prié en silence par le prêtre",
    "commentaire": "Le début de l'Évangile selon saint Jean. On fait la génuflexion à « Et Verbum caro factum est ».",
    "resume": "Le début de l'Évangile selon saint Jean clôt la messe.",
-   "image": "/images/messe/g17.webp"
+   "image": "/images/suivre-la-messe-20.webp"
   }
  ],
  "reponses": [

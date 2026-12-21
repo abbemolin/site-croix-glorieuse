@@ -2,14 +2,14 @@
  "titre": "Chemin de Croix médité",
  "rubrique": "prier",
  "description": "Ma vie, nul ne la prend, mais c’est moi qui la donne. » Les quatorze stations méditées pas à pas.",
- "image": "/images/chemin-de-croix-4.webp",
+ "image": "/images/chemin-de-croix-medite-1.webp",
  "blocs": [
   {
    "type": "entete",
    "surtitre": "Chemin de Croix",
    "titre": "Chemin de Croix médité",
    "texte": "« Ma vie, nul ne la prend, mais c’est moi qui la donne. » Les quatorze stations méditées pas à pas.",
-   "image": "/images/chemin-de-croix-4.webp",
+   "image": "/images/chemin-de-croix-medite-1.webp",
    "boutons": [
     {
      "texte": "Lire les stations",

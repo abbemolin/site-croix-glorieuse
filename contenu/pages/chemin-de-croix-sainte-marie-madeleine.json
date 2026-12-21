@@ -2,14 +2,14 @@
  "titre": "Avec sainte Marie-Madeleine",
  "rubrique": "prier",
  "description": "Chemin de croix médité par l’abbé Nicolas Tousch.",
- "image": "/images/chemin-de-croix-3.webp",
+ "image": "/images/chemin-de-croix-sainte-marie-madeleine-1.webp",
  "blocs": [
   {
    "type": "entete",
    "surtitre": "Chemin de Croix",
    "titre": "Avec sainte Marie-Madeleine",
    "texte": "Chemin de croix médité par l’abbé Nicolas Tousch.",
-   "image": "/images/chemin-de-croix-3.webp",
+   "image": "/images/chemin-de-croix-sainte-marie-madeleine-1.webp",
    "boutons": [
     {
      "texte": "Écouter",

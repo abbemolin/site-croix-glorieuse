@@ -762,7 +762,7 @@ ${blocs(a.blocs, ctx)}
 
 // ---------- accueil ----------
 export const ACCUEIL_DEFAUT = {
-  hero: { image: '/images/messe/hero.webp', surtitre: 'Église Saint-Louis-en-ville · Strasbourg', titre: 'La beauté de la liturgie, au cœur de Strasbourg', phrase: '',
+  hero: { image: '/images/notre-histoire-1.webp', surtitre: 'Église Saint-Louis-en-ville · Strasbourg', titre: 'La beauté de la liturgie, au cœur de Strasbourg', phrase: '',
     raccourcis: [{ texte: 'Se confesser', lien: '/confession/' }, { texte: 'Baptême', lien: '/bapteme/' }, { texte: 'Mariage', lien: '/mariage/' }, { texte: 'Catéchisme', lien: '/catechisme/' }] },
   actions: [
     { icone: 'croix', titre: 'Faire célébrer une messe', texte: 'Choisir une date en ligne', lien: '/faire-celebrer-une-messe/' },

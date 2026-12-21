@@ -2,14 +2,14 @@
  "titre": "Chemin de lumière",
  "rubrique": "prier",
  "description": "Après Pâques, méditer la Résurrection du Christ en vingt stations.",
- "image": "/images/chemin-de-croix-10.webp",
+ "image": "/images/chemin-de-lumiere-1.webp",
  "blocs": [
   {
    "type": "entete",
    "surtitre": "Chemin de Croix",
    "titre": "Chemin de lumière",
    "texte": "Après Pâques, méditer la Résurrection du Christ en vingt stations.",
-   "image": "/images/chemin-de-croix-10.webp",
+   "image": "/images/chemin-de-lumiere-1.webp",
    "boutons": [
     {
      "texte": "Lire les stations",

@@ -7,7 +7,11 @@ import { chargerAmis } from './flux.mjs';
 
 const RACINE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SORTIE = path.join(RACINE, '_site');
-const lire = (f) => JSON.parse(fs.readFileSync(path.join(RACINE, f), 'utf8'));
+// Photos renommées (contenu/images-renommees.json : ancien → nouveau) : les anciennes adresses encore présentes
+// dans un contenu (brouillon publié plus tard, copie…) sont remplacées à la lecture, et restent servies (liens déjà envoyés).
+const RENOMMEES = fs.existsSync(path.join(RACINE, 'contenu/images-renommees.json')) ? JSON.parse(fs.readFileSync(path.join(RACINE, 'contenu/images-renommees.json'), 'utf8')) : {};
+const renommer = (t) => t.replace(/\/images\/[A-Za-z0-9._\/-]+\.(?:webp|jpe?g|png|gif|svg)/g, (m) => RENOMMEES[m] || m);
+const lire = (f) => JSON.parse(renommer(fs.readFileSync(path.join(RACINE, f), 'utf8')));
 const ecrire = (chemin, html) => {
   const f = path.join(SORTIE, chemin.endsWith('/') ? chemin + 'index.html' : chemin);
   fs.mkdirSync(path.dirname(f), { recursive: true });
@@ -149,6 +153,7 @@ for (const [ancien, nouveau] of Object.entries(redirections)) {
 
 // ---------- fichiers statiques ----------
 copier('images', 'images');
+for (const [ancien, nouveau] of Object.entries(RENOMMEES)) { const de = path.join(RACINE, nouveau), vers = path.join(SORTIE, ancien); if (fs.existsSync(de) && !fs.existsSync(vers)) { fs.mkdirSync(path.dirname(vers), { recursive: true }); fs.copyFileSync(de, vers); } }
 copier('statique', 'statique');
 fs.copyFileSync(path.join(RACINE, 'gabarit/style.css'), path.join(SORTIE, 'statique/style.css'));
 fs.copyFileSync(path.join(RACINE, 'gabarit/site.js'), path.join(SORTIE, 'statique/site.js'));

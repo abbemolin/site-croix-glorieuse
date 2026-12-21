@@ -1,18 +1,855 @@
 {
+ "/images/adoration-1.webp": {
+  "etiquettes": [
+   "Adoration"
+  ]
+ },
+ "/images/audios-1.webp": {
+  "alt": "Grand altarpiece (1)",
+  "le": "2026-12-17",
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/audios-2.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/catechisme-adultes-1.webp": {
+  "etiquettes": [
+   "Catéchisme"
+  ]
+ },
+ "/images/catechisme-adultes-2.webp": {
+  "etiquettes": [
+   "Catéchisme"
+  ]
+ },
+ "/images/chapelet-de-saint-michel-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelet-pour-le-conclave-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-16.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-17.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-18.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-22.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-39.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-42.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chapelets-51.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-avec-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-chanoine-gouyaud-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-chretiens-persecutes-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-des-malades-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-herrade-de-landsberg-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-il-s-est-livre-pour-moi-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-marie-coredemptrice-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-medite-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-mgr-dollmann-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-notre-dame-des-douleurs-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-pensees-du-coeur-de-jesus-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-rene-kuder-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-saint-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-croix-sainte-marie-madeleine-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/chemin-de-lumiere-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/cor-unum-1.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/cor-unum-2.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/cor-unum-3.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/cor-unum-4.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/cor-unum-5.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/ecoles-1.webp": {
+  "etiquettes": [
+   "Écoles"
+  ]
+ },
+ "/images/ecoles-2.webp": {
+  "etiquettes": [
+   "Écoles"
+  ]
+ },
+ "/images/ecoles-3.webp": {
+  "etiquettes": [
+   "Écoles"
+  ]
+ },
+ "/images/les-anges-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/les-anges-2.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/lettre-a-marie-annonciation-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/lettre-a-marie-dimanche-de-la-misericorde-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/lettre-a-marie-matin-de-paques-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/lettre-a-marie-samedi-saint-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/lettre-a-marie-vendredi-saint-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/misericorde-divine-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/misericordiae-1.webp": {
+  "etiquettes": [
+   "Jeunes"
+  ]
+ },
+ "/images/musique-sacree-1.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/musique-sacree-2.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/neuvaine-assomption-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaine-immaculee-conception-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaine-ordination-diacres-1.webp": {
+  "etiquettes": [
+   "Ordinations",
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaine-saint-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaine-saint-joseph-artisan-de-paix-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaine-sainte-marie-madeleine-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaines-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/neuvaines-6.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/notre-histoire-1.webp": {
+  "etiquettes": [
+   "Église Saint-Louis"
+  ]
+ },
+ "/images/nouvel-article-1.webp": {
+  "alt": "Noel Instagram 1",
+  "le": "2026-12-21"
+ },
+ "/images/ordination-abbe-le-gall-1.webp": {
+  "etiquettes": [
+   "Ordinations"
+  ]
+ },
+ "/images/patronage-1.webp": {
+  "etiquettes": [
+   "Patronage"
+  ]
+ },
  "/images/rorate-caeli-antifona-feat.webp": {
   "alt": "Rorate caeli antifona feat",
   "le": "2026-12-09",
   "point": [
    18,
    53
+  ],
+  "etiquettes": [
+   "Fêtes et processions"
   ]
  },
- "/images/grand-altarpiece-1.webp": {
-  "alt": "Grand altarpiece (1)",
-  "le": "2026-12-17"
+ "/images/rosaire-abbe-gonsallo-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
  },
- "/images/noel-2026-instagram-1.webp": {
-  "alt": "Noel Instagram 1",
-  "le": "2026-12-21"
+ "/images/rosaire-abbe-monneau-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-abbe-ruhlmann-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-avec-saint-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-avent-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-benoit-xvi-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-bon-pasteur-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-careme-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-chanoine-gouyaud-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-christ-roi-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-doux-coeur-de-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-explique-aux-enfants-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-jubile-2025-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-marie-figure-de-l-eglise-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-marie-notre-mere-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-medaille-miraculeuse-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-medecin-des-ames-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-mere-du-bon-conseil-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-mgr-dollmann-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-mgr-kratz-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-misericorde-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-l-eucharistie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-la-salette-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-lourdes-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-marienthal-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-pontmain-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-de-strasbourg-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-notre-dame-des-douleurs-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-nouvelle-evangelisation-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-pape-francois-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-pere-eternel-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-perpetuel-secours-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-pour-bien-communier-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-pour-vaincre-la-peur-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-premiers-samedis-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-reine-de-la-paix-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-reine-des-anges-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-remede-a-la-deprime-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-saint-carlo-acutis-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-saint-charles-de-foucauld-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-saint-josemaria-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-saint-joseph-chanoine-gouyaud-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-sainte-odile-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/rosaire-vierge-du-pilier-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-10.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-11.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-12.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-13.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-14.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-15.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-2.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-3.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-4.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-5.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-6.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-7.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-8.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-9.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/suivre-la-messe-1.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-10.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-11.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-12.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-13.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-14.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-15.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-16.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-17.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-18.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-19.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-2.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-20.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-3.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-4.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-5.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-6.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-7.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-8.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/suivre-la-messe-9.webp": {
+  "etiquettes": [
+   "Messes"
+  ]
+ },
+ "/images/un-mois-avec-allez-a-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-etre-marie-pour-jesus-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-l-amour-de-jesus-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-la-femme-revetue-du-soleil-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-la-passion-du-christ-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-bon-larron-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-corps-mystique-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-fils-prodigue-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-je-vous-salue-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-mois-de-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-rosaire-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-sacre-coeur-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-scapulaire-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-le-signe-de-croix-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-joies-de-marie-au-paradis-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-joies-terrestres-de-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-litanies-de-lorette-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-miracles-eucharistiques-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-premiers-vendredis-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-les-vocations-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-nos-defunts-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-notre-dame-d-akita-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-notre-dame-de-fatima-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-notre-dame-de-l-ile-bouchard-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-notre-dame-des-douleurs-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-saint-joseph-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-saint-joseph-un-homme-pour-notre-temps-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-saint-michel-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/un-mois-avec-toutes-les-raisons-d-aimer-marie-1.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
  }
 }

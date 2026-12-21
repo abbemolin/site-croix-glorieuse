@@ -2,7 +2,7 @@
  "titre": "Neuvaine paroissiale à saint Joseph",
  "rubrique": "prier",
  "description": "Neuf jours pour contempler l’époux de Marie, le père nourricier de Jésus et le protecteur de l’Église.",
- "image": "/images/neuvaines-2.webp",
+ "image": "/images/neuvaine-saint-joseph-1.webp",
  "ancien": [
   "/3"
  ],
@@ -12,7 +12,7 @@
    "surtitre": "Neuvaine",
    "titre": "Neuvaine paroissiale à saint Joseph",
    "texte": "Neuf jours pour contempler l’époux de Marie, le père nourricier de Jésus et le protecteur de l’Église.",
-   "image": "/images/neuvaines-2.webp",
+   "image": "/images/neuvaine-saint-joseph-1.webp",
    "boutons": [
     {
      "texte": "Écouter",

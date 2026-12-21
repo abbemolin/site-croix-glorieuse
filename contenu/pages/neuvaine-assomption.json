@@ -2,7 +2,7 @@
  "titre": "Neuvaine de l’Assomption",
  "rubrique": "prier",
  "description": "Neuf jours pour se préparer à la fête de l’Assomption avec Marie, élevée corps et âme au Ciel, merveilleux signe d’espérance.",
- "image": "/images/neuvaines-3.webp",
+ "image": "/images/neuvaine-assomption-1.webp",
  "ancien": [
   "/neuvaine-assomption"
  ],
@@ -12,7 +12,7 @@
    "surtitre": "Neuvaine",
    "titre": "Neuvaine de l’Assomption",
    "texte": "Neuf jours pour se préparer à la fête de l’Assomption avec Marie, élevée corps et âme au Ciel, merveilleux signe d’espérance.",
-   "image": "/images/neuvaines-3.webp",
+   "image": "/images/neuvaine-assomption-1.webp",
    "boutons": [
     {
      "texte": "Écouter",

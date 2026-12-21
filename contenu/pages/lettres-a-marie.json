@@ -13,7 +13,7 @@
    "citation": "Voici ta mère.",
    "reference": "Jean 19, 27",
    "texte": "Des prières personnelles adressées à la Vierge Marie, comme on écrit à sa mère : à lire, à écouter, et à signer de son nom.",
-   "image": "/images/lettres-a-marie-4.webp",
+   "image": "/images/lettre-a-marie-matin-de-paques-1.webp",
    "boutons": [
     {
      "texte": "Choisir une lettre",
@@ -44,35 +44,35 @@
    "type": "cartes",
    "cartes": [
     {
-     "src": "/images/lettres-a-marie-1.webp",
+     "src": "/images/lettre-a-marie-annonciation-1.webp",
      "alt": "",
      "lien": "/lettre-a-marie-annonciation/",
      "titre": "Lettre à Marie pour l’Annonciation",
      "texte": "Le 25 mars, avec le « oui » de Marie."
     },
     {
-     "src": "/images/lettres-a-marie-2.webp",
+     "src": "/images/lettre-a-marie-vendredi-saint-1.webp",
      "alt": "",
      "lien": "/lettre-a-marie-vendredi-saint/",
      "titre": "Lettre à Marie pour le Vendredi saint",
      "texte": "Au pied de la Croix, avec la Mère des douleurs."
     },
     {
-     "src": "/images/lettres-a-marie-3.webp",
+     "src": "/images/lettre-a-marie-samedi-saint-1.webp",
      "alt": "",
      "lien": "/lettre-a-marie-samedi-saint/",
      "titre": "Lettre à Marie pour le Samedi saint",
      "texte": "Dans le silence du tombeau, l’espérance de Marie."
     },
     {
-     "src": "/images/lettres-a-marie-4.webp",
+     "src": "/images/lettre-a-marie-matin-de-paques-1.webp",
      "alt": "",
      "lien": "/lettre-a-marie-matin-de-paques/",
      "titre": "Lettre à Marie pour le matin de Pâques",
      "texte": "La joie de la Mère à l’aube de la Résurrection."
     },
     {
-     "src": "/images/lettres-a-marie-5.webp",
+     "src": "/images/lettre-a-marie-dimanche-de-la-misericorde-1.webp",
      "alt": "",
      "lien": "/lettre-a-marie-dimanche-de-la-misericorde/",
      "titre": "Lettre à Marie pour le dimanche de la Miséricorde",

@@ -2,14 +2,14 @@
  "titre": "Les stations de René Kuder",
  "rubrique": "prier",
  "description": "Chemin de croix méditatif devant les stations peintes par René Kuder en l’église Sainte-Madeleine de Strasbourg.",
- "image": "/images/chemin-de-croix-12.webp",
+ "image": "/images/chemin-de-croix-rene-kuder-1.webp",
  "blocs": [
   {
    "type": "entete",
    "surtitre": "Chemin de Croix",
    "titre": "Les stations de René Kuder",
    "texte": "Chemin de croix méditatif devant les stations peintes par René Kuder en l’église Sainte-Madeleine de Strasbourg.",
-   "image": "/images/chemin-de-croix-12.webp",
+   "image": "/images/chemin-de-croix-rene-kuder-1.webp",
    "boutons": [
     {
      "texte": "Écouter",

@@ -10,7 +10,7 @@
    "citation": "Tous, dans un même esprit, persévéraient dans la prière avec les femmes, et Marie, mère de Jésus.",
    "reference": "Actes 1, 14",
    "texte": "Neuf jours de prière confiante pour préparer une fête ou demander une grâce : nos neuvaines sont à lire et à écouter, jour après jour.",
-   "image": "/images/neuvaines-3.webp",
+   "image": "/images/neuvaine-assomption-1.webp",
    "boutons": [
     {
      "texte": "Choisir une neuvaine",
@@ -45,49 +45,49 @@
    "type": "cartes",
    "cartes": [
     {
-     "src": "/images/neuvaines-4.webp",
+     "src": "/images/neuvaine-immaculee-conception-1.webp",
      "alt": "",
      "lien": "/neuvaine-immaculee-conception/",
      "titre": "Neuvaine à l’Immaculée Conception",
      "texte": "Du 29 novembre au 7 décembre, de la Genèse à Lourdes."
     },
     {
-     "src": "/images/neuvaines-5.webp",
+     "src": "/images/neuvaine-saint-joseph-artisan-de-paix-1.webp",
      "alt": "",
      "lien": "/neuvaine-saint-joseph-artisan-de-paix/",
      "titre": "Neuvaine à saint Joseph, artisan de paix",
      "texte": "Du 10 au 18 mars, avec le gardien du « Prince de la paix »."
     },
     {
-     "src": "/images/neuvaines-2.webp",
+     "src": "/images/neuvaine-saint-joseph-1.webp",
      "alt": "",
      "lien": "/neuvaine-saint-joseph/",
      "titre": "Neuvaine paroissiale à saint Joseph",
      "texte": "Neuf jours avec l’époux de Marie, protecteur de l’Église."
     },
     {
-     "src": "/images/neuvaines-7.webp",
+     "src": "/images/misericorde-divine-1.webp",
      "alt": "",
      "lien": "/misericorde-divine/#neuvaine",
      "titre": "Neuvaine à la Miséricorde divine",
      "texte": "Du Vendredi saint au samedi de Pâques, avec sainte Faustine."
     },
     {
-     "src": "/images/chapelets-33.webp",
+     "src": "/images/neuvaine-sainte-marie-madeleine-1.webp",
      "alt": "",
      "lien": "/neuvaine-sainte-marie-madeleine/",
      "titre": "Neuvaine à sainte Marie-Madeleine",
      "texte": "Du 13 au 21 juillet, avec l’apôtre des apôtres."
     },
     {
-     "src": "/images/neuvaines-3.webp",
+     "src": "/images/neuvaine-assomption-1.webp",
      "alt": "",
      "lien": "/neuvaine-assomption/",
      "titre": "Neuvaine de l’Assomption",
      "texte": "Du 6 au 14 août, avec Marie élevée au Ciel."
     },
     {
-     "src": "/images/chapelets-55.webp",
+     "src": "/images/neuvaine-ordination-diacres-1.webp",
      "alt": "",
      "lien": "/neuvaine-ordination-diacres/",
      "titre": "Neuvaine pour l’ordination des diacres",

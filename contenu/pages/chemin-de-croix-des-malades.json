@@ -2,14 +2,14 @@
  "titre": "Chemin de Croix des malades",
  "rubrique": "prier",
  "description": "Jésus s’adresse aux malades dans un cœur à cœur.",
- "image": "/images/chemin-de-croix-5.webp",
+ "image": "/images/chemin-de-croix-des-malades-1.webp",
  "blocs": [
   {
    "type": "entete",
    "surtitre": "Chemin de Croix",
    "titre": "Chemin de Croix des malades",
    "texte": "Jésus s’adresse aux malades dans un cœur à cœur.",
-   "image": "/images/chemin-de-croix-5.webp",
+   "image": "/images/chemin-de-croix-des-malades-1.webp",
    "boutons": [
     {
      "texte": "Écouter",
