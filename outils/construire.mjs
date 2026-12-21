@@ -62,7 +62,7 @@ const texteBlocs = (bl) => (bl || []).map((b) => b.type === 'texte' || b.type ==
   : b.type === 'boutons' ? b.boutons.map((x) => x.texte).join(' ') : '').join(' ').replace(/\s+/g, ' ').trim();
 const resume = (t, n = 155) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)) + '…';
 
-const ctx = { site, dims, pages, articles, accueil, photos, reutilisables, sons };
+const ctx = { enLigne: true, site, dims, pages, articles, accueil, photos, reutilisables, sons };
 R.preparer(ctx);
 const rendre = (chemin, fn) => { ctx.chemin = chemin; ecrire(chemin, fn()); plan.push(chemin); };
 const plan = [];

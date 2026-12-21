@@ -630,7 +630,36 @@ export const ACCUEIL_DEFAUT = {
 };
 export const ICONES_ACTIONS = ['croix', 'eau', 'anneaux', 'maison', 'livre', 'coeur', 'horloge', 'lieu', 'tel', 'textes', 'loupe'];
 
-function popup(p) {
+/* Fenêtre d'accueil en HTML collé : le code vit dans un cadre isolé (ses styles et scripts ne touchent pas la page).
+   Sur le site en ligne (ctx.enLigne, posé par la construction), le cadre a les droits dont les services extérieurs ont besoin ;
+   ailleurs (aperçu de l'éditeur, dans l'appli du secrétariat), il n'a accès ni à la page ni à la session. */
+const POPUP_TAILLES = ['petite', 'moyenne', 'grande', 'plein'];
+const POPUP_SCRIPT = `(function(){
+var dire=function(m){m.popup=1;parent.postMessage(m,'*')};
+var mesurer=function(){var b=document.body;if(!b)return;var m=parseFloat(getComputedStyle(b).marginBottom)||0;dire({hauteur:Math.ceil(Math.max(b.scrollHeight,b.getBoundingClientRect().bottom+m+scrollY))})};
+addEventListener('load',function(){mesurer();if(window.ResizeObserver)new ResizeObserver(mesurer).observe(document.body)});
+addEventListener('keydown',function(e){if(e.key==='Escape')dire({fermer:1})});
+document.addEventListener('click',function(e){
+if(!e.target.closest)return;
+if(e.target.closest('[data-fermer],a[href="#fermer"]')){e.preventDefault();dire({fermer:1});return}
+var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
+if(h.charAt(0)==='#'){e.preventDefault();var c=h.length>1&&document.getElementById(decodeURIComponent(h.slice(1)));if(c)c.scrollIntoView({behavior:'smooth'});return}
+dire({vu:1});
+if(!a.target&&/^https?:/.test(h)&&!/^https?:\\/\\/(www\\.|nouveau\\.)?croix-glorieuse\\.org/.test(h)){a.target='_blank';a.rel='noopener'}
+})})();`;
+function popupHtml(p, ctx) {
+  const code = String(p.html).trim().replace(/^```[a-z]*\s*\n/i, '').replace(/\n```$/, '').replace(/^\s*<!doctype[^>]*>/i, '');
+  const page = `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_top"><style>body{margin:0}</style><script>${POPUP_SCRIPT}</script>${code}`;
+  const droits = 'allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox' + (ctx && ctx.enLigne ? ' allow-same-origin allow-top-navigation-by-user-activation' : '');
+  const taille = POPUP_TAILLES.includes(p.taille) ? p.taille : 'moyenne';
+  return `<div class="popup popup-html popup-${taille}" data-popup="${attr(p.id || 'p')}"${p.debut ? ` data-debut="${attr(p.debut)}"` : ''}${p.fin ? ` data-fin="${attr(p.fin)}"` : ''} hidden role="dialog" aria-modal="true" aria-label="Annonce de la paroisse">
+<div class="popup-boite">
+<button type="button" class="popup-fermer rond" aria-label="Fermer">${icone('fermer', 20)}</button>
+<iframe title="Annonce de la paroisse" sandbox="${droits}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" data-code="${attr(page)}"></iframe>
+</div></div>`;
+}
+function popup(p, ctx) {
+  if (p && p.actif && p.mode === 'html') return String(p.html || '').trim() ? popupHtml(p, ctx) : '';
   if (!p || !p.actif || !(p.titre || p.texte)) return '';
   return `<div class="popup" data-popup="${attr(p.id || 'p')}"${p.debut ? ` data-debut="${attr(p.debut)}"` : ''}${p.fin ? ` data-fin="${attr(p.fin)}"` : ''} hidden role="dialog" aria-modal="true" aria-labelledby="popup-titre">
 <div class="popup-boite">
@@ -739,7 +768,7 @@ ${aujourdhui ? `<div class="h-aujourdhui" data-aujourdhui><span class="surtitre"
 </div>
 </section>
 ${sections}
-${popup(A.popup)}`;
+${popup(A.popup, ctx)}`;
   return gabarit({ site, titre: site.nom, description: site.phrase, chemin: '/', corps, classe: 'accueil', image: H.image });
 }
 
