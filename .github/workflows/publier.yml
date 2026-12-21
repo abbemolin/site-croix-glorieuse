@@ -5,6 +5,7 @@ on:
     paths-ignore: ['images/**', 'fichiers/**']   # photos et fichiers envoyés par l'éditeur : publiés avec la page qui les utilise
   schedule:
     - cron: '7 * * * *'   # chaque heure : pages et articles programmés
+    - cron: '59 22 24 12 *'   # 24 décembre, 23 h 59 (heure de Paris) : conte de Noël
   workflow_dispatch:
 permissions:
   contents: read

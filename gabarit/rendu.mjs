@@ -217,9 +217,12 @@ export const blocs = (liste, ctx) => (liste || []).map((b) => bloc(b, ctx)).join
 // ---------- sons (podcasts, contes) : bloc « Audio » ; lu par le lecteur du site (statique/lecteur.js) ----------
 export const dureeCourte = (s) => { s = Math.round(+s || 0); if (!s) return ''; const m = Math.round(s / 60); return m < 1 ? s + ' s' : m < 60 ? m + ' min' : Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + String(m % 60).padStart(2, '0') : ''); };
 /** Épisodes visibles d'une série, dans l'ordre de la série (numérotés : du premier au dernier ; sinon le plus récent d'abord). */
+// Un épisode daté n'est visible qu'à partir de sa date (heure de Paris) et, s'il en a une, de son heure (« heure » : "23:59").
+// Le site est reconstruit chaque heure (et aux heures prévues dans .github/workflows) : l'épisode apparaît à la première construction qui suit.
+const maintenantParis = (d) => d.toLocaleString('sv-SE', { timeZone: 'Europe/Paris' }).slice(0, 16);   // « 2026-12-24 23:59 »
 export function episodesVisibles(serie, maintenant = new Date()) {
-  const auj = new Date(maintenant.getTime() - maintenant.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-  const l = (serie.episodes || []).map((e, n) => ({ ...e, n: n + 1 })).filter((e) => e.src && !e.masque && (!e.date || e.date <= auj));
+  const ici = maintenantParis(maintenant);
+  const l = (serie.episodes || []).map((e, n) => ({ ...e, n: n + 1 })).filter((e) => e.src && !e.masque && (!e.date || `${e.date} ${/^\d\d:\d\d$/.test(e.heure || '') ? e.heure : '00:00'}` <= ici));
   return serie.ordre === 'recent' ? l.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')) || b.n - a.n) : l;
 }
 export const adresseSerie = (serie) => `/audios/${serie.id}/`;

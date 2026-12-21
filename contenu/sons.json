@@ -3,10 +3,66 @@
   {
    "id": "le-noel-de-saint-louis",
    "titre": "Le Noël de Saint Louis",
-   "description": "Conte pour la veillée de Noël 2026 en l'église Saint-Louis-en-Ville",
+   "description": "Conte de Noël de la paroisse, en l’année du huitième centenaire du sacre de saint Louis (1226 – 2026) : le jeune roi de douze ans, sa mère Blanche de Castille, et la crèche de Noël.",
    "image": "/images/grand-altarpiece-1.webp",
    "ordre": "numerote",
-   "episodes": []
+   "episodes": [
+    {
+     "id": "le-noel-de-saint-louis-00",
+     "titre": "Prologue — Bienvenue",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/00.mp3",
+     "duree": 172,
+     "taille": 2751469,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    },
+    {
+     "id": "le-noel-de-saint-louis-01",
+     "titre": "Tableau 1 — Le roi enfant",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/01.mp3",
+     "duree": 340,
+     "taille": 5441036,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    },
+    {
+     "id": "le-noel-de-saint-louis-02",
+     "titre": "Tableau 2 — Le complot",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/02.mp3",
+     "duree": 362,
+     "taille": 5787106,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    },
+    {
+     "id": "le-noel-de-saint-louis-03",
+     "titre": "Tableau 3 — Le manteau",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/03.mp3",
+     "duree": 290,
+     "taille": 4634793,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    },
+    {
+     "id": "le-noel-de-saint-louis-04",
+     "titre": "Tableau 4 — Le sacre de Reims",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/04.mp3",
+     "duree": 441,
+     "taille": 7048507,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    },
+    {
+     "id": "le-noel-de-saint-louis-05",
+     "titre": "Tableau 5 — La crèche de Noël",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/le-noel-de-saint-louis/05.mp3",
+     "duree": 690,
+     "taille": 11042107,
+     "date": "2026-12-24",
+     "heure": "23:59"
+    }
+   ],
+   "theme": "contes"
   },
   {
    "id": "chemin-de-croix-marie-coredemptrice",
