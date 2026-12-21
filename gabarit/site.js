@@ -310,6 +310,24 @@
     const l = document.getElementById(b.getAttribute('aria-controls')), o = b.getAttribute('aria-expanded') !== 'true';
     b.setAttribute('aria-expanded', o); l.classList.toggle('ouvert', o);
   }));
+  // Audios : rayons défilants (flèches) et « À écouter en ce moment » (périodes calculées à la construction)
+  document.querySelectorAll('[data-defile]').forEach((b) => b.addEventListener('click', () => {
+    const r = document.getElementById(b.getAttribute('aria-controls')); if (!r) return;
+    r.scrollBy({ left: +b.dataset.defile * Math.max(200, r.clientWidth * 0.85), behavior: 'smooth' });
+  }));
+  document.querySelectorAll('[data-rayon]').forEach((r) => {
+    const fl = r.parentNode.querySelectorAll('[data-defile]'); if (!fl.length) return;
+    const maj = () => { fl[0].disabled = r.scrollLeft < 4; fl[1].disabled = r.scrollLeft + r.clientWidth > r.scrollWidth - 4; };
+    r.addEventListener('scroll', maj, { passive: true }); addEventListener('resize', maj); maj();
+  });
+  const une = document.querySelector('[data-une]');
+  if (une) {
+    const d = new Date(), auj = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const ok = [...une.querySelectorAll('[data-periodes]')].filter((c) => c.dataset.periodes.split(',').some((p) => { const [a, b] = p.split(':'); return a <= auj && auj <= b; }))
+      .sort((a, b) => a.dataset.prio - b.dataset.prio).slice(0, 4);
+    ok.forEach((c) => { c.hidden = false; c.parentNode.appendChild(c); });
+    if (ok.length) une.hidden = false;
+  }
   // Hauteur réelle de l'en-tête (le menu du téléphone s'ouvre juste dessous)
   const ent = $('.entete');
   if (ent) { const h = () => document.documentElement.style.setProperty('--h-entete', ent.getBoundingClientRect().height + 'px'); h(); addEventListener('resize', h); }

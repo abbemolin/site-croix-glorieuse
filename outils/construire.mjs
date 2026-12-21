@@ -97,6 +97,12 @@ for (const [slug, p] of Object.entries(SIMPLES)) {
 if (!pages.audios) {
   rendre('/audios/', () => R.pageAudios(ctx));
   index.push({ t: 'Audios', u: '/audios/', r: rubTitre('paroisse'), x: 'Podcasts, contes et enseignements de la paroisse à écouter.', c: 'audios podcasts contes ecouter ' + R.seriesVisibles(ctx).map((x) => x.titre).join(' ') });
+  const idsSeries = new Set([...R.seriesVisibles(ctx), ...R.amisCharges(ctx)].map((x) => x.id));
+  for (const t of R.themesAudio(ctx)) {
+    if (idsSeries.has(t.id)) { console.warn(`Audios : le thème « ${t.id} » a le même identifiant qu'une série, page du thème non créée.`); continue; }
+    rendre(R.adresseTheme(t.id), () => R.pageThemeAudio(t, ctx));
+    index.push({ t: t.titre + ' (audios)', u: R.adresseTheme(t.id), r: 'Audios', x: t.description || t.titre, c: t.titre + ' ' + t.series.map((x) => x.titre).join(' ') });
+  }
   for (const x of [...R.seriesVisibles(ctx), ...R.amisCharges(ctx)]) {
     rendre(R.adresseSerie(x), () => R.pageSerieAudio(x, ctx));
     const t = [x.description, x.auteurs].concat((x.ami ? x.episodes : R.episodesVisibles(x)).map((e) => e.titre + ' ' + (e.description || ''))).filter(Boolean).join(' ');

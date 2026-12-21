@@ -239,29 +239,136 @@ const boutonsPlateformes = (a) => {
 const court = (t, n) => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; };
 const imgSerie = (src, cls) => (/^https?:/.test(src) ? `<img src="${attr(src)}" alt="" loading="lazy" decoding="async" class="${cls}">` : image(src, '', { cls }));
 const paragraphes = (t) => String(t || '').split(/\n+/).filter((x) => x.trim()).map((x) => `<p>${esc(x)}</p>`).join('');
-const carteSerie = (s, ctx) => {
+const carteSerie = (s, ctx, court = false) => {
   const n = s.ami ? s.episodes.length : episodesVisibles(s).length;
   const img = s.image ? (/^https?:/.test(s.image) ? `<img src="${attr(s.image)}" alt="" loading="lazy" decoding="async" class="au-s-img">` : image(s.image, '', { cls: 'au-s-img' })) : '<span class="au-s-img au-s-vide" aria-hidden="true">✠</span>';
   const sur = s.ami ? 'Podcast ami' + (n ? ` · ${n} épisode${n > 1 ? 's' : ''}` : '') : `${n} épisode${n > 1 ? 's' : ''}`;
-  return lien(adresseSerie(s), `${img}<span class="au-s-corps"><span class="au-sur">${sur}</span><strong>${inl(s.titre)}</strong>${s.auteurs ? `<span class="au-s-aut">${esc(s.auteurs)}</span>` : ''}${s.description ? `<span class="au-s-desc">${esc(s.description)}</span>` : ''}</span>`, 'au-serie' + (s.ami ? ' au-ami' : ''));
+  return lien(adresseSerie(s), `${img}<span class="au-s-corps"><span class="au-sur">${sur}</span><strong>${inl(court ? String(s.titre).replace(/^Chemin de Croix — (?=\S)/, '') : s.titre)}</strong>${s.auteurs ? `<span class="au-s-aut">${esc(s.auteurs)}</span>` : ''}${s.description ? `<span class="au-s-desc">${esc(s.description)}</span>` : ''}</span>`, 'au-serie' + (s.ami ? ' au-ami' : ''));
 };
 
-// ---------- page /audios/ : derniers épisodes parus, puis une carte par série ----------
+// ---------- thèmes des séries (champ « theme » de chaque série, choisi dans l'éditeur) ----------
+export const THEMES_AUDIO = [
+  ['contes', 'Contes', 'Des histoires à écouter en famille, pour la veillée ou la route.'],
+  ['chemins-de-croix', 'Chemins de croix', 'Suivre Jésus du prétoire au tombeau, station après station.'],
+  ['neuvaines', 'Neuvaines', 'Neuf jours de prière, pour se préparer à une fête ou confier une intention.'],
+  ['chapelets-et-rosaires', 'Chapelets et rosaires', 'Méditer les mystères de la vie du Christ avec Marie.'],
+  ['avec-marie', 'Avec Marie', 'Lettres, méditations et prières pour vivre auprès de la Vierge Marie.'],
+];
+// Thème d'une série : son champ « theme », sinon deviné d'après son identifiant
+export function themeSerie(s) {
+  if (s.theme && THEMES_AUDIO.some(([k]) => k === s.theme)) return s.theme;
+  const id = s.id || '';
+  if (/^chemin-de-croix/.test(id)) return 'chemins-de-croix';
+  if (/^neuvaine/.test(id)) return 'neuvaines';
+  if (/^(rosaire|chapelet)/.test(id)) return 'chapelets-et-rosaires';
+  if (/^(lettres-a-marie|un-mois-avec)/.test(id)) return 'avec-marie';
+  if (/noel|conte/.test(id)) return 'contes';
+  return 'autres';
+}
+export const adresseTheme = (k) => `/audios/${k}/`;
+export function themesAudio(ctx) {
+  const series = seriesVisibles(ctx);
+  const l = THEMES_AUDIO.map(([k, t, d]) => ({ id: k, titre: t, description: d, series: series.filter((s) => themeSerie(s) === k) }));
+  l.push({ id: 'autres-series', titre: 'Autres séries', description: '', series: series.filter((s) => themeSerie(s) === 'autres') });
+  return l.filter((x) => x.series.length);
+}
+
+// ---------- « À écouter en ce moment » : séries ou thèmes mis en avant selon la date ----------
+// Chaque règle : [série ou « theme:… », priorité (0 = d'abord), (année, Pâques, 1er dimanche de l'Avent) → [début, fin]]
+const J = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+const plus = (d, n) => new Date(d.getTime() + n * 864e5);
+function paques(y) {
+  const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+  const h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const mois = Math.floor((h + l - 7 * m + 114) / 31), jour = ((h + l - 7 * m + 114) % 31) + 1;
+  return J(y, mois, jour);
+}
+const avent = (y) => { const n = J(y, 12, 25); return plus(n, -(n.getUTCDay() || 7) - 21); };
+const fixe = (m1, d1, m2, d2) => (y) => [J(y, m1, d1), J(y, m2, d2)];
+const UNE = [
+  ['neuvaine-saint-joseph', 0, fixe(3, 10, 3, 19)],
+  ['neuvaine-saint-joseph-artisan-de-paix', 0, fixe(4, 22, 5, 1)],
+  ['neuvaine-misericorde-divine', 0, (y, P) => [plus(P, -2), plus(P, 7)]],
+  ['chapelet-de-la-misericorde', 1, (y, P) => [plus(P, -2), plus(P, 7)]],
+  ['neuvaine-sainte-marie-madeleine', 0, fixe(7, 13, 7, 22)],
+  ['neuvaine-assomption', 0, fixe(8, 6, 8, 15)],
+  ['le-noel-de-saint-louis', 0, (y, P, A) => [A, J(y + 1, 1, 6)]],
+  ['rosaire-avent', 1, (y, P, A) => [A, J(y, 12, 24)]],
+  ['rosaire-sainte-odile', 1, fixe(12, 6, 12, 13)],
+  ['rosaire-notre-dame-de-pontmain', 1, fixe(1, 10, 1, 17)],
+  ['rosaire-notre-dame-de-lourdes', 1, fixe(2, 1, 2, 11)],
+  ['rosaire-careme', 1, (y, P) => [plus(P, -46), plus(P, -1)]],
+  ['theme:chemins-de-croix', 1, (y, P) => [plus(P, -46), plus(P, -1)]],
+  ['rosaire-avec-saint-joseph', 2, fixe(3, 10, 3, 19)],
+  ['rosaire-misericorde', 2, (y, P) => [plus(P, -2), plus(P, 7)]],
+  ['theme:avec-marie', 2, fixe(5, 1, 5, 31)],
+  ['un-mois-avec-le-je-vous-salue-marie', 1, fixe(5, 1, 5, 31)],
+  ['rosaire-doux-coeur-de-marie', 1, (y, P) => [plus(P, 62), plus(P, 69)]],
+  ['rosaire-perpetuel-secours', 1, fixe(6, 20, 6, 27)],
+  ['rosaire-sainte-marie-madeleine', 2, fixe(7, 13, 7, 22)],
+  ['rosaire-notre-dame-des-douleurs', 1, fixe(9, 8, 9, 15)],
+  ['rosaire-notre-dame-de-la-salette', 1, fixe(9, 12, 9, 19)],
+  ['chapelet-de-saint-michel', 1, fixe(9, 22, 9, 29)],
+  ['theme:chapelets-et-rosaires', 2, fixe(10, 1, 10, 31)],
+  ['rosaire-saint-carlo-acutis', 1, fixe(10, 5, 10, 12)],
+  ['rosaire-medaille-miraculeuse', 1, fixe(11, 20, 11, 27)],
+  ['rosaire-saint-charles-de-foucauld', 1, fixe(11, 24, 12, 1)],
+  ['rosaire-christ-roi', 1, (y, P, A) => [plus(A, -13), plus(A, -7)]],
+];
+function blocUne(ctx) {
+  const series = seriesVisibles(ctx), themes = themesAudio(ctx), an = new Date().getFullYear(), iso = (d) => d.toISOString().slice(0, 10);
+  const cartes = UNE.map(([cle, prio, f]) => {
+    const per = [];
+    for (let y = an - 1; y <= an + 12; y++) { const [a, b] = f(y, paques(y), avent(y)); per.push(iso(a) + ':' + iso(b)); }
+    let h = '';
+    if (cle.startsWith('theme:')) {
+      const t = themes.find((x) => x.id === cle.slice(6)); if (!t) return '';
+      h = lien(adresseTheme(t.id), `${imgSerie(t.series[0].image, 'au-une-img')}<span><span class="au-sur">${t.series.length} séries</span><strong>${inl(t.titre)}</strong></span>`, 'au-une-c');
+    } else {
+      const s = series.find((x) => x.id === cle); if (!s) return '';
+      const n = episodesVisibles(s).length;
+      h = lien(adresseSerie(s), `${s.image ? imgSerie(s.image, 'au-une-img') : '<span class="au-une-img au-s-vide">✠</span>'}<span><span class="au-sur">${n} épisode${n > 1 ? 's' : ''}</span><strong>${inl(s.titre)}</strong></span>`, 'au-une-c');
+    }
+    return h.replace(/^<a /, `<a data-periodes="${per.join(',')}" data-prio="${prio}" hidden `);
+  }).filter(Boolean);
+  if (!cartes.length) return '';
+  return `<section class="au-une" data-une hidden aria-labelledby="t-une"><h2 id="t-une" class="au-h">À écouter en ce moment</h2><div class="au-une-l">${cartes.join('')}</div></section>`;
+}
+
+// ---------- rayon défilant ----------
+const FLECHES = (id) => `<span class="au-fl"><button type="button" class="au-fl-b" data-defile="-1" aria-controls="${id}" aria-label="Précédents"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="au-fl-b" data-defile="1" aria-controls="${id}" aria-label="Suivants"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>`;
+function rayon(id, titre, liste, ctx, { tout, intro } = {}) {
+  return `<section class="au-ray" aria-labelledby="t-${id}"><div class="au-ray-t"><h2 id="t-${id}" class="au-h">${inl(titre)} <span class="au-nb">${liste.length}</span></h2>${tout ? lien(tout, 'Tout voir <span aria-hidden="true">→</span>', 'au-tout') : ''}${liste.length > 2 ? FLECHES('r-' + id) : ''}</div>${intro ? `<p class="au-amis-intro">${inl(intro)}</p>` : ''}<div class="au-rayon" id="r-${id}" data-rayon>${liste.map((s) => carteSerie(s, ctx, true)).join('')}</div></section>`;
+}
+
+// ---------- page /audios/ : en ce moment, derniers épisodes, puis un rayon par thème ----------
 export function pageAudios(ctx) {
   const series = seriesVisibles(ctx), P = (ctx.sons || {}).page || {};
   ctx.titrePage = P.titre || 'Audios';
   const derniers = series.flatMap((s) => episodesVisibles(s).map((e) => ({ s, e }))).filter((x) => x.e.date)
-    .sort((a, b) => String(b.e.date).localeCompare(String(a.e.date)) || b.e.n - a.e.n).slice(0, 5);
+    .sort((a, b) => String(b.e.date).localeCompare(String(a.e.date)) || b.e.n - a.e.n)
+    .filter((x, i, l) => l.findIndex((y) => y.s.id === x.s.id) === i).slice(0, 5);   // un seul épisode par série
   const IC = '<svg class="au-ic-j" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="au-ic-p" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
   const pistes = derniers.map(({ s, e }) => ({ id: e.id, t: e.titre, s: s.titre, src: e.src, d: Math.round(+e.duree || 0), img: urlAbs(ctx, s.image) }));
   const blocDerniers = derniers.length ? `<section class="b-audio au-derniers" data-sons="${attr(JSON.stringify({ pistes }))}" aria-labelledby="t-derniers">
-<h2 id="t-derniers" class="au-h">Derniers épisodes parus</h2>
+<h2 id="t-derniers" class="au-h">Dernières parutions</h2>
 <ol class="au-liste">${derniers.map(({ s, e }, i) => `<li class="au-ep"><button type="button" class="au-jouer" data-i="${i}" aria-label="Écouter « ${attr(e.titre)} »">${IC}</button><div class="au-ep-t"><strong>${inl(e.titre)}</strong><span class="au-meta">${lien(adresseSerie(s), inl(s.titre))} · ${esc([dureeCourte(e.duree), dateLongue(e.date)].filter(Boolean).join(' · '))}</span><span class="au-prog" aria-hidden="true"><i></i></span></div><button type="button" class="au-partager" data-url="${attr((ctx.site.url || '') + adresseEpisode(s, e))}" data-titre="${attr(e.titre)}" aria-label="Partager « ${attr(e.titre)} »" title="Partager"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></li>`).join('')}</ol></section>` : '';
   const amis = amisCharges(ctx);
-  const cartes = (series.length ? `<h2 class="au-h">Les séries</h2><div class="au-series">${series.map((s) => carteSerie(s, ctx)).join('')}</div>` : amis.length ? '' : '<p class="ev-info">Les premiers enregistrements arrivent bientôt.</p>')
-    + (amis.length ? `<section class="au-amis" aria-labelledby="t-amis"><h2 id="t-amis" class="au-h">${inl(P.titreAmis || 'Podcasts amis')}</h2><p class="au-amis-intro">${inl(P.introAmis || 'Des podcasts que nous aimons et que nous vous recommandons.')}</p><div class="au-series">${amis.map((s) => carteSerie(s, ctx)).join('')}</div></section>` : '');
-  const corps = `<div class="conteneur etroit">${filAriane(ctx.site, 'paroisse', P.titre || 'Audios')}<h1>${inl(P.titre || 'Audios')}</h1><p class="chapeau">${inl(P.chapeau || 'Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.')}</p>${P.derniers === false ? '' : blocDerniers}${cartes}</div>`;
+  const themes = themesAudio(ctx);
+  const rayons = (themes.length ? themes.map((t) => rayon(t.id, t.titre, t.series, ctx, { tout: t.series.length > 4 ? adresseTheme(t.id) : '' })).join('') : amis.length ? '' : '<p class="ev-info">Les premiers enregistrements arrivent bientôt.</p>')
+    + (amis.length ? `<div class="au-amis">${rayon('amis', P.titreAmis || 'Podcasts amis', amis, ctx, { intro: P.introAmis || 'Des podcasts que nous aimons et que nous vous recommandons.' })}</div>` : '');
+  const sommaire = themes.length > 1 ? `<nav class="au-themes" aria-label="Thèmes">${themes.map((t) => lien(adresseTheme(t.id), `${inl(t.titre)} <span>${t.series.length}</span>`, 'au-theme')).join('')}${amis.length ? lien('#t-amis', `${inl(P.titreAmis || 'Podcasts amis')} <span>${amis.length}</span>`, 'au-theme') : ''}</nav>` : '';
+  const corps = `<div class="conteneur">${filAriane(ctx.site, 'paroisse', P.titre || 'Audios')}<h1>${inl(P.titre || 'Audios')}</h1><p class="chapeau">${inl(P.chapeau || 'Podcasts, contes et enseignements de la paroisse, à écouter ici ou sur votre téléphone, même écran éteint.')}</p>${sommaire}<div class="au-haut">${blocUne(ctx)}<div class="au-derniers-l">${P.derniers === false ? '' : blocDerniers}</div></div>${rayons}</div>`;
   return gabarit({ site: ctx.site, titre: P.titre || 'Audios', description: P.chapeau || 'Podcasts, contes et enseignements de la paroisse La Croix glorieuse à écouter en ligne.', chemin: ctx.chemin, corps, actif: 'paroisse' });
+}
+
+// ---------- page d'un thème : /audios/<thème>/ ----------
+export function pageThemeAudio(t, ctx) {
+  ctx.titrePage = t.titre;
+  const r = ctx.site.menu.find((m) => m.id === 'paroisse');
+  const ariane = `<nav class="ariane" aria-label="Fil d'Ariane"><a href="/">Accueil</a>${r ? ` › ${lien(r.lien, inl(r.titre))}` : ''} › <a href="/audios/">Audios</a> › <span aria-current="page">${inl(t.titre)}</span></nav>`;
+  const corps = `<div class="conteneur">${ariane}<h1>${inl(t.titre)}</h1>${t.description ? `<p class="chapeau">${inl(t.description)}</p>` : ''}<div class="au-series">${t.series.map((s) => carteSerie(s, ctx, true)).join('')}</div><p><a class="btn" href="/audios/">Tous les audios</a></p></div>`;
+  return gabarit({ site: ctx.site, titre: t.titre + ' · Audios', description: `${t.titre} à écouter : ${t.series.length} séries — ${ctx.site.nom}`, chemin: ctx.chemin, corps, actif: 'paroisse', image: t.series[0].image });
 }
 
 // ---------- page d'une série : /audios/<série>/ ----------
