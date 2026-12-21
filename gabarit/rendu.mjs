@@ -67,18 +67,21 @@ function plagesOuverture(b) {
 }
 // Crédit d'une photo venue du web (photothèque : credit { auteur, licence, lien, source })
 const texteCredit = (c) => `${c.auteur}${c.licence ? ' · ' + c.licence : ''}${c.source ? ' · ' + c.source : ''}`;
+// Version courte, affichée : « © Auteur, CC BY-SA » (le détail est dans l'info-bulle et sur la page de la source)
+const creditCourt = (c) => { const a = String(c.auteur || '').split(/[,(;]/)[0].trim(); return `© ${a.length > 28 ? a.slice(0, 27) + '…' : a}${c.licence ? ', ' + String(c.licence).replace(/\s*[\d.]+$/, '') : ''}`; };
+const lienCredit = (c) => c.lien ? `<a href="${attr(c.lien)}" rel="noopener" target="_blank" title="${attr('Photo : ' + texteCredit(c))}">${esc(creditCourt(c))}</a>` : `<span title="${attr(texteCredit(c))}">${esc(creditCourt(c))}</span>`;
 const CREDITS_VUS = new Set();   // crédits déjà affichés sous une photo de la page en cours
 function credit(src) {
   const c = (PHOTOS[src] || {}).credit; if (!c) return '';
   CREDITS_VUS.add(src);
-  return `<small class="credit">Photo : ${c.lien ? `<a href="${attr(c.lien)}" rel="noopener" target="_blank">${esc(texteCredit(c))}</a>` : esc(texteCredit(c))}</small>`;
+  return `<small class="credit">${lienCredit(c)}</small>`;
 }
 export function image(src, alt = '', { cls = '', lazy = true, dims } = {}) {
   if (!src) return '';
   const d = (dims || DIMS)[src], p = PHOTOS[src] || {};
   const a = alt || p.alt || '';
   const pos = p.point ? ` style="object-position:${Math.round(p.point[0])}% ${Math.round(p.point[1])}%"` : '';
-  const cr = p.credit ? ` data-credit="${attr('Photo : ' + texteCredit(p.credit))}"` : '';
+  const cr = p.credit ? ` data-credit="${attr(creditCourt(p.credit))}"` : '';
   return `<img src="${attr(src)}" alt="${attr(a)}"${cr}${d ? ` width="${d[0]}" height="${d[1]}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}${pos}>`;
 }
 
@@ -660,7 +663,7 @@ export function gabarit(o) {
   // Crédits des photos du web utilisées sur la page sans crédit sous la photo (bandeaux, cartes, galeries…)
   const autres = [...new Set(String(o.corps || '').match(/\/images\/[A-Za-z0-9._\/-]+\.(?:webp|jpe?g|png)/g) || [])].filter((s) => (PHOTOS[s] || {}).credit && !CREDITS_VUS.has(s));
   CREDITS_VUS.clear();
-  if (autres.length) o = { ...o, corps: o.corps + `<p class="conteneur credits-photos">Crédits photos : ${autres.map((s) => { const c = PHOTOS[s].credit; return c.lien ? `<a href="${attr(c.lien)}" rel="noopener" target="_blank">${esc(texteCredit(c))}</a>` : esc(texteCredit(c)); }).join(' ; ')}</p>` };
+  if (autres.length) o = { ...o, corps: o.corps + `<p class="conteneur credits-photos">Photos : ${autres.map((s) => lienCredit(PHOTOS[s].credit)).join(' · ')}</p>` };
   return jetons(gabaritBrut(o));
 }
 function gabaritBrut({ site, titre, description, chemin, corps, actif, image: og, classe = '', scripts = '' }) {
