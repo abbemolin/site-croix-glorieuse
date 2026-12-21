@@ -1,0 +1,174 @@
+{
+ "titre": "La paroisse à Colmar",
+ "rubrique": "paroisse",
+ "description": "La paroisse personnelle La Croix glorieuse à Colmar : église Saint-Joseph, curés in solidum, horaires des messes, adoration et confessions, vie paroissiale.",
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "La paroisse · Nous connaître",
+   "titre": "La paroisse à Colmar",
+   "citation": "Là où deux ou trois sont réunis en mon nom, je suis au milieu d’eux.",
+   "reference": "Matthieu 18, 20",
+   "texte": "La paroisse personnelle La Croix glorieuse a une particularité : elle vit dans deux villes, à Strasbourg et à Colmar. À Colmar, elle est accueillie à l’église Saint-Joseph.",
+   "boutons": [
+    {
+     "texte": "Horaires à Colmar",
+     "lien": "#horaires"
+    },
+    {
+     "texte": "L’église Saint-Joseph",
+     "lien": "#eglise"
+    }
+   ]
+  },
+  {
+   "type": "chiffres",
+   "items": [
+    {
+     "valeur": "1",
+     "texte": "paroisse personnelle"
+    },
+    {
+     "valeur": "2",
+     "texte": "villes : Strasbourg et Colmar"
+    },
+    {
+     "valeur": "2021",
+     "texte": "à Saint-Joseph de Colmar"
+    },
+    {
+     "valeur": "2026",
+     "texte": "deux curés in solidum"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1 · Une paroisse, deux villes",
+   "texte": "Strasbourg et Colmar",
+   "ancre": "deux-villes"
+  },
+  {
+   "type": "texte",
+   "html": "<p>La Croix glorieuse est une paroisse personnelle de l’archidiocèse de Strasbourg : elle n’est pas définie par un quartier, mais rassemble les fidèles qui le souhaitent, où qu’ils habitent. Domiciliée à l’église Saint-Louis-en-ville à Strasbourg depuis 2012, elle l’est aussi, depuis le 1<sup>er</sup> septembre 2021, à l’<strong>église Saint-Joseph de Colmar</strong>, par décision de Mgr Luc Ravel.</p><p>Une seule paroisse, donc, avec une même vie liturgique, les mêmes prêtres et les mêmes propositions, vécues dans deux villes. Depuis la rentrée 2026, l’<strong>abbé Montfort Gillet</strong>, qui réside à Colmar, est <strong>curé in solidum</strong> avec l’abbé Florent Molin, curé modérateur.</p>"
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<h4>Curés « in solidum » : qu’est-ce que c’est ?</h4><p>Le droit de l’Église permet de confier une paroisse <em>in solidum</em>, c’est-à-dire solidairement, à plusieurs prêtres (canon 517). Chacun est pleinement curé de toute la paroisse, avec les mêmes responsabilités ; l’un d’eux, le <strong>modérateur</strong>, coordonne leur action et en répond devant l’archevêque. À La Croix glorieuse, les abbés Florent Molin (modérateur) et Montfort Gillet sont ainsi ensemble curés de la paroisse, à Strasbourg comme à Colmar.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2 · À Colmar",
+   "texte": "Nos prêtres",
+   "ancre": "pretres"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Abbé Montfort Gillet",
+     "texte": "Curé in solidum de la paroisse depuis la rentrée 2026, Missionnaire de la Miséricorde Divine."
+    },
+    {
+     "icone": "croix",
+     "titre": "Frère Médéric Bertaud",
+     "texte": "Missionnaire de la Miséricorde Divine."
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3 · En période scolaire",
+   "texte": "Horaires à Colmar",
+   "ancre": "horaires"
+  },
+  {
+   "type": "pictos",
+   "items": [
+    {
+     "icone": "croix",
+     "titre": "Messes",
+     "texte": "Mardi 19 h · mercredi 9 h 45 (messe du catéchisme) · jeudi 18 h 30 · vendredi 7 h (une fois par mois 8 h 30) · samedi 9 h · dimanche 10 h 30, messe chantée."
+    },
+    {
+     "icone": "etoile",
+     "titre": "Adoration",
+     "texte": "Mardi 7 h 30-8 h 30 · mercredi 7 h 30-9 h 30 · jeudi 8 h 30-9 h 30 · vendredi 15 h-16 h · samedi 9 h 45-11 h · dimanche 7 h 40-8 h 30."
+    },
+    {
+     "icone": "coeur",
+     "titre": "Confessions",
+     "texte": "Mardi 18 h 30-18 h 55 · mercredi 11 h 30-12 h 15 · jeudi 19 h-19 h 45 · vendredi 17 h-17 h 45 · samedi 9 h 45-11 h · dimanche 10 h-10 h 20 · et sur rendez-vous."
+    },
+    {
+     "icone": "livre",
+     "titre": "Laudes et vêpres",
+     "texte": "Laudes : mardi et mercredi 7 h, jeudi 8 h, vendredi 7 h 45, samedi 8 h 30, dimanche 7 h 20. Vêpres : mardi 19 h 40, mercredi et jeudi 18 h."
+    }
+   ]
+  },
+  {
+   "type": "encadre",
+   "couleur": "doux",
+   "html": "<p><strong>Ces horaires sont ceux des périodes scolaires.</strong> Le lundi et pendant les vacances, les horaires changent : consultez l’<a href=\"/horaires/\">agenda de la paroisse</a>.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4 · Nous trouver",
+   "texte": "L’église Saint-Joseph",
+   "ancre": "eglise"
+  },
+  {
+   "type": "colonnes",
+   "proportions": "large-etroit",
+   "colonnes": [
+    {
+     "blocs": [
+      {
+       "type": "html",
+       "html": "<figure class=\"ct-carte\"><iframe title=\"Carte : église Saint-Joseph de Colmar\" src=\"https://www.openstreetmap.org/export/embed.html?bbox=7.3445%2C48.0807%2C7.3494%2C48.0828&amp;layer=mapnik&amp;marker=48.08174%2C7.34692\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></iframe><figcaption><a href=\"https://www.openstreetmap.org/?mlat=48.08174&amp;mlon=7.34692#map=18/48.0817/7.3469\" target=\"_blank\" rel=\"noopener\">Agrandir la carte</a></figcaption></figure>",
+       "css": ".ct-carte{margin:0}.ct-carte iframe{display:block;width:100%;height:320px;border:1px solid var(--ligne-f);border-radius:14px}.ct-carte figcaption{font-size:.85rem;margin-top:6px;text-align:right}"
+      }
+     ]
+    },
+    {
+     "blocs": [
+      {
+       "type": "encadre",
+       "html": "<h4>Église Saint-Joseph</h4><p>14 place Saint-Joseph<br>68000 Colmar</p><h4>Presbytère</h4><p>14 place Saint-Joseph<br>68000 Colmar</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "5 · La vie de la paroisse",
+   "texte": "À Colmar aussi",
+   "ancre": "vie"
+  },
+  {
+   "type": "texte",
+   "html": "<p>À Colmar, la paroisse propose de nombreuses activités : <strong>catéchisme</strong> pour les enfants et les adultes, <strong>scoutisme</strong>, <strong>patronage</strong>, <strong>enfants adorateurs</strong>, <strong>chorale</strong> et <strong>manécanterie</strong> des enfants, service de messe, fraternités <strong>Cor Unum</strong>, équipes <strong>Cana</strong>, louange et évangélisation, visites aux personnes âgées et malades… La paroisse soutient aussi l’<strong>école Sainte-Odile</strong> (de la moyenne section au CM2).</p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Le site de la paroisse à Colmar",
+     "lien": "https://www.croixglorieuse68.com/"
+    },
+    {
+     "texte": "L’école Sainte-Odile",
+     "lien": "https://www.ecolesainteodilecolmar.com/"
+    },
+    {
+     "texte": "Notre histoire",
+     "lien": "/notre-histoire/"
+    }
+   ]
+  }
+ ]
+}

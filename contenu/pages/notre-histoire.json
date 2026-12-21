@@ -68,6 +68,11 @@
      "date": "2026-11-01",
      "titre": "Une première messe",
      "points": "L’abbé Guillaume Le Gall, ordonné prêtre la veille, célèbre sa première messe à Saint-Louis-en-ville."
+    },
+    {
+     "date": "2026-09",
+     "titre": "Deux curés in solidum",
+     "points": "Les abbés Florent Molin, curé modérateur, et Montfort Gillet deviennent ensemble curés de la paroisse, à Strasbourg et à Colmar."
     }
    ]
   },
@@ -116,12 +121,12 @@
     {
      "icone": "croix",
      "titre": "Abbé Florent Molin",
-     "texte": "Curé de la paroisse, Missionnaire de la Miséricorde Divine."
+     "texte": "Curé modérateur de la paroisse, Missionnaire de la Miséricorde Divine."
     },
     {
      "icone": "croix",
      "titre": "Abbé Montfort Gillet",
-     "texte": "Missionnaire de la Miséricorde Divine."
+     "texte": "Curé in solidum de la paroisse depuis la rentrée 2026, à Colmar, Missionnaire de la Miséricorde Divine."
     },
     {
      "icone": "croix",
@@ -147,7 +152,16 @@
     {
      "icone": "lieu",
      "titre": "Saint-Joseph",
-     "texte": "À Colmar, où la paroisse célèbre aussi la messe."
+     "texte": "14 place Saint-Joseph, Colmar. L’église de la paroisse à Colmar depuis 2021."
+    }
+   ]
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "La paroisse à Colmar",
+     "lien": "/colmar/"
     }
    ]
   },

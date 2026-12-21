@@ -1,7 +1,7 @@
 {
  "hero": {
   "image": "/images/messe/hero.webp",
-  "surtitre": "Église Saint-Louis-en-ville · Strasbourg",
+  "surtitre": "Saint-Louis-en-ville · Strasbourg  —  Saint-Joseph · Colmar",
   "titre": "Paroisse personnelle La Croix glorieuse",
   "phrase": "Liturgie selon le missel traditionnel en union avec le Pape et l'Archevêque de Strasbourg",
   "raccourcis": [
@@ -113,6 +113,31 @@
   {
    "type": "actualites",
    "titre": "Articles"
+  },
+  {
+   "type": "blocs",
+   "blocs": [
+    {
+     "type": "bandeau",
+     "surtitre": "Une paroisse, deux villes",
+     "titre": "À Strasbourg et à Colmar",
+     "texte": "La Croix glorieuse vit à l’église Saint-Louis-en-ville de Strasbourg et à l’église Saint-Joseph de Colmar, avec les mêmes prêtres et la même vie liturgique.",
+     "choix": [
+      {
+       "titre": "Strasbourg",
+       "texte": "Église Saint-Louis-en-ville, 11 rue Saint-Louis.",
+       "bouton": "Horaires et agenda",
+       "lien": "/horaires/"
+      },
+      {
+       "titre": "Colmar",
+       "texte": "Église Saint-Joseph, 14 place Saint-Joseph.",
+       "bouton": "La paroisse à Colmar",
+       "lien": "/colmar/"
+      }
+     ]
+    }
+   ]
   },
   {
    "type": "visite"
