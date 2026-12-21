@@ -1,70 +1,97 @@
 {
  "titre": "Neuvaines",
  "rubrique": "prier",
- "description": "",
+ "description": "Prier une neuvaine avec la paroisse : neuf jours de prière à lire et à écouter, pour l’Immaculée Conception, saint Joseph, la Miséricorde divine, sainte Marie-Madeleine, l’Assomption.",
  "blocs": [
   {
-   "type": "galerie",
-   "images": [
+   "type": "entete",
+   "surtitre": "Prier · Dévotions",
+   "titre": "Neuvaines",
+   "citation": "Tous, dans un même esprit, persévéraient dans la prière avec les femmes, et Marie, mère de Jésus.",
+   "reference": "Actes 1, 14",
+   "texte": "Neuf jours de prière confiante pour préparer une fête ou demander une grâce : nos neuvaines sont à lire et à écouter, jour après jour.",
+   "image": "/images/neuvaines-3.webp",
+   "boutons": [
     {
-     "src": "/images/chapelets-55.webp",
-     "alt": "",
-     "lien": "/478-ordination-diacres",
-     "titre": "Neuvaine à Saint Joseph pour l'ordination des diacres des Missionnaires de la Miséricorde"
-    },
-    {
-     "src": "/images/neuvaines-1.webp",
-     "alt": "",
-     "lien": "/469-neuv-noel-2025",
-     "titre": "Neuvaine de Noël 2025"
-    },
-    {
-     "src": "/images/chapelets-10.webp",
-     "alt": "",
-     "lien": "/418-neuvaine-a-saint-joseph-2025",
-     "titre": "Neuvaine à saint Joseph avec les enfants de l'école Herrade de Landsberg"
-    },
-    {
-     "src": "/images/chapelets-33.webp",
-     "alt": "",
-     "lien": "/neuvaine-à-sainte-marie-madeleine",
-     "titre": "Neuvaine à Sainte Marie Madeleine"
-    },
-    {
-     "src": "/images/neuvaines-2.webp",
-     "alt": "",
-     "lien": "/3",
-     "titre": "Neuvaine à Saint Joseph"
-    },
-    {
-     "src": "/images/neuvaines-3.webp",
-     "alt": "",
-     "lien": "/neuvaine-assomption",
-     "titre": "Neuvaine de l'Assomption"
-    },
+     "texte": "Choisir une neuvaine",
+     "lien": "#neuvaines"
+    }
+   ]
+  },
+  {
+   "type": "prochaines",
+   "titre": "Prochaines neuvaines",
+   "motifs": [
+    "neuvaine"
+   ],
+   "recherche": "neuvaine"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "La dévotion",
+   "texte": "Qu’est-ce qu’une neuvaine ?"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Une neuvaine est une prière faite pendant <strong>neuf jours de suite</strong>, pour préparer une fête ou pour demander une grâce particulière. Elle prend sa source au Cénacle : entre l’Ascension et la Pentecôte, les Apôtres, réunis avec Marie, ont prié neuf jours dans l’attente de l’Esprit Saint.</p><p>Chaque jour, on médite un aspect du mystère ou de la vie du saint, puis on prie : une dizaine de chapelet, des litanies, une prière propre. Ce qui compte, c’est la persévérance et la confiance : revenir chaque jour, même brièvement, vers Dieu par l’intercession de Marie et des saints.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "Nos neuvaines",
+   "texte": "À lire et à écouter",
+   "ancre": "neuvaines"
+  },
+  {
+   "type": "cartes",
+   "cartes": [
     {
      "src": "/images/neuvaines-4.webp",
      "alt": "",
-     "lien": "/neuvaine-immaculée-conception",
-     "titre": "Neuvaine à l'Immaculée Conception"
+     "lien": "/neuvaine-immaculee-conception/",
+     "titre": "Neuvaine à l’Immaculée Conception",
+     "texte": "Du 29 novembre au 7 décembre, de la Genèse à Lourdes."
     },
     {
      "src": "/images/neuvaines-5.webp",
      "alt": "",
-     "lien": "/5",
-     "titre": "Neuvaine à St Joseph, artisan de paix"
+     "lien": "/neuvaine-saint-joseph-artisan-de-paix/",
+     "titre": "Neuvaine à saint Joseph, artisan de paix",
+     "texte": "Du 10 au 18 mars, avec le gardien du « Prince de la paix »."
     },
     {
-     "src": "/images/neuvaines-6.webp",
+     "src": "/images/neuvaines-2.webp",
      "alt": "",
-     "lien": "/neuvaine-à-st-charles-de-foucuald",
-     "titre": "Neuvaine à St Charles de Foucauld"
+     "lien": "/neuvaine-saint-joseph/",
+     "titre": "Neuvaine paroissiale à saint Joseph",
+     "texte": "Neuf jours avec l’époux de Marie, protecteur de l’Église."
     },
     {
      "src": "/images/neuvaines-7.webp",
      "alt": "",
-     "lien": "/la-miséricorde-divine",
-     "titre": "La miséricorde divine"
+     "lien": "/neuvaine-misericorde-divine/",
+     "titre": "Neuvaine à la Miséricorde divine",
+     "texte": "Du Vendredi saint au samedi de Pâques, avec sainte Faustine."
+    },
+    {
+     "src": "/images/chapelets-33.webp",
+     "alt": "",
+     "lien": "/neuvaine-sainte-marie-madeleine/",
+     "titre": "Neuvaine à sainte Marie-Madeleine",
+     "texte": "Du 13 au 21 juillet, avec l’apôtre des apôtres."
+    },
+    {
+     "src": "/images/neuvaines-3.webp",
+     "alt": "",
+     "lien": "/neuvaine-assomption/",
+     "titre": "Neuvaine de l’Assomption",
+     "texte": "Du 6 au 14 août, avec Marie élevée au Ciel."
+    },
+    {
+     "src": "/images/chapelets-55.webp",
+     "alt": "",
+     "lien": "/neuvaine-ordination-diacres/",
+     "titre": "Neuvaine pour l’ordination des diacres",
+     "texte": "Pour les diacres des Missionnaires de la Miséricorde Divine."
     }
    ]
   }

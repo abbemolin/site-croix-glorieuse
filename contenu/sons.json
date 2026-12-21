@@ -1489,6 +1489,438 @@
      "date": "2026-12-18"
     }
    ]
+  },
+  {
+   "id": "neuvaine-saint-joseph-artisan-de-paix",
+   "titre": "Neuvaine à saint Joseph, artisan de paix",
+   "description": "Du 10 au 18 mars, neuf jours avec saint Joseph, gardien de la paix, pour préparer sa fête du 19 mars.",
+   "image": "/images/neuvaines-5.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/00.mp3",
+     "duree": 833,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-01",
+     "titre": "1er jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/01.mp3",
+     "duree": 762,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-02",
+     "titre": "2e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/02.mp3",
+     "duree": 784,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-03",
+     "titre": "3e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/03.mp3",
+     "duree": 758,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-04",
+     "titre": "4e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/04.mp3",
+     "duree": 839,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-05",
+     "titre": "5e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/05.mp3",
+     "duree": 813,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-06",
+     "titre": "6e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/06.mp3",
+     "duree": 793,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-07",
+     "titre": "7e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/07.mp3",
+     "duree": 843,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-08",
+     "titre": "8e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/08.mp3",
+     "duree": 753,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-09",
+     "titre": "9e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/09.mp3",
+     "duree": 768,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-artisan-de-paix-10",
+     "titre": "Fête de saint Joseph",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph-artisan-de-paix/10.mp3",
+     "duree": 837,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "neuvaine-saint-joseph",
+   "titre": "Neuvaine paroissiale à saint Joseph",
+   "description": "Neuf jours pour contempler l’époux de Marie, le père nourricier de Jésus et le protecteur de l’Église.",
+   "image": "/images/neuvaines-2.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-saint-joseph-00",
+     "titre": "1er jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/00.mp3",
+     "duree": 663,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-01",
+     "titre": "3e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/01.mp3",
+     "duree": 653,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-02",
+     "titre": "4e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/02.mp3",
+     "duree": 657,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-03",
+     "titre": "5e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/03.mp3",
+     "duree": 653,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-04",
+     "titre": "6e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/04.mp3",
+     "duree": 656,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-05",
+     "titre": "7e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/05.mp3",
+     "duree": 649,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-saint-joseph-06",
+     "titre": "8e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-saint-joseph/06.mp3",
+     "duree": 652,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "neuvaine-misericorde-divine",
+   "titre": "Neuvaine à la Miséricorde divine",
+   "description": "La neuvaine que Jésus a dictée à sainte Faustine : du Vendredi saint au samedi de Pâques, pour préparer la fête de la Miséricorde.",
+   "image": "/images/neuvaines-7.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-misericorde-divine-00",
+     "titre": "1er jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/00.mp3",
+     "duree": 203,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-01",
+     "titre": "2e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/01.mp3",
+     "duree": 193,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-02",
+     "titre": "3e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/02.mp3",
+     "duree": 196,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-03",
+     "titre": "4e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/03.mp3",
+     "duree": 195,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-04",
+     "titre": "5e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/04.mp3",
+     "duree": 212,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-05",
+     "titre": "6e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/05.mp3",
+     "duree": 237,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-06",
+     "titre": "7e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/06.mp3",
+     "duree": 233,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-07",
+     "titre": "8e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/07.mp3",
+     "duree": 239,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-08",
+     "titre": "9e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/08.mp3",
+     "duree": 212,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-09",
+     "titre": "La fête de la Miséricorde",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/09.mp3",
+     "duree": 184,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-10",
+     "titre": "Chapelet de la Miséricorde, avec l’abbé Florent Molin",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/10.mp3",
+     "duree": 931,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-11",
+     "titre": "Chapelet de la Miséricorde, avec l’abbé Alain Moster",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/11.mp3",
+     "duree": 1130,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-misericorde-divine-12",
+     "titre": "Prière pour les prêtres",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-misericorde-divine/12.mp3",
+     "duree": 78,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "neuvaine-sainte-marie-madeleine",
+   "titre": "Neuvaine à sainte Marie-Madeleine",
+   "description": "Du 13 au 21 juillet, neuf jours avec l’apôtre des apôtres, pour apprendre à aimer Jésus comme elle l’a aimé.",
+   "image": "/images/chapelets-33.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-sainte-marie-madeleine-00",
+     "titre": "Préparation",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/00.mp3",
+     "duree": 1072,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-01",
+     "titre": "1er jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/01.mp3",
+     "duree": 1057,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-02",
+     "titre": "2e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/02.mp3",
+     "duree": 1053,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-03",
+     "titre": "3e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/03.mp3",
+     "duree": 1076,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-04",
+     "titre": "4e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/04.mp3",
+     "duree": 1096,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-05",
+     "titre": "5e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/05.mp3",
+     "duree": 1047,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-06",
+     "titre": "6e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/06.mp3",
+     "duree": 1028,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-07",
+     "titre": "7e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/07.mp3",
+     "duree": 1077,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-08",
+     "titre": "8e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/08.mp3",
+     "duree": 1087,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-09",
+     "titre": "9e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/09.mp3",
+     "duree": 1043,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-sainte-marie-madeleine-10",
+     "titre": "Fête de sainte Marie-Madeleine",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-sainte-marie-madeleine/10.mp3",
+     "duree": 982,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "neuvaine-assomption",
+   "titre": "Neuvaine de l’Assomption",
+   "description": "Neuf jours pour se préparer à la fête de l’Assomption avec Marie, élevée corps et âme au Ciel, merveilleux signe d’espérance.",
+   "image": "/images/neuvaines-3.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-assomption-00",
+     "titre": "Introduction",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/00.mp3",
+     "duree": 761,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-01",
+     "titre": "1er jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/01.mp3",
+     "duree": 824,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-02",
+     "titre": "2e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/02.mp3",
+     "duree": 814,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-03",
+     "titre": "3e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/03.mp3",
+     "duree": 861,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-04",
+     "titre": "4e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/04.mp3",
+     "duree": 792,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-05",
+     "titre": "5e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/05.mp3",
+     "duree": 976,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-06",
+     "titre": "6e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/06.mp3",
+     "duree": 798,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-07",
+     "titre": "7e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/07.mp3",
+     "duree": 1130,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-08",
+     "titre": "8e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/08.mp3",
+     "duree": 924,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-09",
+     "titre": "9e jour",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/09.mp3",
+     "duree": 959,
+     "date": "2026-12-21"
+    },
+    {
+     "id": "neuvaine-assomption-10",
+     "titre": "Fête de l’Assomption",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-assomption/10.mp3",
+     "duree": 1016,
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "neuvaine-ordination-diacres",
+   "titre": "Neuvaine pour l’ordination des diacres",
+   "description": "Neuvaine pour l’ordination des diacres de la Société des Missionnaires de la Miséricorde Divine.",
+   "image": "/images/chapelets-55.webp",
+   "ordre": "numerote",
+   "episodes": [
+    {
+     "id": "neuvaine-ordination-diacres-00",
+     "titre": "Neuvaine pour l’ordination des diacres",
+     "src": "https://abbemolin.github.io/sons-croix-glorieuse/neuvaine-ordination-diacres/00.mp3",
+     "duree": 642,
+     "date": "2026-12-21"
+    }
+   ]
   }
  ],
  "page": {

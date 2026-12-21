@@ -1,0 +1,183 @@
+{
+ "titre": "Neuvaine à saint Joseph, artisan de paix",
+ "rubrique": "prier",
+ "description": "Du 10 au 18 mars, neuf jours avec saint Joseph, gardien de la paix, pour préparer sa fête du 19 mars.",
+ "image": "/images/neuvaines-5.webp",
+ "ancien": [
+  "/5"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Neuvaine",
+   "titre": "Neuvaine à saint Joseph, artisan de paix",
+   "texte": "Du 10 au 18 mars, neuf jours avec saint Joseph, gardien de la paix, pour préparer sa fête du 19 mars.",
+   "image": "/images/neuvaines-5.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    },
+    {
+     "texte": "Lire la neuvaine",
+     "lien": "#jours"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Jour après jour"
+  },
+  {
+   "type": "audio",
+   "serie": "neuvaine-saint-joseph-artisan-de-paix",
+   "titre": "",
+   "nombre": 11
+  },
+  {
+   "type": "intertitre",
+   "texte": "La neuvaine",
+   "ancre": "jours",
+   "surtitre": "Méditer"
+  },
+  {
+   "type": "encadre",
+   "html": "<ol class=\"cdc-sommaire\"><li><a href=\"#prieres\">Prières de chaque jour</a></li><li><a href=\"#introduction\">Introduction</a></li><li><a href=\"#jour-1\">1er jour — 10 mars</a></li><li><a href=\"#jour-2\">2e jour — 11 mars</a></li><li><a href=\"#jour-3\">3e jour — 12 mars</a></li><li><a href=\"#jour-4\">4e jour — 13 mars</a></li><li><a href=\"#jour-5\">5e jour — 14 mars</a></li><li><a href=\"#jour-6\">6e jour — 15 mars</a></li><li><a href=\"#jour-7\">7e jour — 16 mars</a></li><li><a href=\"#jour-8\">8e jour — 17 mars</a></li><li><a href=\"#jour-9\">9e jour — 18 mars</a></li><li><a href=\"#fete\">Fête de saint Joseph</a></li></ol>"
+  },
+  {
+   "type": "intertitre",
+   "texte": "Prières de chaque jour",
+   "ancre": "prieres",
+   "surtitre": "À dire chaque jour"
+  },
+  {
+   "type": "texte",
+   "html": "<p>1 dizaine du chapelet O mon Jésus pardonnez-nous nos péchés, préservez-nous du feu de l’enfer ; conduisez au Ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde.</p><p>O bienheureux Joseph, vous que Dieu a choisi pour porter le nom et la charge d’un père à l’égard de Jésus, vous qu’il a donné comme époux très pur à Marie toujours vierge et comme chef à la Sainte Famille sur terre, vous que le vicaire du Christ a choisi comme patron et avocat de l’Eglise universelle fondée par Jésus-Christ Lui-même, c’est avec la plus grande confiance possible que j’implore votre secours très puissant pour cette même Eglise qui lutte sur terre.</p><p>Protégez, je vous en supplie, d’une sollicitude particulière et de cet amour vraiment paternel dont vous brûlez notre pape François, tous les évêques et prêtres unis au Saint-Siège de Pierre. Soyez le défenseur de tous ceux qui peinent pour sauver les âmes au milieu des angoisses et adversités de cette vie. Acceptez et agréez aussi, très saint Joseph, la donation de moi-même que je vous fais pleinement. Je me voue entièrement à vous pour que vous soyez toujours pour moi un père, un protecteur et un guide sur le chemin du Salut.</p><p>Obtenez-moi une grande pureté de cœur, un amour ardent de la vie intérieure. Faites que je suive aussi moi-même vos traces et que je dirige toutes mes actions à la plus grande gloire de Dieu en les unissant aux affections du divin Cœur de Jésus et du Cœur Immaculé de Marie.</p><p>Priez enfin pour moi afin que je puisse participer à la paix et à la joie dont vous avez joui vous-même autrefois en mourant si saintement. Amen. (Léon XIII)</p><p>Que par la miséricorde de Dieu, les âmes des fidèles défunts reposent en paix. Amen.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "9 mars",
+   "texte": "Introduction",
+   "ancre": "introduction"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Joseph et la colombe de la paix Chaque saint est représenté avec les outils de sa sanctification. Ainsi, voit-on saint Joseph avec l’Enfant-Jésus parce qu’il est le père nourricier du Fils de Dieu, avec un lys blanc car il est le chaste époux de la Mère de Dieu, avec scie ou rabot pour signifier qu’il a cherché et trouvé Dieu dans le fidèle accomplissement de son devoir d’état. On le montre aussi, mais plus rarement, avec deux colombes, l’une symbolisant Jésus, l’autre Marie.</p><p>Il est étonnant que personne n’ait songé à le représenter avec la colombe de Noé qui rapporte dans son bec un rameau d’olivier. Marie serait figurée par la colombe et Jésus par le rameau d’olivier. Une telle image du charpentier de Nazareth serait tout à fait justifiée car Joseph a reçu sous son toit, Marie la « Reine de la paix » portant dans son sein Jésus, le « Prince de la paix ». Marie est accordée en mariage à Joseph par Dieu-même : « Joseph, fils de David, ne crains pas de prendre chez toi Marie, ton épouse, puisque l’enfant qui est engendré en elle vient de l’Esprit Saint ; elle enfantera un fils, et tu lui donneras le nom de</p><p>Jésus (c’est-à-dire : Le-Seigneur-sauve), car c’est lui qui sauvera son peuple de ses péchés » (Matthieu 1, 20-21).</p><p>Jésus, l’enfant de Marie est confié à Joseph ; il sera son Fils en ce monde et tiendra auprès de lui la place que tient, dans l’éternité, Dieu le Père lui-même.</p><p>Père de Jésus, époux de Marie, chef de la sainte Famille, Joseph est établi le gardien, le protecteur de la paix. C’est dans son foyer que Jésus, le « Prince de la paix » va grandir, se fortifier jusqu’au jour où il sera révélé au monde et, trois ans plus tard, lui communiquera la paix véritable par sa Passion librement acceptée et offerte.</p><p>Prions-le au cours de cette neuvaine préparatoire à sa fête afin qu’il nous aide à nous tourner résolument vers Jésus le « Prince de la paix », le seul qui puisse la donner à notre monde tourmenté.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "1er jour",
+   "texte": "10 mars",
+   "ancre": "jour-1"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Le Nourricier du « Prince de la paix »</p><p>Le chant d’entrée de la Messe du jour de Noël reprend les paroles d’Isaïe le prophète : « un enfant nous est né, un fils nous a été donné ! Sur son épaule est le signe du pouvoir ; son nom est proclamé : « Conseiller-merveilleux, Dieu-Fort, Père-à-jamais, Prince-de-la-Paix » (Isaïe 9,5).</p><p>Oui, Jésus est le « Prince de la paix ». Il est venu en ce monde pour la lui communiquer. Dans un acte de charité infinie, il s’est fait le bon samaritain de notre humanité. Il est venu en notre chair, il a partagé notre condition pour nous ouvrir les portes du paradis en s’offrant Lui-même pour notre Salut sur le bois de la Croix.</p><p>Jésus, l’Agneau sans tache, a grandi dans le foyer de Joseph et lui a été soumis. Par sa garde vigilante et ses bons soins, Joseph a permis au plan de Salut de Dieu de se réaliser. Après Jésus, le Rédempteur, après Marie, la Vierge-Mère, c’est à Joseph que nous devons notre Salut et la paix retrouvée.</p><p>Pions-le d’unir sa voix à celle de Marie pour nous obtenir de Jésus, la paix véritable, celle que lui seul peut nous donner.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "2e jour",
+   "texte": "11 mars",
+   "ancre": "jour-2"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">L’Époux de la « Reine de la paix »</p><p>C’est à Joseph, le charpentier de Nazareth que Dieu confie ce qu’Il a de plus précieux : Marie, qui porte dans son sein Jésus, son Fils, la seconde personne de la sainte Trinité, le Sauveur promis, le « Prince de la paix ». C’est tout le devenir de l’humanité que Dieu remet entre les mains de Joseph, fils de David et charpentier de son état.</p><p>Joseph est tout donné à Jésus, à Marie à qui il se donne sans réserve et dont il est comblé en retour. Au cours de toutes les années où il a partagé leur intimité, il n’a cessé de grandir en grâce.</p><p>Si Marie a pu se rendre disponible à Dieu et à son plan de Salut, c’est parce que Joseph, son époux, s’est effacé devant le mystère qui s’accomplit en elle, plus encore parce qu’il s’est donné lui-même, en union avec Marie, dans un « oui » tout aussi radical. Parce que Marie est toute donnée à Dieu, elle demeure dans une grande paix intérieure que Joseph ne troublera par aucune objection, par aucune réserve. Au contraire, il permettra au « oui » de Marie de grandir. Et, en même temps que s’épanouit le « oui » de Marie, grandit son adhésion de cœur et d’esprit au projet divin, sa paix intérieure dont témoigne son silence absolu. Demandons à Joseph de nous donner de l’imiter en nous donnant au Père en Jésus, par Marie, avec lui.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "3e jour",
+   "texte": "12 mars",
+   "ancre": "jour-3"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Le protecteur de la paix</p><p>Si Jésus est appelé le « Prince de la paix », Marie la « Reine de la paix », Joseph mérite le titre de « serviteur de la paix. »</p><p>En effet, en recevant sous son toit Jésus et Marie, il a accueilli, alimenté, protégé la paix. Ce faisant, il s’est acquis la spécialité de protéger la paix quand elle est menacée.</p><p>Sans la présence de Joseph, le secret sur la maternité divine de Marie n’aurait pu être gardé et Jésus n’aurait pas pu se préparer dans le silence de Nazareth à sa mission de Rédempteur. Joseph est non seulement le gardien, le protecteur de la paix, il est aussi celui qui lui permet de naitre, de grandir, de s’épanouir, de se communiquer.</p><p>Demandons-lui de nous donner de l’imiter en devenant des instruments de paix là où nous sommes. Plus encore, demandons-lui d’être les étincelles qui allument en ce monde le feu de l’amour divin et fraternel voulut par Jésus le « Prince de la paix » : « Je suis venu apporter un feu sur la terre, et comme je voudrais qu’il soit déjà allumé ! » (Luc 12, 49).</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "4e jour",
+   "texte": "13 mars",
+   "ancre": "jour-4"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Le sauveur de la paix</p><p>L’Eglise a toujours fait le parallèle entre Joseph, fils de Jacob, et Joseph, l’époux de Marie, le père putatif de Jésus : la vie de</p><p>Joseph, dans l’ancien testament, nous éclaire sur la mission de Joseph, le charpentier de Nazareth, dans l’économie du Salut. Joseph, fils de Jacob, est établi l’intendant de Pharaon avec tout pouvoir sur ses sujets. Pharaon lui dit : « Vois ! Je t’établis sur tout le pays d’Égypte. » Il ôta l’anneau de son doigt et le passa au doigt de Joseph ; il le revêtit d’habits de lin fin et lui mit autour du cou le collier d’or. Il le fit monter sur son deuxième char et on criait devant lui : « À genoux ! » Et ainsi il l’établit sur tout le pays d’Égypte. Pharaon dit encore à Joseph : « Je suis Pharaon. Mais sans ta permission, personne ne lèvera le petit doigt dans tout le pays d’Égypte. » (Genèse 41, 41-44). Pharaon donne à Joseph, fils de Jacob, un nouveau nom : « Safnath-Panéah » (Genèse 41, 45) Pour saint Jérôme ce nom signifie « Sauveur du monde. » Des recherches plus récentes prétendent qu’il signifie « celui qui donne la nourriture de la vie » ou « celui qui nourrit le pays ». Quoi qu’il en soit, il signifie que Joseph a sauvé la vie des Egyptiens en leur permettant de traverser sans encombre sept années de famine.</p><p>En assumant la paternité de Jésus en ce monde, en le soustrayant à tous les dangers, Joseph, l’époux de Marie, mérite le titre de « sauveur de la paix. » Par sa soumission aimante au plus grand de tous les patriarches, Jésus agit comme Pharaon avec Joseph, fils de Jacob : il le fait l’intendant de tous ses biens avec pleins pouvoirs pour en user pour le Salut du monde.</p><p>Oui, Joseph a été, dès le premier instant de l‘Incarnation du Verbe éternel, établi le « Sauveur de la paix » et investi de la toute-puissance de Dieu pour la faire naitre, la faire grandir, la protéger, la communiquer.</p><p>Demandons-lui d’employer son crédit auprès du « Prince de la paix » pour la préserver là où elle est menacée, l’établir là où il y a la guerre.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "5e jour",
+   "texte": "14 mars",
+   "ancre": "jour-5"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">L’instrument de paix</p><p>Dans son amour miséricordieux, Dieu choisit de faire de nous ses collaborateurs : Il ne nous impose pas sa volonté mais nous donne de la connaitre, de choisir de la réaliser, la force de l’accomplir. Même s’il est l’auteur de tout bien, il fait de notre modeste contribution un élément essentiel des merveilles qu’il accomplit dans nos vies.</p><p>C’est ainsi que, pour réaliser notre Salut, il ne choisit pas de venir à nous dans la toute-puissance de sa gloire mais de partager notre condition en devenant l’enfant de Marie, se faisant appeler le fils de Joseph, le charpentier de Nazareth.</p><p>Dans le Notre Père, la prière enseignée par Jésus, nous demandons à Dieu notre pain quotidien. Jésus, qui nous enseigne à prier ainsi, a voulu recevoir son pain quotidien de Joseph pendant toutes les années de sa vie cachée à Nazareth. En permettant à l’humanité de Jésus de grandir par les soins qu’il lui a prodigués, la nourriture qu’il lui a donnée, Joseph a permis à la Rédemption de s’accomplir, à la paix de s’établir entre le Ciel et la terre.</p><p>Là où vient Joseph, là viennent Jésus, le « Prince de la paix », et Marie, la « Reine de la paix », avec toutes les grâces qui nous disposent à la paix.</p><p>Parce qu’il a tout fait pour que Jésus le « Prince de la paix » atteigne l’âge adulte, parce qu’il lui a permis de se consacrer en tout et tout le temps à sa vocation, Joseph est celui qui a mission de faire naitre et grandir la paix partout où on l’accueille. Ouvrons-nous donc à son action. Laissons-le nous mener par Marie, le « Reine de la paix », à Jésus le « Prince de la paix ».</p><p>Imitons-le pour que nous soyons nous aussi, là où nous sommes, de véritables artisans de paix.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "6e jour",
+   "texte": "15 mars",
+   "ancre": "jour-6"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">L’éducateur du « Prince de la paix »</p><p>Jésus, le « Prince de la paix », a enseigné les plus savants de son époque. A douze ans, on le voit au temple répondre aux questions des docteurs de la loi, impressionnés par la sagesse de ses réponses.</p><p>Jésus est le Verbe éternel. Il est venu en notre chair pour nous faire connaitre et aimer Dieu. Pourtant, Il s’est soumis à l’autorité paternelle de Joseph, son père nourricier, le charpentier de Nazareth, et a accepté de recevoir dans un respect filial tous ses enseignements. C’est avec Joseph, que Jésus, Dieu fait homme, a voulu apprendre la prière et le travail. Inouï quand on y réfléchit !</p><p>Joseph est bien inférieur à Jésus : entre eux, il y a toute la distance qui sépare le Créateur et la créature. Il lui est inférieur en sagesse et en grâce. Pourtant, Jésus ne voit aucune objection à se soumettre à lui. En effet, Joseph est hautement crédible à ses yeux car il est à l‘écoute permanente de l’Esprit-Saint.</p><p>Aux yeux du monde, c’est Joseph qui enseigne Jésus mais dans les faits, c’est l’Esprit-Saint qui le guide et l’inspire dans sa mission délicate entre toutes d’éduquer le Rédempteur. Jésus fait grandir Joseph en grâce et en sainteté en lui donnant de réaliser son éducation.</p><p>Joseph mérite le titre de « docteur ès science de la paix » car il a enseigné le docteur des docteurs, Jésus, le « Prince de la paix ». Imitons Jésus et mettons-nous à l’école de Joseph pour recevoir de lui une formation solide à la construction de la paix. Son enseignement est hautement crédible car accrédité par Jésus lui-même.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "7e jour",
+   "texte": "16 mars",
+   "ancre": "jour-7"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Un homme dans la paix</p><p>Les Evangiles ne nous rapportent aucune parole de Joseph. Malgré cela, nous n’ignorons rien de ce qui fait sa sainteté. On pourrait même affirmer, sans craindre de se tromper, que son silence est plus éloquent que les discours les plus savants. Dieu l’interpelle plusieurs fois en songe pour lui dire ce qu’il doit faire et, nous disent les Évangiles, Joseph se lève pour exécuter sans retard ce qui lui est demandé.</p><p>Parce que Joseph est un homme à l’écoute de ce que l’Esprit veut lui dire, parce qu’il est un serviteur fidèle et avisé, il est habité par une paix profonde, celle qui vient de Dieu, celle qu’il accorde à ceux qui vivent dans sa grâce. Parce qu’il est habité par cette paix, il s’efface dans le silence pour ne jeter aucune ombre sur la mission de Jésus.</p><p>L’accomplissement en temps et en heure du vouloir divin ne le dispense pas de porter sa croix de tous les jours ; il connait l’exode en Egypte, la pauvreté de Nazareth, les contradictions inhérentes à toute vie authentiquement chrétienne au milieu d’un entourage parfois hostile. Pourtant, rien, pourtant ne trouble sa paix intérieure : il demeure un zélé serviteur de son Dieu. Le seul fait marquant de trente années de vie cachée à Nazareth, c’est la perte de Jésus à Jérusalem, sa recherche pendant 3 jours. Cet épisode, O combien douloureux pour Marie et Joseph, nous enseigne que le seul vrai malheur en cette vie c’est de perdre Jésus par la grâce c’est-à-dire d’être séparé de lui par le péché. Marie nous le dit : « mon fils pourquoi nous avoir fait cela ? vois ton père et moi nous te cherchions dans l’angoisse » (Luc 2, 48). L’angoisse et la tristesse s’installent là où Jésus n’est pas ou n’est plus !</p><p>La nuit de la Nativité, les anges proclament : « gloire à Dieu au plus haut des cieux et paix sur la terre aux hommes de bonne volonté » (Luc 2, 14). Étaient-ils nombreux à Bethlehem ces hommes de bonne volonté en cette nuit bénie entre toutes ? On ne le sait ! Il y avait les bergers… Peut-être d’autres que l’Évangile ne mentionne pas... Une chose est certaine, il y en avait au moins un : Joseph, le père adoptif de Jésus, le « Prince de la paix ». Personne, davantage que lui, ne mérite ce titre d’homme de bonne volonté.</p><p>Demandons à Joseph de faire de nous des hommes et des femmes de bonne volonté afin que nous soit donnée la paix véritable, celle que le monde ne peut pas nous donner, celle qui vient de Dieu.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "8e jour",
+   "texte": "17 mars",
+   "ancre": "jour-8"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Mort dans la paix</p><p>Après le recouvrement de Jésus au temple de Jérusalem, les Évangiles ne nous rapportent plus rien sur Joseph. Pourtant le peuple de Dieu l’a toujours invoqué comme le patron de la bonne mort. Au début de la 1ère guerre mondiale, le pape Benoit XV l’a confirmé dans ce patronage et encouragé les confréries de prière à Saint Joseph pour les mourants.</p><p>On ne sait de quoi Joseph est mort. Est-ce de maladie, sous le poids des ans… Mais ce n’est pas ce qui importe. Retenons qu’il est mort comme il a vécu : dans le silence, l’humilité, le don de soi, en paix avec Dieu qu’il a si bien servi.</p><p>La piété populaire l’a souvent représenté sur son lit de mort, entouré des bons soins de Jésus et de Marie, rendant sa belle âme à Dieu dans les bras du « Prince de la paix » et soutenu par la prière de la « Reine de la paix. »</p><p>Demandons-lui de nous obtenir la grâce de rendre, le moment venu, notre âme à Dieu dans la paix du devoir accompli, bénis par Jésus, le « Prince de la paix » et soutenus par la prière de Marie la « Reine de la paix ».</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "9e jour",
+   "texte": "18 mars",
+   "ancre": "jour-9"
+  },
+  {
+   "type": "texte",
+   "html": "<p>Joseph nous aide à construire la paix Saint Joseph est invoqué comme la « terreur des démons » parce qu’il permet au plan de Dieu de s’accomplir jusqu’à son terme : par son obéissance empressée, sa fidélité à accomplir tout que le Ciel lui demande, il triomphe des puissances de la mort qui s’opposent à notre Salut.</p><p>Si Jésus est la source de la grâce, Marie est le canal par lequel elle nous parvient et Joseph celui qui écarte les obstacles qui nous empêche d’y accéder. A Cotignac où il apparait le 7 juin 1660, Joseph aide Gaspard Ricard à enlever une pierre qui libère une source réputée miraculeuse.</p><p>En nous confiant à Joseph, la « terreur des démons », nous permettons à la grâce de nous atteindre. En demandant à Joseph, de seconder nos efforts pour bâtir la paix, nous triomphons des forces de mort et de destruction.</p><p>Gardons toujours au cœur les paroles de Marie à sainte Brigitte : « Le monde a beaucoup ignoré combien sont admirables les prérogatives dont le Seigneur a favorisé mon saint époux et combien son intercession est puissante auprès de mon divin Fils et de moi. Je vous assure que saint Joseph est un des plus grands favoris de Dieu et des plus capables d&#x27;arrêter sa justice contre les pécheurs. »</p><p>Saint Joseph, « terreur des démons », patron des artisans de paix, priez pour nous, qui avons recours à vous.</p>"
+  },
+  {
+   "type": "intertitre",
+   "surtitre": "19 mars",
+   "texte": "Fête de saint Joseph",
+   "ancre": "fete"
+  },
+  {
+   "type": "texte",
+   "html": "<p class=\"repere\">Sa prière nous obtient la paix</p><p>Réjouissons-nous de tout notre cœur avec l’Église en fête. Aujourd’hui, elle dépose les ornements violets et se pare de blanc pour entonner solennellement le « Gloria in excelsis », l’hymne de toutes ses fêtes.</p><p>Réjouissons-nous de pouvoir acclamer Joseph, si grand aux yeux du Père, qu’Il l’a choisi pour tenir sa place en ce monde auprès de son Fils, si grand aux yeux de Jésus qu’Il s’est soumis à lui pendant toutes les années de la vie cachée à Nazareth, si grand aux yeux de l’Esprit-Saint qu’Il l’a choisi pour être l’époux de Marie.</p><p>Réjouissons-nous de trouver en lui un sûr refuge.</p><p>Réjouissons-nous du crédit qu’il a auprès de Dieu et dont il use pour notre Salut.</p><p>En ce jour, laissons-nous submerger par la joie de le célébrer et rivalisons de délicatesses pour lui témoigner notre amour et notre attachement.</p><p>Mais souvenons-nous aussi des événements de Fatima et de l’apparition du 13 octobre 1917 où Marie, la « Reine de la paix » déclare : « Je suis Notre-Dame du Rosaire. Que l’on continue toujours à dire le chapelet tous les jours. La guerre va finir, les soldats rentreront bientôt chez eux. »</p><p>Ce jour-là, juste après le grand miracle du soleil, la sainte Famille apparait dans le ciel. Par la présence de saint Joseph, Marie nous rend attentifs à la puissance de la prière de son époux pour la paix dans le monde.</p><p>Aujourd’hui et tous les jours, demandons son aide pour répondre fidèlement à la demande de Marie de dire le chapelet tous les jours pour la paix dans le monde.</p><p>Demandons-lui, pour les jours où nous sommes tentés de nous laisser vaincre par la fatigue, le découragement ou les plaisirs de ce monde, de nous rappeler ces autres paroles de Marie du 13 juillet 1917 : « Je veux que vous continuiez à réciter le chapelet tous les jours en l&#x27;honneur de Notre-Dame du Rosaire, pour obtenir la paix du monde et la fin de la guerre, parce qu&#x27;Elle seule pourra vous secourir. »</p><p>Saint Joseph, Père nourricier du « Prince de la paix », époux aimé et respecté de la « Reine de la paix », priez pour nous qui avons recours à vous.</p>"
+  },
+  {
+   "type": "texte",
+   "html": "<p><small>Texte : L.D, mars 2022.</small></p>"
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Toutes les neuvaines",
+     "lien": "/neuvaines/"
+    }
+   ]
+  }
+ ]
+}

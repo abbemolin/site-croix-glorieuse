@@ -1,0 +1,45 @@
+{
+ "titre": "Neuvaine pour l’ordination des diacres",
+ "rubrique": "prier",
+ "description": "Neuvaine pour l’ordination des diacres de la Société des Missionnaires de la Miséricorde Divine.",
+ "image": "/images/chapelets-55.webp",
+ "ancien": [
+  "/478-ordination-diacres"
+ ],
+ "blocs": [
+  {
+   "type": "entete",
+   "surtitre": "Neuvaine",
+   "titre": "Neuvaine pour l’ordination des diacres",
+   "texte": "Neuvaine pour l’ordination des diacres de la Société des Missionnaires de la Miséricorde Divine.",
+   "image": "/images/chapelets-55.webp",
+   "boutons": [
+    {
+     "texte": "Écouter",
+     "lien": "#ecouter"
+    }
+   ]
+  },
+  {
+   "type": "intertitre",
+   "texte": "Écouter",
+   "ancre": "ecouter",
+   "surtitre": "Enregistrement"
+  },
+  {
+   "type": "audio",
+   "serie": "neuvaine-ordination-diacres",
+   "titre": "",
+   "nombre": 1
+  },
+  {
+   "type": "boutons",
+   "boutons": [
+    {
+     "texte": "Toutes les neuvaines",
+     "lien": "/neuvaines/"
+    }
+   ]
+  }
+ ]
+}
