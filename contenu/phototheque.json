@@ -555,11 +555,6 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-13.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-14.webp": {
   "etiquettes": [
    "Art sacré"
@@ -571,11 +566,6 @@
   ]
  },
  "/images/saint-joseph-2.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
- "/images/saint-joseph-6.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -606,6 +596,11 @@
   ]
  },
  "/images/saint-joseph-12.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-13.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -1096,5 +1091,93 @@
    "lien": "https://commons.wikimedia.org/wiki/File:Finsonius-resurrection.jpg",
    "source": "Wikimedia Commons"
   }
+ },
+ "/images/catechisme-1.webp": {
+  "alt": "Catéchisme illustré des vérités nécessaires, page 4, Dieu",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Catéchisme",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Auteur inconnu",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Cat%C3%A9chisme_illustr%C3%A9_des_v%C3%A9rit%C3%A9s_n%C3%A9cessaires,_page_4,_Dieu.jpeg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/scoutisme-1.webp": {
+  "alt": "Scoutisme- batche de bois de Robert Féger",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Jeunes",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Soleil bleu",
+   "licence": "CC BY-SA 4.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Scoutisme-_batche_de_bois_de_Robert_F%C3%A9ger_.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/collegiens-1.webp": {
+  "alt": "Cefalù Pantocrator retouched",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Jeunes",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "Andreas Wahra",
+   "licence": "CC BY-SA 3.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_Pantocrator_retouched.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/lyceens-1.webp": {
+  "alt": "Jesus Christ 2014-05-19 10-06",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Jeunes",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "User:Murphnspud101",
+   "licence": "CC BY-SA 3.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Jesus_Christ_2014-05-19_10-06.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/groupe-saint-louis-1.webp": {
+  "alt": "Saintlouis",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Jeunes",
+   "Web (libre de droits)"
+  ],
+  "credit": {
+   "auteur": "AnonymousUnknown author",
+   "licence": "Domaine public",
+   "lien": "https://commons.wikimedia.org/wiki/File:Saintlouis.jpg",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "/images/groupe-sainte-attale-1.webp": {
+  "alt": "Steattale",
+  "le": "2026-12-22"
+ },
+ "/images/cana-1.webp": {
+  "alt": "Giotto Cana",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Mariages"
+  ]
+ },
+ "/images/camps-et-retraites-1.webp": {
+  "alt": "Camp spes le groupe",
+  "le": "2026-12-22",
+  "etiquettes": [
+   "Jeunes"
+  ]
  }
 }
