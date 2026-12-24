@@ -38,9 +38,10 @@
   /* ---------- Fête du jour et textes : données de l'app Messe (calendrier 1962, Divinum Officium) ---------- */
   var APP=CONFIG.appMesse, CAL=null;
   function chargerCalendrier(){
-    try{ var c=JSON.parse(sessionStorage.getItem("cg-cal")||"null"); if(c&&c.t>Date.now()-6*3600000){CAL=c.d;return Promise.resolve();} }catch(e){}
-    return fetch(APP+"data/messe/calendrier.json").then(function(r){if(!r.ok) throw 0;return r.json();})
-      .then(function(d){CAL=d; try{sessionStorage.setItem("cg-cal",JSON.stringify({t:Date.now(),d:d}));}catch(e){} })
+    // Rechargé à chaque page (pas de mémoire) : une correction de l'Ordo se voit dès qu'AppMesse l'a publiée
+    try{ sessionStorage.removeItem("cg-cal"); }catch(e){}
+    return fetch(APP+"data/messe/calendrier.json",{cache:"no-cache"}).then(function(r){if(!r.ok) throw 0;return r.json();})
+      .then(function(d){CAL=d;})
       .catch(function(){CAL={};});
   }
   function chargerTitres(){            // titres en français, partagés avec l'app (titres.js)
