@@ -97,12 +97,7 @@
  "sections": [
   {
    "type": "blocs",
-   "blocs": [
-    {
-     "type": "ouverture",
-     "mode": "encart"
-    }
-   ]
+   "blocs": []
   },
   {
    "type": "actions"
