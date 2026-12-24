@@ -330,9 +330,19 @@
       ((avecLieu||h.k.spe)&&h.lieu?'<span class="ev-lieu">'+esc(h.lieu)+'</span>':'')+'</span>'+
       (q?'<button type="button" class="ev-textes" data-j="'+j+'" data-q="'+q+'">'+ICO_LIVRE+'<span>Textes</span></button>':'')+'</li>';
   }
+  // Une fête écrite dans l'agenda (événement « journée entière ») qui désigne la même fête que l'Ordo n'est pas répétée :
+  // « Vigile de la Nativité » ≈ « Vigile de la Nativité du Seigneur », « St Thomas, apôtre » ≈ « Saint Thomas, Apôtre »…
+  var MOTS_VIDES=/^(de|du|des|la|le|les|l|d|a|au|aux|et|en|st|ste|saint|sainte|saints|bienheureuse|bienheureux|bse|bx|notre|dame|seigneur|n|s)$/;
+  function motsFete(t){ return norm(t).replace(/(\d+)\s*(?:er|ere|eme|e|°)\b/g,"$1").split(/[^a-z0-9]+/).filter(function(m){ return m&&!MOTS_VIDES.test(m); }); }
+  function memeFete(a,b){
+    var x=motsFete(a), y=motsFete(b); if(!x.length||!y.length) return false;
+    var com=x.filter(function(m){ return y.indexOf(m)>=0; }).length;
+    return com/Math.min(x.length,y.length)>=2/3 || (com>=1&&x[0]===y[0]&&isNaN(+x[0]));
+  }
   function enteteFetes(j){
     var f=feteDu(j), c=cache[j]||{fetes:[]};
-    return [htmlFete(f)].concat(c.fetes.map(function(t){ return esc(t); })).filter(Boolean).join(" · ");
+    var autres=c.fetes.filter(function(t){ return !(f&&memeFete(t,f.titre)); });
+    return [htmlFete(f)].concat(autres.map(function(t){ return esc(t); })).filter(Boolean).join(" · ");
   }
   var JOURS=["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"], MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
   function dt(j){ return new Date(j+"T12:00:00Z"); }
