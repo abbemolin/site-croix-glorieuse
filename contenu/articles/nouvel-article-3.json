@@ -1,0 +1,20 @@
+{
+ "titre": "Revivez le conte de la veillée de Noël",
+ "date": "2026-12-25",
+ "rubrique": "Vie de la paroisse",
+ "image": "/images/groupe-saint-louis-1.webp",
+ "extrait": "Le Noël de saint Louis",
+ "blocs": [
+  {
+   "type": "texte",
+   "html": ""
+  },
+  {
+   "type": "audio",
+   "serie": "le-noel-de-saint-louis",
+   "episode": "",
+   "nombre": 10
+  }
+ ],
+ "epingle": true
+}
