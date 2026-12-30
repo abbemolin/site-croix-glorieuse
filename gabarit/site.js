@@ -231,11 +231,16 @@
           if (par && !parV) { par.focus(); throw new Error('Merci d\'indiquer si vous êtes paroissiens de La Croix glorieuse.'); }
           if (parV === 'Non' && f.dataset.reserve) throw new Error(f.dataset.reserve);
           const msgD = (parV ? 'Paroissiens de La Croix glorieuse : ' + parV + (v('message') ? '\n\n' : '') : '') + v('message');
+          // Mariage : prénom et nom de chacun. « concerne » et « nom » sont composés pour le secrétariat (et pour un serveur pas encore à jour).
+          const fia = f.elements.fiance_prenoms ? { fiance_prenoms: v('fiance_prenoms'), fiance_nom: v('fiance_nom'), fiancee_prenoms: v('fiancee_prenoms'), fiancee_nom: v('fiancee_nom') } : null;
+          if (fia) for (const k in fia) if (!fia[k]) { f.elements[k].setAttribute('aria-invalid', 'true'); f.elements[k].focus(); throw new Error('Merci d\'indiquer le prénom et le nom de chacun des fiancés.'); }
+          const concerne = fia ? fia.fiance_prenoms + ' et ' + fia.fiancee_prenoms : v('concerne');
+          const nomD = fia ? fia.fiance_prenoms + ' ' + fia.fiance_nom + ' et ' + fia.fiancee_prenoms + ' ' + fia.fiancee_nom : v('nom');
           const r = await fetch(f.dataset.url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: v('nom'), email: v('email'), telephone: v('telephone'), concerne: v('concerne'), date_souhaitee: v('date_souhaitee'), message: msgD, consentement: true, site_web: v('site_web'), page: location.pathname } }) });
+            body: JSON.stringify({ action: 'public.demandeSite', payload: { formulaire: f.dataset.formulaire, prenoms: v('prenoms'), role: (f.querySelector('[name=role]:checked') || {}).value || '', profil: v('profil'), situation: v('situation'), nom: nomD, email: v('email'), telephone: v('telephone'), concerne, ...(fia || {}), date_souhaitee: v('date_souhaitee'), message: msgD, consentement: true, site_web: v('site_web'), page: location.pathname } }) });
           const j = await r.json();
           if (!j.ok) throw new Error(j.message || '');
-          f.classList.add('fs-fini'); dire(f.dataset.formulaire === 'cor_unum' ? 'Merci ! Votre inscription a bien été transmise. Nous vous recontacterons pour vous proposer une fraternité.' : 'Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
+          f.classList.add('fs-fini'); dire(f.dataset.formulaire === 'cor_unum' ? 'Merci ! Votre inscription a bien été transmise. Nous vous recontacterons pour vous proposer une fraternité.' : fia ? 'Merci ! Votre demande a bien été transmise. La paroisse vous recontactera, puis vous recevrez par e-mail un lien pour compléter votre dossier.' : 'Merci ! Votre demande a bien été transmise au secrétariat. Il vous enverra par e-mail le formulaire complet à remplir.', true);
         } else {
           const v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
           const reponse = (f.querySelector('[name=reponse]:checked') || {}).value || '';

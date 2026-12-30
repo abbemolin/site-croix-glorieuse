@@ -506,8 +506,9 @@ export const FORMULAIRES = {
     titre: 'Demander le baptême de votre enfant', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
   catechumene: { nom: 'Baptême d\'un adulte', genre: 'demande', icone: 'eau',
     titre: 'Demander le baptême', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet, puis un prêtre vous recontactera.' },
-  mariage: { nom: 'Mariage', genre: 'demande', icone: 'anneaux', concerne: 'Prénoms des fiancés', date: true, paroissien: true,
-    titre: 'Demander le mariage', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire complet.' },
+  // fiances : prénom et nom de chacun (quatre cases) à la place de « Prénoms des fiancés » et de « Votre nom »
+  mariage: { nom: 'Mariage', genre: 'demande', icone: 'anneaux', fiances: true, date: true, paroissien: true,
+    titre: 'Demander le mariage', intro: 'Laissez-nous vos coordonnées : la paroisse vous recontactera, puis vous recevrez par e-mail un lien pour compléter votre dossier.' },
   premiere_communion: { nom: 'Première communion', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
     titre: 'Inscrire votre enfant à la première communion', intro: 'Laissez-nous vos coordonnées : le secrétariat vous enverra par e-mail le formulaire d\'inscription.' },
   profession_foi: { nom: 'Profession de foi', genre: 'demande', icone: 'croix', concerne: 'Prénom de l\'enfant',
@@ -587,8 +588,11 @@ ${f.cor ? `<fieldset class="fs-large fs-choix"><legend>Je souhaite <span class="
 <div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
 <div><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
 <div><label for="${id}r">Je suis <span class="fs-opt">(facultatif)</span></label><select id="${id}r" name="profil"><option value="">Choisir…</option>${PROFILS_COR.map((x) => `<option>${esc(x)}</option>`).join('')}</select></div>
-<div><label for="${id}s">Situation <span class="fs-opt">(facultatif)</span></label><select id="${id}s" name="situation"><option value="">Choisir…</option><option>Seul(e)</option><option>En couple</option><option>En famille</option></select></div>` : `${f.concerne ? `<div class="fs-large"><label for="${id}c">${inl(f.concerne)} <span class="fs-req">*</span></label><input id="${id}c" name="concerne" required></div>` : ''}
-<div><label for="${id}n">Votre nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>
+<div><label for="${id}s">Situation <span class="fs-opt">(facultatif)</span></label><select id="${id}s" name="situation"><option value="">Choisir…</option><option>Seul(e)</option><option>En couple</option><option>En famille</option></select></div>` : `${f.fiances ? `<div><label for="${id}fp">Prénom du fiancé <span class="fs-req">*</span></label><input id="${id}fp" name="fiance_prenoms" required></div>
+<div><label for="${id}fn">Nom du fiancé <span class="fs-req">*</span></label><input id="${id}fn" name="fiance_nom" required></div>
+<div><label for="${id}ep">Prénom de la fiancée <span class="fs-req">*</span></label><input id="${id}ep" name="fiancee_prenoms" required></div>
+<div><label for="${id}en">Nom de la fiancée <span class="fs-req">*</span></label><input id="${id}en" name="fiancee_nom" required></div>` : `${f.concerne ? `<div class="fs-large"><label for="${id}c">${inl(f.concerne)} <span class="fs-req">*</span></label><input id="${id}c" name="concerne" required></div>` : ''}
+<div><label for="${id}n">Votre nom et prénom <span class="fs-req">*</span></label><input id="${id}n" name="nom" autocomplete="name" required></div>`}
 <div><label for="${id}t">Téléphone <span class="fs-req">*</span></label><input id="${id}t" type="tel" name="telephone" autocomplete="tel" required></div>
 <div${f.date ? '' : ' class="fs-large"'}><label for="${id}e">E-mail <span class="fs-req">*</span></label><input id="${id}e" type="email" name="email" autocomplete="email" required></div>
 ${f.date ? `<div><label for="${id}d">Date souhaitée <span class="fs-opt">(même approximative)</span></label><input id="${id}d" name="date_souhaitee" placeholder="Ex. : printemps 2027"></div>` : ''}`}
