@@ -80,18 +80,18 @@
   "fin": "2026-12-26T10:10:00.000Z"
  },
  "popup": {
-  "actif": true,
-  "id": "pkgyn2l",
-  "titre": "",
+  "actif": false,
+  "id": "p1ed6b9",
+  "titre": "Belle et sainte année 2026 !",
   "texte": "",
   "image": "",
   "bouton": {
    "texte": "",
    "lien": ""
   },
-  "debut": "",
-  "fin": "",
-  "mode": "html",
+  "debut": "2027-01-01T19:22:00.000Z",
+  "fin": "2027-01-04T19:22:00.000Z",
+  "mode": "fiche",
   "html": "<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Soutenir la paroisse avant le 31 décembre</title>\n<style>\n@font-face{font-family:'Cormorant Garamond';font-weight:600;font-style:normal;src:url(https://www.croix-glorieuse.org/statique/polices/cormorant-garamond-latin-600-normal.woff2) format('woff2')}\n@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:italic;src:url(https://www.croix-glorieuse.org/statique/polices/cormorant-garamond-latin-500-italic.woff2) format('woff2')}\n@font-face{font-family:'Manrope';font-weight:400;src:url(https://www.croix-glorieuse.org/statique/polices/manrope-latin-400-normal.woff2) format('woff2')}\n@font-face{font-family:'Manrope';font-weight:700;src:url(https://www.croix-glorieuse.org/statique/polices/manrope-latin-700-normal.woff2) format('woff2')}\n*{box-sizing:border-box}\nbody{margin:0;background:#fbf8f3;color:#241c1e;font:16px/1.6 Manrope,'Segoe UI',Arial,sans-serif}\n.haut{background:#551a25;color:#fff;text-align:center;padding:30px 28px 26px}\n.haut img{width:64px;height:64px;display:block;margin:0 auto 12px}\n.sur{margin:0 0 6px;font:italic 500 21px/1.2 'Cormorant Garamond',Georgia,serif;color:#f0d29e}\nh1{margin:0;font:600 38px/1.08 'Cormorant Garamond',Georgia,serif}\n.corps{padding:26px 32px 28px;text-align:center}\n.corps p{margin:0 0 14px}\n.impot{background:#f3e8d8;margin:6px 0 20px;padding:16px 14px}\n.impot strong{display:block;font:600 24px/1.2 'Cormorant Garamond',Georgia,serif;color:#551a25;margin-bottom:10px}\n.ex{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}\n.ex div{flex:1 1 0;background:#fff;padding:10px 6px}\n.ex b{display:block;font:600 26px/1.1 'Cormorant Garamond',Georgia,serif;color:#551a25}\n.ex span{display:block;line-height:1.35;font-size:12.5px;color:#4d4446}\n.btn{display:inline-block;background:#551a25;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 30px;border-radius:999px}\n.btn:hover{background:#3f121b}\n.petit{font-size:13.5px;color:#4d4446;margin:16px 0 0!important}\n.petit a{color:#551a25}\n.plus-tard{display:inline-block;margin-top:10px;font-size:14px;color:#4d4446}\n@media(max-width:480px){h1{font-size:31px}.corps{padding:22px 20px 24px}}\n</style>\n</head>\n<body>\n<div class=\"haut\">\n<img src=\"https://www.croix-glorieuse.org/statique/logo.png\" alt=\"\">\n<p class=\"sur\">Avant le 31 décembre</p>\n<h1>Soutenez votre paroisse</h1>\n</div>\n<div class=\"corps\">\n<p>Une paroisse n’a qu’un seul but : le bien des âmes, pour rapprocher chacun de Jésus. Les quêtes ne suffisent pas à couvrir les charges de l’église Saint-Louis.</p>\n<p>L’ACCTA et la Fabrique Saint-Louis vous invitent à faire un don à l’ACCTA avant la fin de l’année.</p>\n<div class=\"impot\">\n<strong>66 % de votre don déduits de vos impôts</strong>\n<div class=\"ex\">\n<div><b>50 €</b><span>coût réel 17&nbsp;€</span></div>\n<div><b>100 €</b><span>coût réel 34&nbsp;€</span></div>\n<div><b>300 €</b><span>coût réel 102&nbsp;€</span></div>\n</div>\n</div>\n<a class=\"btn\" href=\"https://www.helloasso.com/associations/association-pour-le-culte-catholique-traditionnel-en-alsace/formulaires/1\" target=\"_blank\" rel=\"noopener\">Je fais un don</a>\n<p class=\"petit\">Dans la limite de 20 % du revenu imposable. Chèque ou virement : <a href=\"https://www.croix-glorieuse.org/nous-aider/\" target=\"_top\">voir la page Nous aider</a>.</p>\n<a class=\"plus-tard\" href=\"#fermer\">Plus tard</a>\n</div>\n</body>\n</html>"
  },
  "sections": [
