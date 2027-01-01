@@ -555,22 +555,12 @@
    "Art sacré"
   ]
  },
- "/images/saint-joseph-14.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
  "/images/saint-joseph-15.webp": {
   "etiquettes": [
    "Art sacré"
   ]
  },
  "/images/saint-joseph-2.webp": {
-  "etiquettes": [
-   "Art sacré"
-  ]
- },
- "/images/saint-joseph-7.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -601,6 +591,11 @@
   ]
  },
  "/images/saint-joseph-13.webp": {
+  "etiquettes": [
+   "Art sacré"
+  ]
+ },
+ "/images/saint-joseph-14.webp": {
   "etiquettes": [
    "Art sacré"
   ]
@@ -1179,5 +1174,9 @@
   "etiquettes": [
    "Jeunes"
   ]
+ },
+ "/images/nouvel-article-4-1.webp": {
+  "alt": "CMB",
+  "le": "2027-01-01"
  }
 }
